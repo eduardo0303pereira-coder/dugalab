@@ -2219,3 +2219,133 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
   .process-grid { grid-template-columns: 1fr !important; }
   .portfolio-rail-head > span { font-size: .56rem !important; }
 }
+
+
+/* Editorial landing-page rhythm inspired by the latest reference, translated to Duga */
+.service-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: clamp(1.5rem, 3.5vw, 3rem) !important;
+}
+.service-card {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr) !important;
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid var(--duga-blue) !important;
+  background: #ffffff !important;
+}
+.service-card:nth-child(even) { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr) !important; }
+.service-card:nth-child(even) .service-image-wrap { order: 2; }
+.service-image-wrap {
+  min-height: 20rem;
+  aspect-ratio: auto !important;
+  background: #ffffff !important;
+}
+.service-image {
+  object-fit: cover;
+  filter: none !important;
+}
+.service-content {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem !important;
+  padding: clamp(1.3rem, 3vw, 2.5rem) !important;
+}
+.service-content h3 {
+  max-width: 12ch;
+  margin-top: .65rem;
+  font-size: clamp(2rem, 4vw, 3.8rem) !important;
+  line-height: .88 !important;
+  letter-spacing: -.075em !important;
+}
+.service-summary {
+  max-width: 28rem;
+  margin-top: 1rem;
+  font-size: .98rem;
+  line-height: 1.55;
+}
+.service-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .55rem 1rem;
+  margin-top: 1rem;
+}
+.service-list li {
+  padding-top: .55rem;
+  border-top: 1px solid rgb(2 9 99 / 25%);
+  font-size: .76rem;
+  line-height: 1.4;
+}
+.service-number {
+  top: 1rem !important;
+  left: 1rem !important;
+  z-index: 2;
+}
+.service-image-link {
+  right: 1rem !important;
+  bottom: 1rem !important;
+  z-index: 2;
+  width: 3rem !important;
+  height: 3rem !important;
+}
+
+/* A little visual storytelling between major sections */
+.manifesto-section { position: relative; }
+.manifesto-grid { min-height: 23rem; }
+.process-heading {
+  display: grid;
+  grid-template-columns: minmax(12rem, .65fr) minmax(0, 1.35fr);
+  align-items: end;
+  gap: 2rem;
+}
+.process-heading .section-title { max-width: 13ch; }
+.process-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  border-bottom: 1px solid var(--duga-blue);
+}
+.process-card {
+  border-top: 1px solid var(--duga-blue) !important;
+  border-right: 1px solid rgb(2 9 99 / 20%) !important;
+}
+.process-card:last-child { border-right: 0 !important; }
+.studio-section > div {
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, .8fr) !important;
+  gap: clamp(2rem, 6vw, 6rem) !important;
+}
+.studio-section .section-title { max-width: 9ch !important; }
+.studio-section .section-intro {
+  max-width: 28rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--duga-blue);
+}
+
+/* Keep the page graphic and lively without importing the reference's colors */
+.portfolio-project,
+.service-card { box-shadow: 8px 8px 0 rgb(2 9 99 / 5%); }
+.project-preview { background: #ffffff !important; }
+.project-preview iframe { pointer-events: none !important; }
+@media (max-width: 767px) {
+  .service-card,
+  .service-card:nth-child(even) {
+    grid-template-columns: 1fr !important;
+  }
+  .service-card:nth-child(even) .service-image-wrap { order: 0; }
+  .service-image-wrap { min-height: 0; aspect-ratio: 1.35 !important; }
+  .service-content { gap: 1.2rem !important; }
+  .service-content h3 { max-width: 14ch; font-size: clamp(2rem, 9vw, 3rem) !important; }
+  .service-list { grid-template-columns: 1fr 1fr; }
+  .process-heading { grid-template-columns: 1fr; gap: .8rem; }
+  .process-heading .section-title { max-width: 12ch; }
+  .process-grid { grid-template-columns: 1fr 1fr !important; }
+  .process-card:nth-child(2) { border-right: 0 !important; }
+  .studio-section > div { grid-template-columns: 1fr !important; }
+  .studio-section .section-title { max-width: 12ch !important; }
+  .manifesto-grid { min-height: 0; }
+}
+@media (max-width: 420px) {
+  .service-list { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr !important; }
+  .process-card { border-right: 0 !important; }
+}
