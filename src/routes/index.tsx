@@ -151,6 +151,7 @@ function Index() {
                     tabIndex={-1}
                     aria-hidden="true"
                     scrolling="no"
+                    style={{ pointerEvents: "none" }}
                   />
                 </div>
                 <div className="project-caption">
