@@ -288,12 +288,29 @@ function Index() {
       </main>
 
       <footer className="site-footer">
-        <div className="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <BrandMark className="text-foreground" />
-          <div className="flex flex-wrap items-center gap-4"><p>Audiovisual, design e ideias em movimento.</p><a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="nav-link">Instagram @duga.lab ↗</a></div>
-          <p>© {new Date().getFullYear()} Duga Lab. Todos os direitos reservados.</p>
+        <div className="footer-inner mx-auto max-w-7xl px-5 py-8 md:px-8">
+          <div className="footer-main">
+            <div className="footer-brand">
+              <a href="#inicio" aria-label="Duga Lab — início"><BrandMark className="text-foreground" /></a>
+              <p>Design e audiovisual para marcas que querem ser vistas.</p>
+            </div>
+            <div className="footer-column">
+              <span>EXPLORE</span>
+              <a href="#portfolio">Portfólio</a>
+              <a href="#servicos">Serviços</a>
+              <a href="#estudio">O estúdio</a>
+            </div>
+            <div className="footer-column footer-contact">
+              <span>VAMOS CONVERSAR?</span>
+              <a href="#contato">Conte sua ideia <ArrowIcon /></a>
+              <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer">Instagram @duga.lab ↗</a>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <p>© {new Date().getFullYear()} Duga Lab. Todos os direitos reservados.</p>
+            <a href="#inicio">Voltar ao topo ↑</a>
+          </div>
         </div>
-      </footer>
-    </div>
+      </footer>    </div>
   );
 }
