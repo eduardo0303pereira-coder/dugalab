@@ -5,8 +5,8 @@ import edit from "@/assets/edit.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
 import { BrandMark } from "@/components/BrandMark";
 
-const title = "DUGALAB";
-const description = "DUGALAB";
+const title = "Duga Lab";
+const description = "Estúdio criativo de audiovisual e design. Transformamos ideias em filmes, conteúdos e identidades visuais que aproximam marcas e pessoas.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -16,7 +16,11 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://dugalab.lovable.app/CE0D5223-43A2-456E-A22F-3486CE770CAD.png" },
+      { property: "og:image:alt", content: "Logo vertical Duga" },
+      { property: "og:image:type", content: "image/png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://dugalab.lovable.app/CE0D5223-43A2-456E-A22F-3486CE770CAD.png" },
     ],
   }),
   component: Index,
