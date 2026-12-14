@@ -1429,3 +1429,86 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   .project-caption p { font-size: .93rem; }
   .project-art-preview { min-height: 31rem; }
 }
+
+/* Horizontal, swipeable portfolio rail */
+.portfolio-rail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  color: #020963;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+.portfolio-rail-hint { display: inline-flex; align-items: center; gap: .75rem; }
+.portfolio-rail-hint b { font-size: 1.2rem; letter-spacing: 0; }
+.portfolio-showcase {
+  display: grid !important;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(320px, 46%);
+  gap: 1.1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0 0 1.2rem;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1px;
+  overscroll-behavior-inline: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #020963 #ffffff;
+}
+.portfolio-project, .portfolio-project-reverse {
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0 !important;
+  min-width: 0;
+  height: 100%;
+  border: 1px solid #020963;
+  background: #ffffff;
+  scroll-snap-align: start;
+}
+.portfolio-project-reverse .project-preview { order: 0 !important; }
+.project-preview {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 1.25 / 1;
+  border: 0 !important;
+  border-bottom: 1px solid #020963 !important;
+  background: #ffffff;
+}
+.project-preview iframe { width: 100%; height: 100%; }
+.project-caption {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: none !important;
+  min-height: 14.5rem;
+  padding: 1.25rem 1.35rem 1.4rem;
+}
+.project-caption > span { margin-bottom: .7rem !important; font-size: .61rem !important; }
+.project-caption h3 { font-size: clamp(1.65rem, 2.7vw, 2.35rem) !important; }
+.project-caption p {
+  margin: .75rem 0 1rem !important;
+  font-size: .88rem !important;
+  line-height: 1.55 !important;
+}
+.project-caption > a { margin-top: auto; font-size: .75rem !important; }
+@media (max-width: 767px) {
+  .portfolio-rail-head { align-items: flex-start; font-size: .58rem; }
+  .portfolio-rail-hint { gap: .35rem; font-size: .54rem; }
+  .portfolio-showcase {
+    grid-auto-columns: 86%;
+    gap: .8rem;
+    margin-right: -1.25rem;
+    padding-right: 1.25rem;
+    padding-bottom: 1rem;
+  }
+  .project-preview { aspect-ratio: 1.12 / 1; }
+  .project-caption { min-height: 14rem; padding: 1.1rem; }
+  .project-caption h3 { font-size: 1.85rem !important; }
+  .project-caption p { font-size: .86rem !important; }
+}
