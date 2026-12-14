@@ -170,13 +170,11 @@ function Index() {
             <div className="portfolio-showcase">
               <article className="portfolio-project">
                 <div className="project-preview project-preview-naval">
-                  <iframe
-                    src="https://navalracing.lovable.app/"
-                    title="Prévia do site Naval Racing"
-                    loading="lazy"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                  />
-                  <a className="project-preview-link" href="https://navalracing.lovable.app/" target="_blank" rel="noopener noreferrer">Abrir site <ArrowIcon /></a>
+                  <div className="project-static naval-static" aria-label="Prévia visual do projeto Naval Racing">
+                    <div className="static-browser"><span></span><span></span><span></span><b>NR / NAVAL RACING</b></div>
+                    <div className="static-nav">SERVIÇOS　 SOBRE NÓS　 MARCAS　 GALERIA</div>
+                    <div className="naval-static-copy"><small>OFICINA ESPECIALIZADA EM MOTOCICLETAS</small><strong>EXPERIÊNCIA QUE MOVE.</strong><em>CONFIANÇA QUE ACELERA.</em></div>
+                  </div>
                 </div>
                 <div className="project-caption">
                   <span>01 / WEB DESIGN</span>
@@ -188,13 +186,10 @@ function Index() {
 
               <article className="portfolio-project">
                 <div className="project-preview project-preview-mach">
-                  <iframe
-                    src="https://machtechindustrial.com.br/"
-                    title="Prévia do site Mach Tech Industrial"
-                    loading="lazy"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                  />
-                  <a className="project-preview-link" href="https://machtechindustrial.com.br/" target="_blank" rel="noopener noreferrer">Abrir site <ArrowIcon /></a>
+                  <div className="project-static mach-static" aria-label="Prévia visual do projeto Mach Tech Industrial">
+                    <div className="static-browser"><span></span><span></span><span></span><b>MACH TECH INDUSTRIAL</b></div>
+                    <div className="mach-static-copy"><small>TECNOLOGIA PARA O SETOR VIDREIRO</small><strong>MÁQUINAS DESENVOLVIDAS PARA VOCÊ PRODUZIR MAIS.</strong><span>FABRICAÇÃO PRÓPRIA · SUPORTE TÉCNICO · TODO O BRASIL</span></div>
+                  </div>
                 </div>
                 <div className="project-caption">
                   <span>02 / SITE INSTITUCIONAL & COMERCIAL</span>
@@ -206,18 +201,17 @@ function Index() {
 
               <article className="portfolio-project">
                 <div className="project-preview project-preview-art">
-                  <iframe
-                    src="https://www.instagram.com/p/Da0V5djDqaP/embed"
-                    title="Arte do 1º Simpósio de Fisioterapia Esportiva"
-                    loading="lazy"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                  />
-                  <a className="project-preview-link" href="https://www.instagram.com/p/Da0V5djDqaP/" target="_blank" rel="noopener noreferrer">Ver publicação <ArrowIcon /></a>
+                  <div className="project-static art-static" aria-label="Prévia visual da arte do Simpósio de Fisioterapia Esportiva">
+                    <div className="art-static-top">LAFESP <span>EVENTO ACADÊMICO</span></div>
+                    <div className="art-static-ball">◉</div>
+                    <div className="art-static-title">1º SIMPÓSIO DE<br /><strong>FISIOTERAPIA</strong><br />ESPORTIVA</div>
+                    <div className="art-static-foot">CIÊNCIA, PRÁTICA E MOVIMENTO <b>03/09</b></div>
+                  </div>
                 </div>
                 <div className="project-caption">
                   <span>03 / DESIGN GRÁFICO</span>
                   <h3>Simpósio de Fisioterapia Esportiva</h3>
-                  <p>Peça de divulgação para evento acadêmico esportivo, com composição dinâmica, tipografia de impacto e hierarquia clara das informações.</p>
+                  <p>Arte de divulgação para evento acadêmico, com linguagem esportiva, tipografia expressiva e informações organizadas.</p>
                   <a href="https://www.instagram.com/p/Da0V5djDqaP/" target="_blank" rel="noopener noreferrer">Ver publicação <ArrowIcon /></a>
                 </div>
               </article>
