@@ -166,25 +166,57 @@ function Index() {
               <h2 className="portfolio-title">Imagem, ideia <span>e expressão.</span></h2>
               <p className="portfolio-intro">Audiovisual e design para marcas que querem ser vistas.</p>
             </div>
-            <div className="portfolio-grid mt-10">
-              <a href="#servicos" className="portfolio-tile portfolio-tile-large">
-                <img src={edit.url} alt="Produção e edição audiovisual" loading="lazy" />
-                <span className="portfolio-overlay">
-                  <small>01 / AUDIOVISUAL</small>
-                  <strong>Imagem em movimento.</strong>
-                  <em>Vídeos, Reels e conteúdo</em>
-                </span>
-                <span className="portfolio-arrow"><ArrowIcon /></span>
-              </a>
-              <a href="#servicos" className="portfolio-tile">
-                <img src={design.url} alt="Design e identidade visual" loading="lazy" />
-                <span className="portfolio-overlay">
-                  <small>02 / DESIGN</small>
-                  <strong>Marcas com presença.</strong>
-                  <em>Identidade, peças e direção visual</em>
-                </span>
-                <span className="portfolio-arrow"><ArrowIcon /></span>
-              </a>
+            <div className="portfolio-showcase mt-12">
+              <article className="portfolio-project portfolio-project-featured">
+                <div className="project-preview project-preview-naval">
+                  <iframe
+                    src="https://navalracing.lovable.app/"
+                    title="Prévia do site Naval Racing"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                  <a className="project-preview-link" href="https://navalracing.lovable.app/" target="_blank" rel="noopener noreferrer">Abrir site <ArrowIcon /></a>
+                </div>
+                <div className="project-caption">
+                  <span>01 / WEB DESIGN</span>
+                  <h3>Naval Racing</h3>
+                  <p>Site institucional para oficina especializada em motocicletas. Uma presença digital de personalidade, com linguagem visual esportiva e foco na experiência mobile.</p>
+                  <a href="https://navalracing.lovable.app/" target="_blank" rel="noopener noreferrer">Explorar projeto <ArrowIcon /></a>
+                </div>
+              </article>
+
+              <article className="portfolio-project portfolio-project-reverse">
+                <div className="project-preview project-preview-mach">
+                  <iframe
+                    src="https://machtechindustrial.com.br/"
+                    title="Prévia do site Mach Tech Industrial"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                  <a className="project-preview-link" href="https://machtechindustrial.com.br/" target="_blank" rel="noopener noreferrer">Abrir site <ArrowIcon /></a>
+                </div>
+                <div className="project-caption">
+                  <span>02 / SITE INSTITUCIONAL & COMERCIAL</span>
+                  <h3>Mach Tech Industrial</h3>
+                  <p>Experiência digital para uma indústria de máquinas e soluções para o setor vidreiro, apresentando equipamentos, diferenciais e caminhos para orçamento.</p>
+                  <a href="https://machtechindustrial.com.br/" target="_blank" rel="noopener noreferrer">Explorar projeto <ArrowIcon /></a>
+                </div>
+              </article>
+
+              <article className="portfolio-project portfolio-project-art">
+                <div className="project-art-preview">
+                  <div className="art-topline"><span>LAFESP</span><span>DESIGN / EVENTO</span></div>
+                  <div className="art-mainword">ESPORTE<span>EM MOVIMENTO</span></div>
+                  <div className="art-event-title">1º SIMPÓSIO DE<br /><strong>FISIOTERAPIA ESPORTIVA</strong></div>
+                  <div className="art-event-foot">CIÊNCIA, PRÁTICA E MOVIMENTO <span>03/09</span></div>
+                </div>
+                <div className="project-caption">
+                  <span>03 / DESIGN GRÁFICO</span>
+                  <h3>Simpósio de Fisioterapia Esportiva</h3>
+                  <p>Peça de divulgação para evento acadêmico esportivo, com composição dinâmica, tipografia de impacto e hierarquia clara das informações.</p>
+                  <a href="https://www.instagram.com/p/Da0V5djDqaP/" target="_blank" rel="noopener noreferrer">Ver publicação <ArrowIcon /></a>
+                </div>
+              </article>
             </div>
           </div>
         </section>
