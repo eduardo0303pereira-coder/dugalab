@@ -1921,3 +1921,117 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   .footer-bottom { margin-top: 1.5rem; align-items: flex-start; }
   .footer-bottom p, .footer-bottom a { font-size: .62rem; }
 }
+
+
+/* Duga signature footer — compact blue stage and original mascot */
+.site-footer.duga-footer {
+  position: relative;
+  overflow: hidden;
+  border: 0 !important;
+  background:
+    radial-gradient(ellipse at 50% 65%, rgb(58 67 190 / 55%) 0%, transparent 43%),
+    linear-gradient(135deg, #02052f 0%, #020963 52%, #01042a 100%) !important;
+  color: #ffffff !important;
+}
+.duga-footer::before,
+.duga-footer::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 50%;
+}
+.duga-footer::before { width: 34rem; height: 34rem; top: -25rem; left: calc(50% - 17rem); }
+.duga-footer::after { width: 25rem; height: 25rem; bottom: -21rem; left: calc(50% - 12.5rem); }
+.duga-footer-inner { position: relative; z-index: 1; padding-top: 1.8rem !important; padding-bottom: 1rem !important; }
+.duga-footer-top {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  align-items: center;
+  gap: 1rem;
+  min-height: 15rem;
+}
+.duga-footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; }
+.duga-footer-links > span {
+  margin-bottom: .45rem;
+  color: rgb(255 255 255 / 58%);
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+}
+.duga-footer-links > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  color: #ffffff !important;
+  font-size: .86rem;
+  line-height: 1.35;
+  transition: opacity .2s ease;
+}
+.duga-footer-links > a:hover { opacity: .68; }
+.duga-footer-links-right { justify-self: end; }
+.duga-footer-center { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.duga-footer-logo { display: inline-flex; width: 7rem; justify-content: center; }
+.duga-footer-logo svg, .duga-footer-logo img { max-width: 100%; filter: brightness(0) invert(1); }
+.duga-footer-center > p {
+  margin: .35rem 0 0 !important;
+  color: rgb(255 255 255 / 82%) !important;
+  font-size: .76rem;
+  line-height: 1.45 !important;
+}
+.duga-mascot {
+  position: relative;
+  width: 9.5rem;
+  height: 8.2rem;
+  margin-top: .2rem;
+  animation: duga-float 4s ease-in-out infinite;
+}
+.duga-mascot svg { position: relative; z-index: 1; width: 100%; height: 100%; overflow: visible; }
+.duga-mascot-glow {
+  position: absolute;
+  width: 75%;
+  height: 55%;
+  left: 12.5%;
+  bottom: 4%;
+  border-radius: 50%;
+  background: rgb(116 125 255 / 30%);
+  filter: blur(22px);
+}
+.duga-pupils { transform-origin: center; animation: duga-look 6s ease-in-out infinite; }
+.duga-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: .6rem;
+  padding-top: .85rem;
+  border-top: 1px solid rgb(255 255 255 / 18%);
+}
+.duga-footer-bottom p, .duga-footer-bottom a {
+  margin: 0 !important;
+  color: rgb(255 255 255 / 72%) !important;
+  font-size: .66rem;
+  line-height: 1.4 !important;
+}
+.duga-footer-bottom a { color: #ffffff !important; font-weight: 700; }
+@keyframes duga-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes duga-look { 0%,15%,100% { transform: translate(0,0); } 25%,45% { transform: translate(4px,1px); } 60%,78% { transform: translate(-3px,0); } }
+@media (max-width: 767px) {
+  .duga-footer-inner { padding-top: 1.4rem !important; padding-bottom: .9rem !important; }
+  .duga-footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: .7rem .6rem;
+    min-height: 0;
+    align-items: start;
+  }
+  .duga-footer-center { grid-column: 1 / -1; grid-row: 1; margin-bottom: .65rem; }
+  .duga-mascot { width: 7.5rem; height: 6.5rem; }
+  .duga-footer-links { grid-row: 2; gap: .48rem; }
+  .duga-footer-links-right { justify-self: end; }
+  .duga-footer-links > a { font-size: .76rem; }
+  .duga-footer-bottom { margin-top: 1.1rem; padding-top: .75rem; }
+  .duga-footer-bottom p, .duga-footer-bottom a { font-size: .58rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .duga-mascot, .duga-pupils { animation: none !important; }
+}
