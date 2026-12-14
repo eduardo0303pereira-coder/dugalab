@@ -269,7 +269,7 @@ function Index() {
               <Eyebrow>O próximo projeto começa aqui</Eyebrow>
               <h2>Tem uma ideia?<br /><span>Vamos dar forma a ela.</span></h2>
               <p>Conte o que você está imaginando. A gente gosta de transformar possibilidades em projetos reais.</p>
-              <a href="#servicos" className="button-primary">Conheça nossos serviços <ArrowIcon /></a>
+              <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="button-primary">Fale conosco <ArrowIcon /></a>
             </div>
             <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
           </div>
@@ -279,7 +279,7 @@ function Index() {
       <footer className="site-footer">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-8 md:flex-row md:items-center md:justify-between md:px-8">
           <BrandMark className="text-foreground" />
-          <p>Audiovisual, design e ideias em movimento.</p>
+          <div className="flex flex-wrap items-center gap-4"><p>Audiovisual, design e ideias em movimento.</p><a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="nav-link">Instagram @duga.lab ↗</a></div>
           <p>© {new Date().getFullYear()} Duga Lab. Todos os direitos reservados.</p>
         </div>
       </footer>
