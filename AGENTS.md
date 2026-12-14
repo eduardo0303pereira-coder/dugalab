@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Design tokens (colors, fonts, gradients) live in `src/styles.css`; the site has a single dark theme defined on `:root`. Why: one source for the look, no light/dark toggle.
+- Site images are Lovable CDN assets referenced through `src/assets/*.asset.json` pointers (`import x from "@/assets/name.jpg.asset.json"`, use `x.url`). Why: keeps media out of the repo.
+- The home page is one route (`src/routes/index.tsx`) with in-page anchors; a section that becomes its own page gets its own route file. Why: TanStack routing convention.
