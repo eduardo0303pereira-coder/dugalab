@@ -265,7 +265,7 @@ function Index() {
               <Eyebrow>O próximo projeto começa aqui</Eyebrow>
               <h2>Tem uma ideia?<br /><span>Vamos dar forma a ela.</span></h2>
               <p>Conte o que você está imaginando. A gente gosta de transformar possibilidades em projetos reais.</p>
-              <a href="mailto:oi@dugalab.com.br" className="button-primary">Vamos criar juntos <ArrowIcon /></a>
+              <a href="#servicos" className="button-primary">Conheça nossos serviços <ArrowIcon /></a>
             </div>
             <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
           </div>
