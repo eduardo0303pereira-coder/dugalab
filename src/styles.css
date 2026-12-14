@@ -1714,3 +1714,115 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
 .portfolio-project .project-preview iframe::-webkit-scrollbar {
   display: none;
 }
+
+
+/* Alignment pass — consistent text baselines and section rhythm */
+.portfolio-rail-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  min-height: 2.25rem;
+  margin: 0 0 1.25rem !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+}
+.portfolio-rail-head > span {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  white-space: nowrap;
+}
+.portfolio-rail-hint {
+  justify-content: flex-end !important;
+  gap: .75rem !important;
+  text-align: right !important;
+}
+.portfolio-rail-hint b {
+  display: inline-block;
+  line-height: .8 !important;
+  margin: 0 !important;
+  transform: translateY(-1px);
+}
+
+/* Normalize section headings and copy spacing across the page */
+.eyebrow {
+  align-items: center !important;
+  margin: 0 !important;
+  line-height: 1.25 !important;
+}
+.portfolio-heading,
+.section-heading,
+.process-heading {
+  align-items: end;
+}
+.portfolio-title,
+.section-title,
+.manifesto-title,
+.contact-content h2 {
+  margin-top: 1rem !important;
+  line-height: .98 !important;
+  text-wrap: balance;
+}
+.portfolio-intro,
+.section-intro,
+.hero-description,
+.manifesto-aside {
+  margin-top: 1rem;
+  line-height: 1.6 !important;
+}
+.project-caption > span {
+  line-height: 1.35 !important;
+  margin: 0 0 .7rem !important;
+}
+.project-caption h3 {
+  line-height: 1.02 !important;
+  text-wrap: balance;
+}
+.project-caption p {
+  line-height: 1.55 !important;
+}
+.service-content h3,
+.process-card h3 {
+  line-height: 1.08 !important;
+  text-wrap: balance;
+}
+.service-summary,
+.service-list,
+.process-card p {
+  line-height: 1.55 !important;
+}
+
+@media (max-width: 767px) {
+  .portfolio-rail-head {
+    min-height: 2rem;
+    gap: .75rem !important;
+    margin-bottom: 1rem !important;
+  }
+  .portfolio-rail-head > span {
+    font-size: clamp(.52rem, 2.25vw, .62rem) !important;
+    letter-spacing: .11em !important;
+  }
+  .portfolio-rail-hint {
+    gap: .3rem !important;
+  }
+  .portfolio-rail-hint b {
+    font-size: 1rem !important;
+  }
+  .portfolio-title,
+  .section-title,
+  .manifesto-title,
+  .contact-content h2 {
+    text-wrap: pretty;
+  }
+  .section-heading,
+  .portfolio-heading {
+    display: block !important;
+  }
+  .section-intro,
+  .portfolio-intro {
+    margin-top: .9rem !important;
+  }
+}
