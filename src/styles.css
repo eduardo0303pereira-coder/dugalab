@@ -606,3 +606,74 @@ body, .site-shell, .section-block, .contact-section {
   .contact-mark { display: none !important; }
   .site-footer > div { align-items: flex-start !important; gap: 1rem !important; }
 }
+
+
+/* DUGA LAB — flat brand palette only: white + logo blue, no gradients */
+:root {
+  --background: #ffffff;
+  --foreground: #10165f;
+  --primary: #1016a8;
+  --primary-foreground: #ffffff;
+  --secondary: #eef0ff;
+  --secondary-foreground: #1016a8;
+  --muted: #f5f6ff;
+  --muted-foreground: #555b86;
+  --border: #dfe2ff;
+  --ring: #1016a8;
+}
+html, body, .site-shell, .section-block, .contact-section {
+  background: #ffffff !important;
+}
+.hero-section,
+.manifesto-section,
+.contact-panel,
+.capability-strip {
+  background: #1016a8 !important;
+  background-image: none !important;
+}
+.hero-section::before,
+.hero-section::after,
+.hero-orb,
+.visual-ring,
+.manifesto-stamp {
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.hero-section::after {
+  border: 1px solid rgba(255,255,255,.22) !important;
+}
+.hero-image-shade {
+  background: rgba(8, 12, 45, .28) !important;
+}
+.studio-section {
+  background: #eef0ff !important;
+}
+.process-line {
+  background: #1016a8 !important;
+}
+.contact-panel {
+  background-color: #1016a8 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.manifesto-section {
+  background-color: #1016a8 !important;
+  background-image: none !important;
+}
+.site-header, .site-footer, .service-card, .process-card {
+  background: #ffffff !important;
+}
+.site-header, .site-footer, .service-card, .process-card {
+  border-color: #dfe2ff !important;
+}
+.nav-link, .site-footer p, .site-footer .nav-link,
+.section-intro, .service-list, .manifesto-aside {
+  color: #555b86 !important;
+}
+.hero-title, .manifesto-title, .contact-content h2,
+.hero-section .eyebrow, .contact-panel .eyebrow {
+  color: #ffffff !important;
+}
+.hero-title span, .manifesto-title span, .contact-content h2 span {
+  color: #dfe2ff !important;
+}
