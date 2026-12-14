@@ -1058,3 +1058,120 @@ html, body, .site-shell, main, .section-block, .contact-section {
   .portfolio-overlay { left: 1rem; bottom: 1rem; }
   .portfolio-overlay strong { font-size: 1.8rem; }
 }
+
+
+/* FINAL BRAND PASS — one Duga blue + white only */
+:root {
+  --duga-blue: #1016a8;
+  --background: #ffffff;
+  --foreground: #1016a8;
+  --primary: #1016a8;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1016a8;
+  --muted: #ffffff;
+  --muted-foreground: #1016a8;
+  --card: #ffffff;
+  --card-foreground: #1016a8;
+  --border: #1016a8;
+  --input: #1016a8;
+  --ring: #1016a8;
+}
+html, body, .site-shell, main,
+.site-header, .site-footer, .section-block, .studio-section,
+.portfolio-section, .contact-section, .service-card, .process-card {
+  background: #ffffff !important;
+  color: #1016a8 !important;
+}
+.site-header { border-bottom: 1px solid #1016a8 !important; backdrop-filter: none !important; }
+.site-footer { border-top: 1px solid #1016a8 !important; }
+a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
+.hero-description, .portfolio-intro, .service-summary, .service-list,
+.process-card p, .site-footer p {
+  color: #1016a8;
+}
+.eyebrow, .eyebrow > span, .service-kicker, .service-list li::before,
+.process-number, .process-line, .hero-proof, .hero-proof i {
+  color: #1016a8 !important;
+  background-color: #1016a8 !important;
+}
+.hero-section, .portfolio-section, .section-block, .studio-section {
+  background: #ffffff !important;
+}
+.hero-section::before, .hero-section::after, .hero-orb,
+.visual-ring, .floating-note, .capability-strip, .capability-strip::before,
+.capability-strip::after, .manifesto-stamp {
+  display: none !important;
+}
+.hero-title, .hero-title span, .portfolio-title, .portfolio-title span,
+.section-title, .service-content h3, .manifesto-title, .manifesto-title span,
+.contact-content h2, .contact-content h2 span {
+  color: #1016a8 !important;
+}
+.hero-description, .portfolio-intro, .section-intro, .service-summary,
+.service-list, .process-card p, .manifesto-aside, .site-footer p {
+  color: #1016a8 !important;
+  opacity: 1 !important;
+}
+.button-primary, .nav-cta, .nav-cta-mobile, .service-number,
+.service-image-link, .portfolio-arrow {
+  background: #1016a8 !important;
+  color: #ffffff !important;
+  border: 1px solid #1016a8 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.button-text { color: #1016a8 !important; }
+.hero-image-frame, .portfolio-tile, .service-image-wrap,
+.service-card, .process-card {
+  border: 1px solid #1016a8 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.hero-image, .portfolio-tile img, .service-image {
+  filter: grayscale(1) !important;
+  opacity: 1 !important;
+  transition: transform .45s ease !important;
+}
+.hero-image-shade, .portfolio-tile::after {
+  display: none !important;
+  background: transparent !important;
+  opacity: 0 !important;
+}
+.portfolio-tile:hover img, .service-card:hover .service-image {
+  filter: grayscale(1) !important;
+  transform: scale(1.025);
+}
+.portfolio-overlay { background: #1016a8 !important; color: #ffffff !important; }
+.portfolio-overlay * { color: #ffffff !important; }
+.portfolio-arrow { background: #ffffff !important; color: #1016a8 !important; }
+.manifesto-section, .contact-panel {
+  background: #1016a8 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.manifesto-section *, .contact-panel *, .manifesto-section .eyebrow,
+.contact-panel .eyebrow, .contact-content h2, .contact-content h2 span,
+.contact-content p {
+  color: #ffffff !important;
+}
+.contact-panel .button-primary { background: #ffffff !important; color: #1016a8 !important; border-color: #ffffff !important; }
+.studio-section { background: #ffffff !important; }
+.service-image-wrap { background: #ffffff !important; }
+.process-card { background: #ffffff !important; }
+::selection { background: #1016a8 !important; color: #ffffff !important; }
+
+@media (max-width: 767px) {
+  .hero-section > div.relative { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; gap: 1.5rem !important; }
+  .hero-image-frame { aspect-ratio: 1.12 !important; border-radius: 0 !important; box-shadow: none !important; }
+  .hero-image-caption { background: #1016a8 !important; color: #ffffff !important; }
+  .portfolio-grid { grid-template-columns: 1fr 1fr !important; gap: .65rem !important; }
+  .portfolio-tile, .portfolio-tile-large { aspect-ratio: .78 !important; margin: 0 !important; }
+  .portfolio-overlay { left: .7rem !important; right: .5rem !important; bottom: .7rem !important; padding: .6rem !important; }
+  .portfolio-overlay strong { font-size: 1.05rem !important; }
+  .portfolio-overlay em { font-size: .7rem !important; }
+  .portfolio-overlay small { font-size: .55rem !important; }
+  .portfolio-arrow { width: 2rem !important; height: 2rem !important; top: .5rem !important; right: .5rem !important; }
+}
