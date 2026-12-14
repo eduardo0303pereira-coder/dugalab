@@ -6,7 +6,7 @@ import hero from "@/assets/hero.jpg.asset.json";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
-const description = "Estúdio criativo de audiovisual e design. Transformamos ideias em filmes, conteúdos e identidades visuais que aproximam marcas e pessoas.";
+const description = "A Duga Lab ajuda empresas e pequenos negócios a fortalecer sua marca e divulgar seus produtos e serviços com vídeos, design, sites e conteúdo para Instagram.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -34,29 +34,29 @@ const navigation = [
 ];
 
 const capabilities = [
-  "Filmes de marca",
+  "Vídeos para Instagram",
+  "Design para marcas",
+  "Criação de sites",
   "Identidade visual",
-  "Conteúdo digital",
-  "Fotografia",
-  "Motion design",
-  "Direção criativa",
+  "Cobertura de Stories",
+  "Edição de fotos",
 ];
 
 const services = [
   {
     number: "01",
-    name: "Audiovisual",
-    summary: "Histórias que prendem o olhar e fazem sua marca ser lembrada.",
-    items: ["Filmes institucionais e comerciais", "Conteúdo para redes sociais", "Fotografia e cobertura", "Edição, cor e finalização"],
+    name: "Vídeos & Conteúdo",
+    summary: "Conteúdo profissional para apresentar seu negócio, divulgar seus produtos e aproximar sua marca dos clientes.",
+    items: ["Reels e vídeos para Instagram", "Vídeos institucionais e comerciais", "Cobertura de eventos e Stories", "Edição de vídeos e fotos"],
     image: edit.url,
     alt: "Estação de edição audiovisual com monitores e linha do tempo de vídeo",
     anchor: "#audiovisual",
   },
   {
     number: "02",
-    name: "Design",
-    summary: "Uma presença visual consistente, do primeiro contato ao último detalhe.",
-    items: ["Identidade visual e branding", "Design para redes sociais", "Materiais impressos", "Motion e peças digitais"],
+    name: "Design & Presença Digital",
+    summary: "Uma marca bem apresentada transmite confiança. Criamos materiais para sua empresa se comunicar com profissionalismo.",
+    items: ["Criação de identidade visual", "Artes e materiais para redes sociais", "Criação de sites e páginas", "Design gráfico e edição de fotos"],
     image: design.url,
     alt: "Composição de materiais gráficos e identidade visual",
     anchor: "#design",
@@ -64,10 +64,10 @@ const services = [
 ];
 
 const steps = [
-  { number: "01", title: "Imersão", text: "A gente entende seu momento, seus objetivos e a mensagem que precisa chegar." },
-  { number: "02", title: "Direção", text: "Organizamos as ideias em um conceito, uma linguagem e um plano claro." },
-  { number: "03", title: "Criação", text: "Produzimos com cuidado em cada etapa, do primeiro rascunho à finalização." },
-  { number: "04", title: "Entrega", text: "Tudo pronto para ganhar vida nos canais e formatos certos." },
+  { number: "01", title: "Imersão", text: "Conhecemos sua empresa, seu público e o que você precisa divulgar." },
+  { number: "02", title: "Direção", text: "Definimos a melhor forma de apresentar sua marca e conversar com seus clientes." },
+  { number: "03", title: "Criação", text: "Criamos vídeos, artes, fotos ou páginas com atenção à identidade do seu negócio." },
+  { number: "04", title: "Entrega", text: "Entregamos os materiais prontos para sua empresa divulgar e fortalecer sua presença digital." },
 ];
 
 function Eyebrow({ children }: { children: string }) {
@@ -117,26 +117,26 @@ function Index() {
           <div className="hero-orb hero-orb-two" />
           <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-14 md:grid-cols-[1.02fr_0.98fr] md:items-center md:px-8 md:pb-24 md:pt-20">
             <div className="hero-copy relative z-10">
-              <Eyebrow>Estúdio criativo · Audiovisual + Design</Eyebrow>
+              <Eyebrow>Marketing · Audiovisual · Design</Eyebrow>
               <h1 className="hero-title mt-7">
-                Ideias ganham forma. <span>Histórias ganham movimento.</span>
+                Sua marca precisa aparecer. <span>E ser lembrada.</span>
               </h1>
               <p className="hero-description mt-7 max-w-xl">
                 A Duga Lab conecta estratégia, audiovisual e design para transformar boas ideias em experiências visuais que ficam.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <a href="#servicos" className="button-primary">
-                  Explore nosso universo <ArrowIcon />
+                  Conheça nossos serviços <ArrowIcon />
                 </a>
                 <a href="#processo" className="button-text">
-                  Como trabalhamos <span aria-hidden="true">↗</span>
+                  Conheça a Duga <span aria-hidden="true">↗</span>
                 </a>
               </div>
               <div className="hero-proof mt-12 flex flex-wrap items-center gap-x-7 gap-y-3">
-                <span><i /> Ideia</span>
-                <span><i /> Conceito</span>
-                <span><i /> Criação</span>
-                <span><i /> Impacto</span>
+                <span><i /> Estratégia</span>
+                <span><i /> Conteúdo</span>
+                <span><i /> Presença</span>
+                <span><i /> Resultado</span>
               </div>
             </div>
 
@@ -153,16 +153,16 @@ function Index() {
                 <div className="hero-image-shade" />
                 <div className="hero-image-caption">
                   <span className="caption-dot" />
-                  <span>CRIATIVIDADE EM MOVIMENTO</span>
+                  <span>SUA MARCA EM MOVIMENTO</span>
                 </div>
               </div>
               <div className="floating-note floating-note-top">
                 <span className="note-icon">✳</span>
-                <span><strong>Uma ideia.</strong><small>Mil possibilidades.</small></span>
+                <span><strong>Seu negócio.</strong><small>Novas possibilidades.</small></span>
               </div>
               <div className="floating-note floating-note-bottom">
                 <span className="note-index">D / L</span>
-                <span><strong>Feito para conectar.</strong><small>Do conceito à entrega.</small></span>
+                <span><strong>Comunicação com propósito.</strong><small>Da ideia à divulgação.</small></span>
                 <ArrowIcon />
               </div>
               <div className="visual-ring" aria-hidden="true" />
@@ -172,7 +172,7 @@ function Index() {
 
         <section className="capability-strip" aria-label="Áreas de atuação">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-7 gap-y-4 px-5 py-6 md:px-8">
-            <span className="strip-label">O que move a gente</span>
+            <span className="strip-label">Soluções para sua marca</span>
             <div className="flex flex-1 flex-wrap justify-start gap-x-7 gap-y-3 md:justify-end">
               {capabilities.map((item) => (
                 <span key={item} className="capability-item"><i />{item}</span>
@@ -185,11 +185,11 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
             <div className="section-heading grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
               <div>
-                <Eyebrow>O que fazemos</Eyebrow>
-                <h2 className="section-title mt-5">Criatividade com intenção.</h2>
+                <Eyebrow>Como podemos ajudar seu negócio</Eyebrow>
+                <h2 className="section-title mt-5">Tudo para sua marca se comunicar melhor.</h2>
               </div>
               <p className="section-intro max-w-2xl md:justify-self-end">
-                Cada projeto pede um olhar. Reunimos diferentes habilidades em um só fluxo criativo para construir uma comunicação que tenha personalidade e propósito.
+                Da primeira impressão à divulgação nas redes sociais, criamos materiais que valorizam sua empresa, apresentam seus serviços e ajudam sua marca a se destacar.
               </p>
             </div>
 
@@ -222,12 +222,12 @@ function Index() {
         <section className="manifesto-section">
           <div className="manifesto-grid mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
             <div>
-              <Eyebrow>Nosso jeito de criar</Eyebrow>
-              <h2 className="manifesto-title mt-6">Não é só sobre <span>como parece.</span><br />É sobre o que faz sentir.</h2>
+              <Eyebrow>Por trás de cada projeto</Eyebrow>
+              <h2 className="manifesto-title mt-6">Sua marca não precisa <span>parecer igual a todas.</span><br />Ela precisa ter presença.</h2>
             </div>
             <div className="manifesto-aside">
-              <p>Uma imagem pode apresentar. Uma história pode aproximar. Um bom design pode fazer tudo isso funcionar junto.</p>
-              <p>É por isso que pensamos cada projeto por inteiro — com intenção, consistência e atenção ao que realmente importa.</p>
+              <p>Uma comunicação bem planejada ajuda seu negócio a ser reconhecido, transmitir confiança e criar conexão com quem pode se tornar cliente.</p>
+              <p>Por isso, unimos estratégia, criação e produção para que cada conteúdo tenha um objetivo e represente a qualidade do seu trabalho.</p>
               <a href="#processo" className="button-text">Conheça nosso processo <span aria-hidden="true">↗</span></a>
             </div>
             <div className="manifesto-stamp" aria-hidden="true">DUGA<br />LAB<span>®</span></div>
@@ -238,7 +238,7 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
             <div className="process-heading">
               <Eyebrow>Nosso processo</Eyebrow>
-              <h2 className="section-title mt-5 max-w-2xl">Clareza para criar. Liberdade para surpreender.</h2>
+              <h2 className="section-title mt-5 max-w-2xl">Um processo simples, do primeiro contato à entrega.</h2>
             </div>
             <ol className="process-grid mt-14">
               {steps.map((step) => (
@@ -256,19 +256,19 @@ function Index() {
         <section id="estudio" className="studio-section scroll-mt-24">
           <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 md:grid-cols-[1fr_0.8fr] md:items-end md:px-8 md:py-24">
             <div>
-              <Eyebrow>O estúdio</Eyebrow>
-              <h2 className="section-title mt-5">Pequeno no formato. Gigante nas possibilidades.</h2>
+              <Eyebrow>Quem vai cuidar da sua comunicação</Eyebrow>
+              <h2 className="section-title mt-5">Criatividade e estratégia para valorizar o seu negócio.</h2>
             </div>
-            <p className="section-intro">Somos um laboratório criativo próximo de cada projeto. Aqui, vídeo e design conversam desde o começo para que cada detalhe tenha o mesmo propósito: dar vida a ideias relevantes.</p>
+            <p className="section-intro">A Duga Lab trabalha ao lado de empresas e pequenos negócios que querem se apresentar melhor, divulgar seus serviços e construir uma presença digital profissional. Cada projeto é pensado de acordo com a realidade e os objetivos de cada marca.</p>
           </div>
         </section>
 
         <section id="contato" className="contact-section scroll-mt-24">
           <div className="contact-panel mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="contact-content">
-              <Eyebrow>O próximo projeto começa aqui</Eyebrow>
-              <h2>Tem uma ideia?<br /><span>Vamos dar forma a ela.</span></h2>
-              <p>Conte o que você está imaginando. A gente gosta de transformar possibilidades em projetos reais.</p>
+              <Eyebrow>Vamos divulgar seu negócio?</Eyebrow>
+              <h2>Quer fortalecer sua marca?<br /><span>Vamos conversar.</span></h2>
+              <p>Conte um pouco sobre sua empresa e o que precisa divulgar. Vamos pensar juntos na melhor solução para sua marca.</p>
               <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="button-primary">Fale conosco <ArrowIcon /></a>
             </div>
             <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
