@@ -127,8 +127,6 @@ function Index() {
                 <span><i /> Resultado</span>
               </div>
             </div>
-
-            </div>
           </div>
         </section>
 
