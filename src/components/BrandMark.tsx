@@ -6,7 +6,7 @@ export function BrandMark({ className }: { className?: string }) {
         alt="Duga"
         width={220}
         height={110}
-        className="h-auto w-[150px] max-w-full object-contain"
+        className="h-auto w-[120px] max-w-full object-contain"
       />
     </span>
   );
