@@ -2503,3 +2503,126 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
   .contact-panel { grid-template-columns: 1fr !important; }
   .contact-mark { display: none !important; }
 }
+
+
+/* Global compact pass — consistent scale and spacing across every section */
+:root {
+  --duga-section-space: clamp(2.75rem, 5vw, 4.75rem);
+}
+main > section:not(.hero-section) .mx-auto.max-w-7xl {
+  padding-top: var(--duga-section-space) !important;
+  padding-bottom: var(--duga-section-space) !important;
+}
+.hero-section > div.relative {
+  padding-top: clamp(2.75rem, 5vw, 4.5rem) !important;
+  padding-bottom: clamp(2.75rem, 5vw, 4.5rem) !important;
+}
+.hero-title {
+  max-width: 12ch !important;
+  font-size: clamp(2.8rem, 6.2vw, 5.8rem) !important;
+  line-height: .94 !important;
+}
+.hero-description {
+  margin-top: 1.25rem !important;
+  font-size: clamp(1rem, 1.5vw, 1.2rem) !important;
+  line-height: 1.5 !important;
+}
+.portfolio-title,
+.manifesto-title {
+  font-size: clamp(2.5rem, 5.5vw, 5rem) !important;
+  line-height: .95 !important;
+}
+.portfolio-rail-head { margin-top: 2rem !important; }
+.portfolio-showcase { gap: 1rem !important; }
+.portfolio-project { min-width: 0 !important; }
+.project-preview { height: clamp(14rem, 25vw, 23rem) !important; }
+.project-caption {
+  min-height: 0 !important;
+  padding: clamp(1rem, 2vw, 1.5rem) !important;
+}
+.project-caption h3 {
+  margin-top: .65rem !important;
+  font-size: clamp(1.6rem, 3vw, 2.6rem) !important;
+  line-height: 1 !important;
+}
+.project-caption p {
+  margin-top: .7rem !important;
+  font-size: .92rem !important;
+  line-height: 1.5 !important;
+}
+.section-title {
+  font-size: clamp(2.2rem, 4.8vw, 4.4rem) !important;
+  line-height: .96 !important;
+}
+.section-intro { font-size: 1rem !important; line-height: 1.5 !important; }
+.service-grid { margin-top: 2.25rem !important; gap: 1.25rem !important; }
+.service-card { min-height: 0 !important; }
+.service-image-wrap { min-height: 16rem !important; }
+.service-content { padding: 1.25rem !important; gap: 1rem !important; }
+.service-content h3 { font-size: clamp(1.7rem, 3vw, 2.8rem) !important; }
+.service-summary { margin-top: .65rem !important; font-size: .9rem !important; }
+.service-list { margin-top: .7rem !important; }
+.manifesto-grid { min-height: 0 !important; }
+.manifesto-aside { font-size: 1rem !important; }
+.process-heading { gap: 1rem !important; }
+.process-grid { margin-top: 2rem !important; }
+.process-card { min-height: 9rem !important; padding: 1rem !important; }
+.process-line { margin: .65rem 0 !important; }
+.process-card h3 { font-size: 1.35rem !important; }
+.process-card p { font-size: .88rem !important; line-height: 1.45 !important; }
+.studio-section > div {
+  padding-top: 2.75rem !important;
+  padding-bottom: 2.75rem !important;
+}
+.studio-section .section-title { font-size: clamp(2rem, 4.5vw, 4rem) !important; }
+.contact-panel {
+  padding-top: 2.75rem !important;
+  padding-bottom: 2.75rem !important;
+}
+.contact-content h2 { font-size: clamp(2.4rem, 5.5vw, 5rem) !important; }
+.site-footer .footer-inner { padding-top: 1.75rem !important; padding-bottom: 1.25rem !important; }
+
+@media (max-width: 767px) {
+  :root { --duga-section-space: 2.5rem; }
+  .hero-section > div.relative {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.75rem !important;
+  }
+  .hero-title {
+    max-width: 11ch !important;
+    margin-top: 1.1rem !important;
+    font-size: clamp(2.65rem, 11vw, 4rem) !important;
+    line-height: .96 !important;
+  }
+  .hero-description { margin-top: 1rem !important; font-size: .98rem !important; }
+  .portfolio-title, .manifesto-title {
+    font-size: clamp(2.25rem, 9vw, 3.5rem) !important;
+  }
+  .portfolio-heading { display: grid !important; gap: .65rem !important; }
+  .portfolio-title { margin-top: .2rem !important; }
+  .portfolio-intro { margin-top: .2rem !important; font-size: .95rem !important; }
+  .portfolio-rail-head { margin-top: 1.5rem !important; }
+  .portfolio-showcase { grid-auto-columns: 84% !important; gap: .75rem !important; }
+  .project-preview { height: 13rem !important; }
+  .project-caption { padding: 1rem !important; }
+  .project-caption h3 { font-size: 1.65rem !important; }
+  .project-caption p { font-size: .86rem !important; }
+  .service-grid { margin-top: 1.5rem !important; }
+  .service-image-wrap { aspect-ratio: 1.55 !important; min-height: 0 !important; }
+  .service-content { padding: 1rem !important; }
+  .service-content h3 { font-size: 1.8rem !important; }
+  .service-summary { font-size: .86rem !important; }
+  .service-list li { font-size: .72rem !important; }
+  .manifesto-grid { gap: 1rem !important; }
+  .process-heading .section-title { margin-top: .75rem !important; font-size: clamp(2.15rem, 8.5vw, 3.2rem) !important; }
+  .process-grid { margin-top: 1.5rem !important; }
+  .process-card { min-height: 8rem !important; padding: .8rem !important; }
+  .process-card h3 { font-size: 1.2rem !important; }
+  .process-card p { font-size: .78rem !important; }
+  .studio-section > div { padding-top: 2.25rem !important; padding-bottom: 2.25rem !important; }
+  .studio-section .section-title { font-size: clamp(1.9rem, 7.5vw, 2.8rem) !important; }
+  .studio-section .section-intro { font-size: .84rem !important; }
+  .contact-panel { padding: 2.25rem 1.25rem !important; }
+  .contact-content h2 { font-size: clamp(2.2rem, 9vw, 3.5rem) !important; }
+  .site-footer .footer-inner { padding-top: 1.5rem !important; }
+}
