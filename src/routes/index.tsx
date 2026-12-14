@@ -119,10 +119,10 @@ function Index() {
             <div className="hero-copy relative z-10">
               <Eyebrow>Marketing · Audiovisual · Design</Eyebrow>
               <h1 className="hero-title mt-7">
-                Sua marca em destaque. <span>No digital e além.</span>
+                Sua marca fora do automático. <span>Ideias em movimento.</span>
               </h1>
               <p className="hero-description mt-7 max-w-xl">
-                Conteúdo e design para divulgar seu negócio, valorizar sua marca e conquistar espaço no digital.
+                Audiovisual e design para transformar ideias em conteúdo que chama atenção e marcas que ficam na memória.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <a href="#servicos" className="button-primary">
@@ -186,7 +186,7 @@ function Index() {
             <div className="section-heading grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
               <div>
                 <Eyebrow>Como podemos ajudar seu negócio</Eyebrow>
-                <h2 className="section-title mt-5">Soluções para sua marca.</h2>
+                <h2 className="section-title mt-5">Criatividade que coloca sua marca em cena.</h2>
               </div>
               <p className="section-intro max-w-2xl md:justify-self-end">
                 Vídeos, design, identidade visual e sites para sua empresa.
