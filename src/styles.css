@@ -1512,3 +1512,185 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   .project-caption h3 { font-size: 1.85rem !important; }
   .project-caption p { font-size: .86rem !important; }
 }
+
+/* Final portfolio cleanup: static previews, no nested scrolling */
+.portfolio-showcase {
+  grid-auto-columns: minmax(290px, 38%) !important;
+  gap: 1rem !important;
+  padding-bottom: .85rem !important;
+}
+.portfolio-project {
+  overflow: hidden;
+  border: 1px solid #020963 !important;
+  background: #ffffff !important;
+}
+.project-preview {
+  aspect-ratio: 1.28 / 1 !important;
+  height: auto !important;
+  overflow: hidden;
+  background: #ffffff;
+}
+.project-static {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+.static-browser {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+  height: 2rem;
+  flex: 0 0 2rem;
+  padding: 0 .75rem;
+  background: #101010;
+  color: #ffffff;
+}
+.static-browser > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #777777;
+}
+.static-browser b {
+  margin-left: .5rem;
+  font-size: .58rem;
+  letter-spacing: .12em;
+}
+.static-nav {
+  padding: .55rem .8rem;
+  background: #050505;
+  color: #ffffff;
+  font-size: .55rem;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.naval-static { background: #080808; color: #ffffff; }
+.naval-static .static-browser { border-bottom: 1px solid #292929; }
+.naval-static-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: .5rem;
+  padding: 1rem 1.2rem;
+  background: linear-gradient(135deg, #141414, #050505 70%);
+}
+.naval-static-copy small {
+  max-width: 20rem;
+  color: #ef1d2b;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+}
+.naval-static-copy strong {
+  max-width: 14ch;
+  color: #ffffff;
+  font-size: clamp(1.4rem, 3vw, 2.8rem);
+  font-weight: 900;
+  line-height: .9;
+  letter-spacing: -.06em;
+}
+.naval-static-copy em {
+  color: #ef1d2b;
+  font-size: clamp(1.2rem, 2.6vw, 2.3rem);
+  font-style: normal;
+  font-weight: 900;
+  line-height: .9;
+}
+.mach-static { background: #111111; color: #ffffff; }
+.mach-static .static-browser { border-bottom: 1px solid #333333; }
+.mach-static-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: .75rem;
+  padding: 1.1rem 1.3rem;
+  background: radial-gradient(ellipse at 75% 80%, #333333, #111111 68%);
+}
+.mach-static-copy small {
+  color: #ffffff;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.mach-static-copy strong {
+  max-width: 15ch;
+  color: #ffffff;
+  font-size: clamp(1.45rem, 3.2vw, 2.8rem);
+  font-weight: 900;
+  line-height: .94;
+  letter-spacing: -.05em;
+}
+.mach-static-copy > span {
+  color: #d7d7d7;
+  font-size: .55rem;
+  letter-spacing: .08em;
+}
+.art-static {
+  justify-content: space-between;
+  padding: .9rem 1rem;
+  background: #ffffff;
+  color: #090f77;
+}
+.art-static::before {
+  content: "";
+  position: absolute;
+  inset: 25% -10% 10%;
+  background: #174dbb;
+  transform: skewY(-12deg);
+}
+.art-static-top, .art-static-ball, .art-static-title, .art-static-foot {
+  position: relative;
+  z-index: 1;
+}
+.art-static-top {
+  display: flex;
+  justify-content: space-between;
+  color: #090f77;
+  font-size: .62rem;
+  font-weight: 900;
+  letter-spacing: .1em;
+}
+.art-static-top span { font-size: .5rem; }
+.art-static-ball {
+  position: absolute;
+  top: 10%;
+  right: 12%;
+  color: #f5cf00;
+  font-size: 3.3rem;
+  text-shadow: 2px 2px #090f77;
+}
+.art-static-title {
+  margin-top: auto;
+  color: #ffffff;
+  font-size: clamp(1.3rem, 3vw, 2.5rem);
+  font-weight: 900;
+  line-height: .9;
+  letter-spacing: -.045em;
+}
+.art-static-title strong { color: #ffdf00; }
+.art-static-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: .75rem;
+  color: #090f77;
+  font-size: .52rem;
+  font-weight: 900;
+  letter-spacing: .06em;
+}
+.project-caption { min-height: 12.5rem !important; }
+.project-caption p { max-width: 32ch; }
+@media (max-width: 767px) {
+  .portfolio-showcase {
+    grid-auto-columns: 84% !important;
+    gap: .85rem !important;
+  }
+  .project-preview { aspect-ratio: 1.2 / 1 !important; }
+  .project-caption { min-height: 12.5rem !important; }
+}
