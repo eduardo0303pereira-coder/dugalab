@@ -91,7 +91,7 @@ function Index() {
   return (
     <div className="site-shell min-h-screen overflow-x-clip bg-background text-foreground">
       <header className="site-header sticky top-0 z-30">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 md:px-8">
           <a href="#inicio" aria-label="Duga Lab — início" className="brand-link">
             <BrandMark />
           </a>
