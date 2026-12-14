@@ -41,7 +41,7 @@ const services = [
     name: "Audiovisual",
     summary: "Vídeos que apresentam sua marca, contam histórias e aproximam seu público.",
     items: ["Reels e vídeos curtos", "Vídeos comerciais", "Cobertura de eventos", "Edição de vídeo e foto"],
-    image: edit.url,
+    image: "/IMG_1096.jpeg",
     alt: "Estação de edição audiovisual",
     anchor: "#portfolio",
   },
