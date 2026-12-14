@@ -1853,3 +1853,71 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
     padding-bottom: 2.5rem !important;
   }
 }
+
+
+/* Compact, structured Duga Lab footer */
+.site-footer {
+  border-top: 1px solid #020963 !important;
+  background: #ffffff !important;
+  color: #020963 !important;
+}
+.footer-inner { padding-top: 2.5rem !important; padding-bottom: 1.25rem !important; }
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(14rem, 1.5fr) minmax(8rem, .65fr) minmax(12rem, .9fr);
+  gap: 2rem;
+  align-items: start;
+}
+.footer-brand { max-width: 19rem; }
+.footer-brand p {
+  max-width: 17rem;
+  margin-top: .8rem !important;
+  color: #020963 !important;
+  font-size: .82rem;
+  line-height: 1.5 !important;
+}
+.footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; }
+.footer-column > span {
+  margin-bottom: .3rem;
+  color: #020963;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.footer-column > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: #020963 !important;
+  font-size: .82rem;
+  line-height: 1.4;
+  transition: opacity .2s ease;
+}
+.footer-column > a:hover, .footer-bottom a:hover { opacity: .65; }
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgb(2 9 99 / 20%);
+}
+.footer-bottom p, .footer-bottom a {
+  margin: 0 !important;
+  color: #020963 !important;
+  font-size: .68rem;
+  line-height: 1.4 !important;
+}
+.footer-bottom a { font-weight: 700; }
+@media (max-width: 767px) {
+  .footer-inner { padding-top: 2rem !important; padding-bottom: 1rem !important; }
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.6rem 1rem;
+  }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-brand p { margin-top: .55rem !important; }
+  .footer-bottom { margin-top: 1.5rem; align-items: flex-start; }
+  .footer-bottom p, .footer-bottom a { font-size: .62rem; }
+}
