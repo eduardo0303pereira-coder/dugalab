@@ -20,8 +20,6 @@ export const Route = createFileRoute("/")({
       { property: "og:image", content: "https://dugalab.lovable.app/CE0D5223-43A2-456E-A22F-3486CE770CAD.png?v=4" },
       { property: "og:image:alt", content: "Logo vertical Duga Lab" },
       { property: "og:image:type", content: "image/png" },
-      { property: "og:image:width", content: "600" },
-      { property: "og:image:height", content: "600" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:image", content: "https://dugalab.lovable.app/CE0D5223-43A2-456E-A22F-3486CE770CAD.png?v=4" },
     ],
