@@ -33,14 +33,7 @@ const navigation = [
   { href: "#estudio", label: "O estúdio" },
 ];
 
-const capabilities = [
-  "Vídeos para Instagram",
-  "Design para marcas",
-  "Criação de sites",
-  "Identidade visual",
-  "Cobertura de Stories",
-  "Edição de fotos",
-];
+
 
 const services = [
   {
