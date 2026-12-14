@@ -230,11 +230,11 @@ function Index() {
         <section className="manifesto-section">
           <div className="manifesto-grid mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
             <div>
-              <Eyebrow>Por trás de cada projeto</Eyebrow>
-              <h2 className="manifesto-title mt-6">Sua marca não precisa <span>parecer igual a todas.</span><br />Ela precisa ter presença.</h2>
+              <Eyebrow>O jeito Duga de criar</Eyebrow>
+              <h2 className="manifesto-title mt-4">Ideias com identidade. <span>Conteúdo com intenção.</span></h2>
             </div>
             <div className="manifesto-aside">
-              <p>Conceito, imagem e movimento para comunicar com personalidade.</p>
+              <p>Design e audiovisual que traduzem a essência de cada marca.</p>
             </div>
             <div className="manifesto-stamp" aria-hidden="true">DUGA<br />LAB<span>®</span></div>
           </div>
@@ -272,8 +272,8 @@ function Index() {
         <section id="contato" className="contact-section scroll-mt-24">
           <div className="contact-panel mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="contact-content">
-              <Eyebrow>Contato</Eyebrow>
-              <h2>Tem uma ideia?<br /><span>Vamos criar.</span></h2>
+              <p className="contact-eyebrow">VAMOS CONVERSAR?</p>
+              <h2>Conte sua ideia.<br /><span>A gente cria junto.</span></h2>
               <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="button-primary">Fale conosco <ArrowIcon /></a>
             </div>
             <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
