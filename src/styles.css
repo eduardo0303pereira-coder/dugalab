@@ -612,14 +612,14 @@ body, .site-shell, .section-block, .contact-section {
 :root {
   --background: #ffffff;
   --foreground: #10165f;
-  --primary: #1016a8;
+  --primary: #020963;
   --primary-foreground: #ffffff;
   --secondary: #eef0ff;
-  --secondary-foreground: #1016a8;
+  --secondary-foreground: #020963;
   --muted: #f5f6ff;
   --muted-foreground: #555b86;
   --border: #dfe2ff;
-  --ring: #1016a8;
+  --ring: #020963;
 }
 html, body, .site-shell, .section-block, .contact-section {
   background: #ffffff !important;
@@ -628,7 +628,7 @@ html, body, .site-shell, .section-block, .contact-section {
 .manifesto-section,
 .contact-panel,
 .capability-strip {
-  background: #1016a8 !important;
+  background: #020963 !important;
   background-image: none !important;
 }
 .hero-section::before,
@@ -649,15 +649,15 @@ html, body, .site-shell, .section-block, .contact-section {
   background: #eef0ff !important;
 }
 .process-line {
-  background: #1016a8 !important;
+  background: #020963 !important;
 }
 .contact-panel {
-  background-color: #1016a8 !important;
+  background-color: #020963 !important;
   background-image: none !important;
   box-shadow: none !important;
 }
 .manifesto-section {
-  background-color: #1016a8 !important;
+  background-color: #020963 !important;
   background-image: none !important;
 }
 .site-header, .site-footer, .service-card, .process-card {
@@ -684,14 +684,14 @@ html, body, .site-shell, .section-block, .contact-section {
 :root {
   --background: #ffffff;
   --foreground: #10165f;
-  --primary: #1016a8;
+  --primary: #020963;
   --primary-foreground: #ffffff;
   --secondary: #eef0ff;
-  --secondary-foreground: #1016a8;
+  --secondary-foreground: #020963;
   --muted: #f6f7ff;
   --muted-foreground: #4f5686;
   --border: #dfe2ff;
-  --ring: #1016a8;
+  --ring: #020963;
 }
 html, body, .site-shell, main, .section-block, .contact-section {
   background: #ffffff !important;
@@ -700,18 +700,18 @@ html, body, .site-shell, main, .section-block, .contact-section {
 * { background-image: none !important; }
 .site-header {
   background: #ffffff !important;
-  border-bottom: 1px solid #1016a8 !important;
+  border-bottom: 1px solid #020963 !important;
 }
 .site-header > div { min-height: 68px; }
 .site-header .brand-link img { width: 86px !important; }
 .nav-link, .site-footer .nav-link { color: #10165f !important; }
 .nav-cta, .button-primary {
   color: #ffffff !important;
-  background: #1016a8 !important;
-  border: 1px solid #1016a8 !important;
+  background: #020963 !important;
+  border: 1px solid #020963 !important;
   border-radius: 0 !important;
 }
-.button-text { color: #1016a8 !important; }
+.button-text { color: #020963 !important; }
 
 /* Large editorial opening with a clean white canvas */
 .hero-section {
@@ -719,7 +719,7 @@ html, body, .site-shell, main, .section-block, .contact-section {
   overflow: hidden;
   color: #10165f !important;
   background: #ffffff !important;
-  border-bottom: 1px solid #1016a8;
+  border-bottom: 1px solid #020963;
 }
 .hero-section::before {
   content: "DUGA LAB  /  IDEIAS EM MOVIMENTO";
@@ -754,11 +754,11 @@ html, body, .site-shell, main, .section-block, .contact-section {
 }
 .hero-copy { max-width: 42rem; }
 .eyebrow {
-  color: #1016a8 !important;
+  color: #020963 !important;
   font-weight: 800;
   letter-spacing: .16em;
 }
-.eyebrow > span { background: #1016a8 !important; }
+.eyebrow > span { background: #020963 !important; }
 .hero-title {
   color: #10165f !important;
   max-width: 10ch !important;
@@ -767,13 +767,13 @@ html, body, .site-shell, main, .section-block, .contact-section {
   letter-spacing: -.085em !important;
   font-weight: 900 !important;
 }
-.hero-title span { color: #1016a8 !important; text-shadow: none !important; }
+.hero-title span { color: #020963 !important; text-shadow: none !important; }
 .hero-description { color: #4f5686 !important; max-width: 30rem; }
 .hero-proof { color: #10165f !important; }
-.hero-proof i { background: #1016a8 !important; box-shadow: none !important; }
+.hero-proof i { background: #020963 !important; box-shadow: none !important; }
 .hero-image-frame {
   position: relative;
-  border: 2px solid #1016a8 !important;
+  border: 2px solid #020963 !important;
   border-radius: 0 0 4rem 0 !important;
   box-shadow: 12px 12px 0 #eef0ff !important;
   transform: rotate(1.2deg) !important;
@@ -783,7 +783,7 @@ html, body, .site-shell, main, .section-block, .contact-section {
 .hero-image-shade { background: rgba(16,22,168,.12) !important; }
 .hero-image-caption { color: #ffffff !important; }
 .floating-note {
-  background: #1016a8 !important;
+  background: #020963 !important;
   color: #ffffff !important;
   border: 1px solid #ffffff !important;
   border-radius: 0 !important;
@@ -792,13 +792,13 @@ html, body, .site-shell, main, .section-block, .contact-section {
   animation: none !important;
 }
 .floating-note strong, .floating-note small { color: #ffffff !important; }
-.note-icon { background: #ffffff !important; color: #1016a8 !important; }
+.note-icon { background: #ffffff !important; color: #020963 !important; }
 .note-index { border-color: #ffffff !important; color: #ffffff !important; }
-.visual-ring { border: 1px solid #1016a8 !important; animation: none !important; }
+.visual-ring { border: 1px solid #020963 !important; animation: none !important; }
 
 /* A single blue band for services, with a quiet white ticker-free layout */
 .capability-strip {
-  background: #1016a8 !important;
+  background: #020963 !important;
   border: 0 !important;
 }
 .capability-strip::after { display: none !important; }
@@ -809,25 +809,25 @@ html, body, .site-shell, main, .section-block, .contact-section {
 .section-intro { color: #4f5686 !important; }
 .service-card {
   background: #ffffff !important;
-  border: 1px solid #1016a8 !important;
+  border: 1px solid #020963 !important;
   border-radius: 0 !important;
   box-shadow: 6px 6px 0 #eef0ff !important;
 }
-.service-image-wrap { background: #1016a8 !important; border-radius: 0 !important; }
+.service-image-wrap { background: #020963 !important; border-radius: 0 !important; }
 .service-image { filter: grayscale(1) contrast(1.06) !important; }
 .service-card:hover .service-image { filter: grayscale(.35) contrast(1.08) !important; }
 .service-number, .service-image-link {
-  background: #1016a8 !important;
+  background: #020963 !important;
   color: #ffffff !important;
   border-radius: 0 !important;
 }
-.service-kicker, .service-list li::before { color: #1016a8 !important; }
+.service-kicker, .service-list li::before { color: #020963 !important; }
 .service-content h3 { color: #10165f !important; }
 .service-list { color: #4f5686 !important; }
 
 /* Manifesto as a bold cobalt poster, not a gradient panel */
 .manifesto-section {
-  background: #1016a8 !important;
+  background: #020963 !important;
   border: 0 !important;
 }
 .manifesto-title, .manifesto-aside, .manifesto-section .eyebrow { color: #ffffff !important; }
@@ -836,26 +836,26 @@ html, body, .site-shell, main, .section-block, .contact-section {
 .manifesto-aside .button-text { color: #ffffff !important; }
 .process-card {
   background: #ffffff !important;
-  border: 1px solid #1016a8 !important;
+  border: 1px solid #020963 !important;
   border-radius: 0 !important;
   box-shadow: 5px 5px 0 #eef0ff !important;
 }
-.process-number { color: #1016a8 !important; }
-.process-line { background: #1016a8 !important; }
+.process-number { color: #020963 !important; }
+.process-line { background: #020963 !important; }
 .process-card h3 { color: #10165f !important; }
 .process-card p { color: #4f5686 !important; }
 .studio-section { background: #eef0ff !important; }
 .contact-panel {
-  background: #1016a8 !important;
+  background: #020963 !important;
   border: 0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 .contact-content h2, .contact-content p, .contact-panel .eyebrow { color: #ffffff !important; }
 .contact-content h2 span { color: #dfe2ff !important; }
-.contact-panel .button-primary { background: #ffffff !important; color: #1016a8 !important; border-color: #ffffff !important; }
+.contact-panel .button-primary { background: #ffffff !important; color: #020963 !important; border-color: #ffffff !important; }
 .contact-mark { color: rgba(255,255,255,.12) !important; }
-.site-footer { background: #ffffff !important; border-top: 1px solid #1016a8 !important; }
+.site-footer { background: #ffffff !important; border-top: 1px solid #020963 !important; }
 .site-footer p { color: #4f5686 !important; }
 
 /* Mobile: keep the collage editorial, but never let floating labels cover the photo */
@@ -898,7 +898,7 @@ html, body, .site-shell, main, .section-block, .contact-section {
 }
 .strip-label {
   width: 100%;
-  color: #1016a8 !important;
+  color: #020963 !important;
   font-size: .72rem !important;
   letter-spacing: .18em !important;
   text-transform: uppercase;
@@ -912,7 +912,7 @@ html, body, .site-shell, main, .section-block, .contact-section {
   font-size: .92rem !important;
 }
 .capability-item i {
-  background: #1016a8 !important;
+  background: #020963 !important;
 }
 .section-heading { gap: 1.5rem !important; }
 .section-title {
@@ -967,7 +967,7 @@ html, body, .site-shell, main, .section-block, .contact-section {
   line-height: .92;
   letter-spacing: -.075em;
 }
-.portfolio-title span { color: #1016a8; }
+.portfolio-title span { color: #020963; }
 .portfolio-intro {
   max-width: 27rem;
   color: #4f5686;
@@ -986,8 +986,8 @@ html, body, .site-shell, main, .section-block, .contact-section {
   min-width: 0;
   overflow: hidden;
   aspect-ratio: 4 / 5;
-  background: #1016a8;
-  border: 1px solid #1016a8;
+  background: #020963;
+  border: 1px solid #020963;
   color: #ffffff;
   isolation: isolate;
 }
@@ -1040,7 +1040,7 @@ html, body, .site-shell, main, .section-block, .contact-section {
   place-items: center;
   width: 2.8rem;
   height: 2.8rem;
-  color: #1016a8;
+  color: #020963;
   background: #ffffff;
 }
 .portfolio-note {
@@ -1062,38 +1062,38 @@ html, body, .site-shell, main, .section-block, .contact-section {
 
 /* FINAL BRAND PASS — one Duga blue + white only */
 :root {
-  --duga-blue: #1016a8;
+  --duga-blue: #020963;
   --background: #ffffff;
-  --foreground: #1016a8;
-  --primary: #1016a8;
+  --foreground: #020963;
+  --primary: #020963;
   --primary-foreground: #ffffff;
   --secondary: #ffffff;
-  --secondary-foreground: #1016a8;
+  --secondary-foreground: #020963;
   --muted: #ffffff;
-  --muted-foreground: #1016a8;
+  --muted-foreground: #020963;
   --card: #ffffff;
-  --card-foreground: #1016a8;
-  --border: #1016a8;
-  --input: #1016a8;
-  --ring: #1016a8;
+  --card-foreground: #020963;
+  --border: #020963;
+  --input: #020963;
+  --ring: #020963;
 }
 html, body, .site-shell, main,
 .site-header, .site-footer, .section-block, .studio-section,
 .portfolio-section, .contact-section, .service-card, .process-card {
   background: #ffffff !important;
-  color: #1016a8 !important;
+  color: #020963 !important;
 }
-.site-header { border-bottom: 1px solid #1016a8 !important; backdrop-filter: none !important; }
-.site-footer { border-top: 1px solid #1016a8 !important; }
+.site-header { border-bottom: 1px solid #020963 !important; backdrop-filter: none !important; }
+.site-footer { border-top: 1px solid #020963 !important; }
 a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
 .hero-description, .portfolio-intro, .service-summary, .service-list,
 .process-card p, .site-footer p {
-  color: #1016a8;
+  color: #020963;
 }
 .eyebrow, .eyebrow > span, .service-kicker, .service-list li::before,
 .process-number, .process-line, .hero-proof, .hero-proof i {
-  color: #1016a8 !important;
-  background-color: #1016a8 !important;
+  color: #020963 !important;
+  background-color: #020963 !important;
 }
 .hero-section, .portfolio-section, .section-block, .studio-section {
   background: #ffffff !important;
@@ -1106,25 +1106,25 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
 .hero-title, .hero-title span, .portfolio-title, .portfolio-title span,
 .section-title, .service-content h3, .manifesto-title, .manifesto-title span,
 .contact-content h2, .contact-content h2 span {
-  color: #1016a8 !important;
+  color: #020963 !important;
 }
 .hero-description, .portfolio-intro, .section-intro, .service-summary,
 .service-list, .process-card p, .manifesto-aside, .site-footer p {
-  color: #1016a8 !important;
+  color: #020963 !important;
   opacity: 1 !important;
 }
 .button-primary, .nav-cta, .nav-cta-mobile, .service-number,
 .service-image-link, .portfolio-arrow {
-  background: #1016a8 !important;
+  background: #020963 !important;
   color: #ffffff !important;
-  border: 1px solid #1016a8 !important;
+  border: 1px solid #020963 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
-.button-text { color: #1016a8 !important; }
+.button-text { color: #020963 !important; }
 .hero-image-frame, .portfolio-tile, .service-image-wrap,
 .service-card, .process-card {
-  border: 1px solid #1016a8 !important;
+  border: 1px solid #020963 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
@@ -1142,11 +1142,11 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   filter: grayscale(1) !important;
   transform: scale(1.025);
 }
-.portfolio-overlay { background: #1016a8 !important; color: #ffffff !important; }
+.portfolio-overlay { background: #020963 !important; color: #ffffff !important; }
 .portfolio-overlay * { color: #ffffff !important; }
-.portfolio-arrow { background: #ffffff !important; color: #1016a8 !important; }
+.portfolio-arrow { background: #ffffff !important; color: #020963 !important; }
 .manifesto-section, .contact-panel {
-  background: #1016a8 !important;
+  background: #020963 !important;
   color: #ffffff !important;
   border: 0 !important;
   border-radius: 0 !important;
@@ -1157,16 +1157,16 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
 .contact-content p {
   color: #ffffff !important;
 }
-.contact-panel .button-primary { background: #ffffff !important; color: #1016a8 !important; border-color: #ffffff !important; }
+.contact-panel .button-primary { background: #ffffff !important; color: #020963 !important; border-color: #ffffff !important; }
 .studio-section { background: #ffffff !important; }
 .service-image-wrap { background: #ffffff !important; }
 .process-card { background: #ffffff !important; }
-::selection { background: #1016a8 !important; color: #ffffff !important; }
+::selection { background: #020963 !important; color: #ffffff !important; }
 
 @media (max-width: 767px) {
   .hero-section > div.relative { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; gap: 1.5rem !important; }
   .hero-image-frame { aspect-ratio: 1.12 !important; border-radius: 0 !important; box-shadow: none !important; }
-  .hero-image-caption { background: #1016a8 !important; color: #ffffff !important; }
+  .hero-image-caption { background: #020963 !important; color: #ffffff !important; }
   .portfolio-grid { grid-template-columns: 1fr 1fr !important; gap: .65rem !important; }
   .portfolio-tile, .portfolio-tile-large { aspect-ratio: .78 !important; margin: 0 !important; }
   .portfolio-overlay { left: .7rem !important; right: .5rem !important; bottom: .7rem !important; padding: .6rem !important; }
