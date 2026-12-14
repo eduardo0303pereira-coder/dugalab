@@ -5,9 +5,8 @@ import edit from "@/assets/edit.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
 import { BrandMark } from "@/components/BrandMark";
 
-const title = "Duga Lab — Audiovisual, design e ideias em movimento";
-const description =
-  "Um estúdio criativo que transforma ideias em filmes, conteúdo e identidades visuais.";
+const title = "DUGALAB";
+const description = "DUGALAB";
 
 export const Route = createFileRoute("/")({
   head: () => ({
