@@ -3,6 +3,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import design from "@/assets/design.jpg.asset.json";
 import edit from "@/assets/edit.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
+import audioVisualPhoto from "../../IMG_1096.jpeg";
+import designPhoto from "../../IMG_1097.jpeg";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
@@ -41,7 +43,7 @@ const services = [
     name: "Audiovisual",
     summary: "Vídeos que apresentam sua marca, contam histórias e aproximam seu público.",
     items: ["Reels e vídeos curtos", "Vídeos comerciais", "Cobertura de eventos", "Edição de vídeo e foto"],
-    image: "/IMG_1096.jpeg",
+    image: audioVisualPhoto,
     alt: "Estação de edição audiovisual",
     anchor: "#portfolio",
   },
@@ -50,7 +52,7 @@ const services = [
     name: "Design gráfico",
     summary: "Uma identidade visual consistente para sua marca se comunicar com personalidade.",
     items: ["Identidade visual", "Artes para redes sociais", "Peças de campanha", "Materiais digitais"],
-    image: "/IMG_1097.jpeg",
+    image: designPhoto,
     alt: "Composição visual de design gráfico",
     anchor: "#portfolio",
   },
