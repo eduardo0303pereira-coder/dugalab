@@ -6,7 +6,7 @@ import hero from "@/assets/hero.jpg.asset.json";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
-const description = "A Duga Lab ajuda empresas e pequenos negócios a fortalecer sua marca e divulgar seus produtos e serviços com vídeos, design, sites e conteúdo para Instagram.";
+const description = "Vídeos, design, identidade visual e sites para empresas e pequenos negócios. Sua marca mais profissional e presente no digital.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -46,8 +46,8 @@ const services = [
   {
     number: "01",
     name: "Vídeos & Conteúdo",
-    summary: "Conteúdo profissional para apresentar seu negócio, divulgar seus produtos e aproximar sua marca dos clientes.",
-    items: ["Reels e vídeos para Instagram", "Vídeos institucionais e comerciais", "Cobertura de eventos e Stories", "Edição de vídeos e fotos"],
+    summary: "Vídeos, Reels e cobertura para sua marca aparecer.",
+    items: ["Reels e vídeos", "Vídeos comerciais", "Stories e eventos", "Edição de fotos e vídeos"],
     image: edit.url,
     alt: "Estação de edição audiovisual com monitores e linha do tempo de vídeo",
     anchor: "#audiovisual",
@@ -55,8 +55,8 @@ const services = [
   {
     number: "02",
     name: "Design & Presença Digital",
-    summary: "Uma marca bem apresentada transmite confiança. Criamos materiais para sua empresa se comunicar com profissionalismo.",
-    items: ["Criação de identidade visual", "Artes e materiais para redes sociais", "Criação de sites e páginas", "Design gráfico e edição de fotos"],
+    summary: "Identidade visual, artes e sites com a cara do seu negócio.",
+    items: ["Identidade visual", "Artes para Instagram", "Sites e páginas", "Design e edição de fotos"],
     image: design.url,
     alt: "Composição de materiais gráficos e identidade visual",
     anchor: "#design",
@@ -64,10 +64,10 @@ const services = [
 ];
 
 const steps = [
-  { number: "01", title: "Imersão", text: "Conhecemos sua empresa, seu público e o que você precisa divulgar." },
-  { number: "02", title: "Direção", text: "Definimos a melhor forma de apresentar sua marca e conversar com seus clientes." },
-  { number: "03", title: "Criação", text: "Criamos vídeos, artes, fotos ou páginas com atenção à identidade do seu negócio." },
-  { number: "04", title: "Entrega", text: "Entregamos os materiais prontos para sua empresa divulgar e fortalecer sua presença digital." },
+  { number: "01", title: "Briefing", text: "Entendemos sua marca e seus objetivos." },
+  { number: "02", title: "Planejamento", text: "Definimos a melhor estratégia e linguagem." },
+  { number: "03", title: "Produção", text: "Criamos seus vídeos, artes, fotos ou site." },
+  { number: "04", title: "Entrega", text: "Tudo pronto para sua marca entrar em cena." },
 ];
 
 function Eyebrow({ children }: { children: string }) {
@@ -119,10 +119,10 @@ function Index() {
             <div className="hero-copy relative z-10">
               <Eyebrow>Marketing · Audiovisual · Design</Eyebrow>
               <h1 className="hero-title mt-7">
-                Sua marca precisa aparecer. <span>E ser lembrada.</span>
+                Sua marca em destaque. <span>No digital e além.</span>
               </h1>
               <p className="hero-description mt-7 max-w-xl">
-                A Duga Lab conecta estratégia, audiovisual e design para transformar boas ideias em experiências visuais que ficam.
+                Conteúdo e design para divulgar seu negócio, valorizar sua marca e conquistar espaço no digital.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <a href="#servicos" className="button-primary">
@@ -186,10 +186,10 @@ function Index() {
             <div className="section-heading grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
               <div>
                 <Eyebrow>Como podemos ajudar seu negócio</Eyebrow>
-                <h2 className="section-title mt-5">Tudo para sua marca se comunicar melhor.</h2>
+                <h2 className="section-title mt-5">Soluções para sua marca.</h2>
               </div>
               <p className="section-intro max-w-2xl md:justify-self-end">
-                Da primeira impressão à divulgação nas redes sociais, criamos materiais que valorizam sua empresa, apresentam seus serviços e ajudam sua marca a se destacar.
+                Vídeos, design, identidade visual e sites para sua empresa.
               </p>
             </div>
 
@@ -226,8 +226,8 @@ function Index() {
               <h2 className="manifesto-title mt-6">Sua marca não precisa <span>parecer igual a todas.</span><br />Ela precisa ter presença.</h2>
             </div>
             <div className="manifesto-aside">
-              <p>Uma comunicação bem planejada ajuda seu negócio a ser reconhecido, transmitir confiança e criar conexão com quem pode se tornar cliente.</p>
-              <p>Por isso, unimos estratégia, criação e produção para que cada conteúdo tenha um objetivo e represente a qualidade do seu trabalho.</p>
+              <p>Mais presença. Mais reconhecimento. Mais conexão com seus clientes.</p>
+              <p>Vídeos, design e presença digital em um só lugar.</p>
               <a href="#processo" className="button-text">Conheça nosso processo <span aria-hidden="true">↗</span></a>
             </div>
             <div className="manifesto-stamp" aria-hidden="true">DUGA<br />LAB<span>®</span></div>
@@ -238,7 +238,7 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
             <div className="process-heading">
               <Eyebrow>Nosso processo</Eyebrow>
-              <h2 className="section-title mt-5 max-w-2xl">Um processo simples, do primeiro contato à entrega.</h2>
+              <h2 className="section-title mt-5 max-w-2xl">Do briefing à entrega. Sem complicação.</h2>
             </div>
             <ol className="process-grid mt-14">
               {steps.map((step) => (
@@ -257,9 +257,9 @@ function Index() {
           <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 md:grid-cols-[1fr_0.8fr] md:items-end md:px-8 md:py-24">
             <div>
               <Eyebrow>Quem vai cuidar da sua comunicação</Eyebrow>
-              <h2 className="section-title mt-5">Criatividade e estratégia para valorizar o seu negócio.</h2>
+              <h2 className="section-title mt-5">Sua marca, com mais presença.</h2>
             </div>
-            <p className="section-intro">A Duga Lab trabalha ao lado de empresas e pequenos negócios que querem se apresentar melhor, divulgar seus serviços e construir uma presença digital profissional. Cada projeto é pensado de acordo com a realidade e os objetivos de cada marca.</p>
+            <p className="section-intro">Soluções criativas para empresas, empreendedores e pequenos negócios.</p>
           </div>
         </section>
 
@@ -267,8 +267,8 @@ function Index() {
           <div className="contact-panel mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="contact-content">
               <Eyebrow>Vamos divulgar seu negócio?</Eyebrow>
-              <h2>Quer fortalecer sua marca?<br /><span>Vamos conversar.</span></h2>
-              <p>Conte um pouco sobre sua empresa e o que precisa divulgar. Vamos pensar juntos na melhor solução para sua marca.</p>
+              <h2>Vamos colocar<br /><span>sua marca em destaque?</span></h2>
+              <p>Vamos dar mais visibilidade ao seu negócio?</p>
               <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="button-primary">Fale conosco <ArrowIcon /></a>
             </div>
             <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
