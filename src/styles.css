@@ -2421,3 +2421,85 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
   .service-visual-wrap { aspect-ratio: 1.35 !important; }
   .service-visual strong { font-size: clamp(4.2rem, 18vw, 6rem); }
 }
+
+
+/* Compact studio + contact rhythm: fewer stacked blocks on small screens */
+.studio-section > div {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.05fr) minmax(15rem, .95fr) !important;
+  align-items: end !important;
+  gap: clamp(1.5rem, 4vw, 4rem) !important;
+  padding-top: clamp(2.5rem, 5vw, 4rem) !important;
+  padding-bottom: clamp(2.5rem, 5vw, 4rem) !important;
+}
+.studio-section .section-title {
+  max-width: 10ch !important;
+  font-size: clamp(2.7rem, 5.4vw, 5rem) !important;
+  line-height: .9 !important;
+}
+.studio-section .section-intro {
+  max-width: 30rem !important;
+  margin: 0 !important;
+  padding-top: 1rem;
+  border-top: 1px solid var(--duga-blue);
+  font-size: clamp(1rem, 1.4vw, 1.2rem) !important;
+}
+.contact-panel {
+  min-height: 0 !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.2fr) minmax(8rem, .8fr) !important;
+  align-items: end !important;
+  gap: 1rem !important;
+  padding-top: clamp(2.5rem, 5vw, 4.5rem) !important;
+  padding-bottom: clamp(2.5rem, 5vw, 4.5rem) !important;
+}
+.contact-content h2 {
+  max-width: 12ch !important;
+  font-size: clamp(2.8rem, 6.5vw, 5.8rem) !important;
+  line-height: .9 !important;
+}
+.contact-mark {
+  align-self: center;
+  justify-self: end;
+  font-size: clamp(5rem, 12vw, 10rem) !important;
+}
+@media (max-width: 767px) {
+  .studio-section > div {
+    grid-template-columns: 1fr 1fr !important;
+    align-items: end !important;
+    gap: 1rem !important;
+    padding-top: 2.25rem !important;
+    padding-bottom: 2.25rem !important;
+  }
+  .studio-section .eyebrow { font-size: .55rem !important; }
+  .studio-section .section-title {
+    max-width: 9ch !important;
+    margin-top: .8rem !important;
+    font-size: clamp(1.8rem, 7vw, 2.7rem) !important;
+    line-height: .92 !important;
+  }
+  .studio-section .section-intro {
+    align-self: end;
+    padding-top: .7rem;
+    font-size: .82rem !important;
+    line-height: 1.4 !important;
+  }
+  .contact-panel {
+    grid-template-columns: minmax(0, 1fr) 5rem !important;
+    min-height: 0 !important;
+    padding: 2.5rem 1.25rem !important;
+  }
+  .contact-content h2 {
+    max-width: 11ch !important;
+    font-size: clamp(2.35rem, 9.5vw, 3.6rem) !important;
+    line-height: .91 !important;
+  }
+  .contact-mark { font-size: 4.5rem !important; }
+}
+@media (max-width: 380px) {
+  .studio-section > div { grid-template-columns: 1fr !important; }
+  .studio-section .section-title { max-width: 12ch !important; }
+  .studio-section .section-intro { max-width: 24rem !important; }
+  .contact-panel { grid-template-columns: 1fr !important; }
+  .contact-mark { display: none !important; }
+}
