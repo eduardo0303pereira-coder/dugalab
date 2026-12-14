@@ -28,8 +28,8 @@ export const Route = createFileRoute("/")({
 });
 
 const navigation = [
-  { href: "#servicos", label: "O que fazemos" },
-  { href: "#processo", label: "Nosso processo" },
+  { href: "#portfolio", label: "Portfólio" },
+  { href: "#servicos", label: "Serviços" },
   { href: "#estudio", label: "O estúdio" },
 ];
 
@@ -167,6 +167,38 @@ function Index() {
               </div>
               <div className="visual-ring" aria-hidden="true" />
             </div>
+          </div>
+        </section>
+
+
+        <section id="portfolio" className="portfolio-section scroll-mt-24">
+          <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
+            <div className="portfolio-heading">
+              <Eyebrow>O que fazemos acontecer</Eyebrow>
+              <h2 className="portfolio-title">Ideias que ganham <span>forma, cor e movimento.</span></h2>
+              <p className="portfolio-intro">Do primeiro conceito à entrega final: conteúdo visual pensado para colocar marcas em evidência.</p>
+            </div>
+            <div className="portfolio-grid mt-10">
+              <a href="#servicos" className="portfolio-tile portfolio-tile-large">
+                <img src={edit.url} alt="Produção e edição audiovisual" loading="lazy" />
+                <span className="portfolio-overlay">
+                  <small>01 / AUDIOVISUAL</small>
+                  <strong>Imagem em movimento.</strong>
+                  <em>Vídeos, Reels e conteúdo</em>
+                </span>
+                <span className="portfolio-arrow"><ArrowIcon /></span>
+              </a>
+              <a href="#servicos" className="portfolio-tile">
+                <img src={design.url} alt="Design e identidade visual" loading="lazy" />
+                <span className="portfolio-overlay">
+                  <small>02 / DESIGN</small>
+                  <strong>Marcas com presença.</strong>
+                  <em>Identidade, peças e direção visual</em>
+                </span>
+                <span className="portfolio-arrow"><ArrowIcon /></span>
+              </a>
+            </div>
+            <p className="portfolio-note">Uma amostra das frentes criativas do Duga Lab. Projetos e cases próprios podem ganhar este espaço.</p>
           </div>
         </section>
 
