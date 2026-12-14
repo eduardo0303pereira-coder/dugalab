@@ -38,21 +38,29 @@ const navigation = [
 const services = [
   {
     number: "01",
-    name: "Vídeos & Conteúdo",
-    summary: "Vídeos, Reels e cobertura para sua marca aparecer.",
-    items: ["Reels e vídeos", "Vídeos comerciais", "Stories e eventos", "Edição de fotos e vídeos"],
+    name: "Audiovisual",
+    summary: "Vídeos que apresentam sua marca, contam histórias e aproximam seu público.",
+    items: ["Reels e vídeos curtos", "Vídeos comerciais", "Cobertura de eventos", "Edição de vídeo e foto"],
     image: edit.url,
-    alt: "Estação de edição audiovisual com monitores e linha do tempo de vídeo",
-    anchor: "#audiovisual",
+    alt: "Estação de edição audiovisual",
+    anchor: "#portfolio",
   },
   {
     number: "02",
-    name: "Design & Presença Digital",
-    summary: "Identidade visual, artes e sites com a cara do seu negócio.",
-    items: ["Identidade visual", "Artes para Instagram", "Sites e páginas", "Design e edição de fotos"],
+    name: "Design gráfico",
+    summary: "Uma identidade visual consistente para sua marca se comunicar com personalidade.",
+    items: ["Identidade visual", "Artes para redes sociais", "Peças de campanha", "Materiais digitais"],
     image: design.url,
-    alt: "Composição de materiais gráficos e identidade visual",
-    anchor: "#design",
+    alt: "Composição visual de design gráfico",
+    anchor: "#portfolio",
+  },
+  {
+    number: "03",
+    name: "Web design",
+    summary: "Sites e páginas pensados para apresentar seu negócio e transformar visitas em oportunidades.",
+    items: ["Sites institucionais", "Landing pages", "Páginas comerciais", "Experiência responsiva"],
+    visual: true,
+    anchor: "#portfolio",
   },
 ];
 
@@ -200,20 +208,29 @@ function Index() {
             <div className="section-heading grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
               <div>
                 <Eyebrow>Como podemos ajudar seu negócio</Eyebrow>
-                <h2 className="section-title mt-5">Criatividade que coloca sua marca em cena.</h2>
+                <h2 className="section-title mt-5">O que a Duga faz.</h2>
               </div>
               <p className="section-intro max-w-2xl md:justify-self-end">
-                Vídeos, design, identidade visual e sites para sua empresa.
+                Três frentes criativas para dar forma às ideias e fortalecer a presença da sua marca.
               </p>
             </div>
 
             <div className="service-grid mt-14">
               {services.map((service) => (
                 <article key={service.number} className="service-card">
-                  <div className="service-image-wrap">
-                    <img src={service.image} alt={service.alt} loading="lazy" className="service-image" />
+                  <div className={`service-image-wrap ${service.visual ? "service-visual-wrap" : ""}`}>
+                    {service.visual ? (
+                      <div className="service-visual" aria-label="Composição gráfica representando projetos de web design">
+                        <span className="service-visual-kicker">DUGA LAB / DIGITAL</span>
+                        <strong>WEB<br /><span>DESIGN</span></strong>
+                        <span className="service-visual-caption">Sites com ideia,<br />forma e função.</span>
+                        <span className="service-visual-frame" aria-hidden="true" />
+                      </div>
+                    ) : (
+                      <img src={service.image} alt={service.alt} loading="lazy" className="service-image" />
+                    )}
                     <span className="service-number">{service.number}</span>
-                    <a href={service.anchor} className="service-image-link" aria-label={`Conheça ${service.name}`}>
+                    <a href={service.anchor} className="service-image-link" aria-label={`Ver projetos de ${service.name}`}>
                       <ArrowIcon />
                     </a>
                   </div>
