@@ -1826,3 +1826,30 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
     margin-top: .9rem !important;
   }
 }
+
+
+/* Compact the hero-to-portfolio transition and remove duplicate divider lines */
+.hero-proof { display: none !important; }
+.hero-section { padding-bottom: 0 !important; }
+.hero-section > div.relative {
+  padding-top: clamp(2.5rem, 5vw, 4rem) !important;
+  padding-bottom: clamp(1.5rem, 2.5vw, 2rem) !important;
+}
+.portfolio-section {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+.portfolio-section > div {
+  padding-top: clamp(1.5rem, 3vw, 2.5rem) !important;
+}
+.studio-section { border-top: 0 !important; }
+@media (max-width: 767px) {
+  .hero-section > div.relative {
+    padding-top: 2rem !important;
+    padding-bottom: 1.25rem !important;
+  }
+  .portfolio-section > div {
+    padding-top: 1.25rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+}
