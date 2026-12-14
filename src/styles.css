@@ -1175,3 +1175,16 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   .portfolio-overlay small { font-size: .55rem !important; }
   .portfolio-arrow { width: 2rem !important; height: 2rem !important; top: .5rem !important; right: .5rem !important; }
 }
+
+
+/* Preserve the original, natural colors of every photograph */
+.hero-image,
+.portfolio-tile img,
+.service-image {
+  filter: none !important;
+  opacity: 1 !important;
+}
+.portfolio-tile:hover img,
+.service-card:hover .service-image {
+  filter: none !important;
+}
