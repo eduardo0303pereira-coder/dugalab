@@ -2712,3 +2712,90 @@ main > section:not(.hero-section) .mx-auto.max-w-7xl {
     padding-top: .8rem !important;
   }
 }
+
+
+/* MOBILE FINISH — give the studio and contact a deliberate, compact composition */
+@media (max-width: 767px) {
+  .studio-section {
+    border-top: 1px solid #020963 !important;
+    border-bottom: 1px solid #020963 !important;
+  }
+  .studio-section > div {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1rem !important;
+    padding: 2.25rem 1.25rem !important;
+    align-items: start !important;
+  }
+  .studio-section .eyebrow {
+    font-size: .62rem !important;
+    margin: 0 !important;
+  }
+  .studio-section .section-title {
+    max-width: 13ch !important;
+    margin: .7rem 0 0 !important;
+    font-size: clamp(2.25rem, 9vw, 3.25rem) !important;
+    line-height: .94 !important;
+    letter-spacing: -.07em !important;
+  }
+  .studio-section .section-intro {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: .9rem 0 0 !important;
+    border-top: 1px solid #020963 !important;
+    font-size: .98rem !important;
+    line-height: 1.5 !important;
+  }
+
+  .contact-section {
+    padding: 1.25rem !important;
+    background: #ffffff !important;
+  }
+  .contact-panel {
+    display: block !important;
+    width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto !important;
+    padding: 2rem 1.35rem 2.1rem !important;
+    background: #020963 !important;
+    border: 1px solid #020963 !important;
+    color: #ffffff !important;
+  }
+  .contact-content {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  .contact-eyebrow {
+    margin: 0 0 .9rem !important;
+    color: #ffffff !important;
+    font-size: .65rem !important;
+    letter-spacing: .16em !important;
+  }
+  .contact-content h2 {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    color: #ffffff !important;
+    font-size: clamp(2.15rem, 8.5vw, 3rem) !important;
+    line-height: .98 !important;
+    letter-spacing: -.065em !important;
+    overflow-wrap: normal !important;
+  }
+  .contact-content h2 span {
+    display: block !important;
+    color: #ffffff !important;
+  }
+  .contact-content .button-primary {
+    display: inline-flex !important;
+    margin-top: 1.35rem !important;
+    padding: .85rem 1.1rem !important;
+    background: #ffffff !important;
+    border: 1px solid #ffffff !important;
+    color: #020963 !important;
+  }
+  .contact-mark { display: none !important; }
+  .site-footer .footer-inner {
+    padding: 1.5rem 1.25rem 1rem !important;
+  }
+}
