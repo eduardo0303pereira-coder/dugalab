@@ -327,3 +327,57 @@ a { color: inherit; text-decoration: none; }
 @media (min-width: 640px) {
   .site-header .brand-link img { width: 108px; }
 }
+
+
+/* DUGA LAB — palette final: branco + azul da identidade */
+:root {
+  --background: #ffffff;
+  --foreground: #17245c;
+  --card: #ffffff;
+  --card-foreground: #17245c;
+  --primary: #3449d8;
+  --primary-foreground: #ffffff;
+  --secondary: #edf0ff;
+  --secondary-foreground: #2439b5;
+  --muted: #f3f5ff;
+  --muted-foreground: #58648f;
+  --border: #dce2ff;
+  --input: #dce2ff;
+  --ring: #3449d8;
+}
+body, .site-shell, .section-block, .contact-section {
+  background: #ffffff !important;
+}
+.hero-section, .manifesto-section {
+  background-color: #111a49 !important;
+}
+.capability-strip {
+  background: #3449d8 !important;
+}
+.studio-section {
+  background: #edf0ff !important;
+}
+.site-footer {
+  background: #ffffff !important;
+  border-top: 1px solid #dce2ff !important;
+}
+.manifesto-section {
+  border-color: #26356f !important;
+}
+.manifesto-aside, .manifesto-section .eyebrow { color: #dce3ff !important; }
+.manifesto-title { color: #ffffff !important; }
+.manifesto-title span { color: #aebcff !important; }
+.section-title, .service-content h3, .process-card h3,
+.studio-section .section-title { color: #17245c !important; }
+.service-card, .process-card { background: #ffffff !important; }
+.service-card { border: 1px solid #dce2ff !important; }
+.process-card { border: 1px solid #dce2ff !important; }
+.manifesto-section { background: #111a49 !important; }
+.contact-panel {
+  background: radial-gradient(ellipse at 85% 40%, rgb(255 255 255 / 20%), transparent 40%), #3449d8 !important;
+}
+.site-footer p, .site-footer .nav-link { color: #58648f !important; }
+.site-header { background: #ffffff !important; }
+@media (prefers-color-scheme: dark) {
+  body, .site-shell, .section-block, .contact-section { background: #ffffff !important; }
+}
