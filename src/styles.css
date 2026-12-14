@@ -1694,3 +1694,23 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   .project-preview { aspect-ratio: 1.2 / 1 !important; }
   .project-caption { min-height: 12.5rem !important; }
 }
+
+/* Preserve the original live-site look inside cards, but make previews non-interactive */
+.portfolio-project .project-preview {
+  position: relative;
+  overflow: hidden !important;
+  isolation: isolate;
+}
+.portfolio-project .project-preview iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none !important;
+  user-select: none;
+  overflow: hidden;
+  scrollbar-width: none;
+}
+.portfolio-project .project-preview iframe::-webkit-scrollbar {
+  display: none;
+}
