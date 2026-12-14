@@ -6,7 +6,7 @@ export function BrandMark({ className }: { className?: string }) {
         alt="Duga"
         width={220}
         height={90}
-        className="block h-auto w-[104px] object-contain mix-blend-multiply sm:w-[116px]"
+        className="block h-auto w-[96px] object-contain sm:w-[108px]"
         style={{ background: "transparent" }}
       />
     </span>
