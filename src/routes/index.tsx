@@ -120,12 +120,6 @@ function Index() {
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <a href="#portfolio" className="button-primary">Ver projetos <ArrowIcon /></a>
               </div>
-              <div className="hero-proof mt-12 flex flex-wrap items-center gap-x-7 gap-y-3">
-                <span><i /> Estratégia</span>
-                <span><i /> Conteúdo</span>
-                <span><i /> Presença</span>
-                <span><i /> Resultado</span>
-              </div>
             </div>
           </div>
         </section>
