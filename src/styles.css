@@ -381,3 +381,144 @@ body, .site-shell, .section-block, .contact-section {
 @media (prefers-color-scheme: dark) {
   body, .site-shell, .section-block, .contact-section { background: #ffffff !important; }
 }
+
+
+/* Creative direction inspired by the references: bold type, digital grid, vivid motion.
+   The Duga identity remains blue + white; no borrowed logos, colors or layouts. */
+.hero-section {
+  min-height: 760px;
+  background-color: #101b55 !important;
+  background-image:
+    linear-gradient(rgba(143,164,255,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143,164,255,.075) 1px, transparent 1px),
+    radial-gradient(ellipse at 78% 42%, rgba(52,73,216,.62), transparent 46%),
+    linear-gradient(125deg, #101943 0%, #14266d 58%, #101943 100%) !important;
+  background-size: 54px 54px, 54px 54px, auto, auto;
+}
+.hero-section::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: min(70vw, 760px);
+  aspect-ratio: 1;
+  right: -16%;
+  top: 4%;
+  border: 1px solid rgba(174,188,255,.24);
+  border-radius: 50%;
+  box-shadow: 0 0 0 34px rgba(174,188,255,.035), 0 0 0 72px rgba(174,188,255,.025), 0 0 100px rgba(93,119,255,.2);
+  animation: duga-orbit-pulse 8s ease-in-out infinite;
+  pointer-events: none;
+}
+.hero-title {
+  max-width: 12ch;
+  font-size: clamp(3.7rem, 7.1vw, 7.6rem);
+  font-weight: 800;
+  line-height: .94;
+  letter-spacing: -.075em;
+}
+.hero-title span {
+  color: #9eafff !important;
+  text-shadow: 0 0 38px rgba(125,148,255,.2);
+}
+.hero-description { color: #d5dcff !important; max-width: 33rem; }
+.hero-proof { color: #c4ceff !important; }
+.hero-proof i { background: #9eafff !important; box-shadow: 0 0 12px #8298ff; }
+.hero-visual { perspective: 1000px; }
+.hero-image-frame {
+  border-radius: 1.4rem 1.4rem 5rem 1.4rem;
+  border: 1px solid rgba(255,255,255,.3);
+  box-shadow: 0 30px 100px rgba(0,0,0,.35), 0 0 50px rgba(84,111,255,.18);
+}
+.hero-image { transition: transform 1s cubic-bezier(.2,.8,.2,1), filter .7s ease; }
+.hero-visual:hover .hero-image { transform: scale(1.08); filter: saturate(1.2); }
+.floating-note {
+  border-color: rgba(255,255,255,.2);
+  background: rgba(19,31,83,.94);
+  backdrop-filter: blur(16px);
+}
+.visual-ring { border-color: rgba(173,188,255,.55); }
+
+.capability-strip {
+  background: #3449d8 !important;
+  border: 0 !important;
+  position: relative;
+}
+.capability-strip::after {
+  content: "IDEIAS EM MOVIMENTO  ✳  DESIGN  ✳  AUDIOVISUAL  ✳  IDEIAS EM MOVIMENTO  ✳  DESIGN  ✳  AUDIOVISUAL";
+  display: block;
+  overflow: hidden;
+  padding: .72rem 0;
+  color: rgba(255,255,255,.78);
+  white-space: nowrap;
+  font: 800 .72rem/1 var(--font-display);
+  letter-spacing: .22em;
+  animation: duga-marquee 26s linear infinite;
+}
+.capability-strip > div { padding-bottom: 1.1rem !important; }
+
+.section-block { background: #fff !important; }
+.section-title { font-weight: 800; letter-spacing: -.065em; }
+.section-heading { margin-bottom: .5rem; }
+.service-grid { gap: 1.6rem; }
+.service-card {
+  border-radius: 1.25rem;
+  border: 1px solid #dce2ff !important;
+  box-shadow: 0 18px 55px rgba(27,45,130,.08);
+}
+.service-image-wrap { background: #13215f; }
+.service-image { transform: scale(1.015); }
+.service-card:hover .service-image { transform: scale(1.09); }
+.service-content { padding: 1.8rem; }
+.service-content h3 { font-size: clamp(1.55rem, 2.3vw, 2rem); }
+.service-kicker { letter-spacing: .2em; }
+
+.manifesto-section {
+  background-color: #111d5b !important;
+  background-image:
+    linear-gradient(rgba(160,177,255,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(160,177,255,.06) 1px, transparent 1px),
+    radial-gradient(ellipse at 80% 20%, rgba(52,73,216,.55), transparent 48%) !important;
+  background-size: 48px 48px, 48px 48px, auto;
+  border: 0 !important;
+}
+.manifesto-title { font-size: clamp(2.9rem, 5.4vw, 5.5rem); font-weight: 800; }
+.manifesto-title span { color: #9eafff !important; }
+.manifesto-stamp { color: rgba(255,255,255,.055) !important; }
+
+.process-card {
+  border: 1px solid #dce2ff !important;
+  border-radius: 1rem;
+  box-shadow: 0 12px 40px rgba(27,45,130,.055);
+  transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+.process-card:hover {
+  transform: translateY(-8px);
+  border-color: #8295ff !important;
+  box-shadow: 0 22px 55px rgba(52,73,216,.13);
+}
+.process-number { font-size: .9rem; }
+
+.studio-section { background: #edf0ff !important; }
+.contact-panel {
+  background:
+    radial-gradient(circle at 85% 25%, rgba(255,255,255,.2), transparent 28%),
+    linear-gradient(125deg, #3449d8, #1b2c91) !important;
+  border-radius: 1.5rem;
+  box-shadow: 0 24px 70px rgba(35,54,160,.18);
+}
+.contact-content h2 { font-size: clamp(2.8rem, 5.6vw, 5.5rem); font-weight: 800; }
+
+@keyframes duga-marquee { from { transform: translateX(0); } to { transform: translateX(-24%); } }
+@keyframes duga-orbit-pulse {
+  0%,100% { transform: scale(.96) rotate(0deg); opacity: .72; }
+  50% { transform: scale(1.04) rotate(8deg); opacity: 1; }
+}
+@media (max-width: 767px) {
+  .hero-section { min-height: auto; }
+  .hero-section::after { width: 100vw; right: -35%; top: 15%; }
+  .hero-title { font-size: clamp(3.35rem, 14vw, 5.1rem); }
+  .capability-strip::after { font-size: .62rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-section::after, .capability-strip::after { animation: none !important; }
+}
