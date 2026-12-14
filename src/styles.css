@@ -677,3 +677,199 @@ html, body, .site-shell, .section-block, .contact-section {
 .hero-title span, .manifesto-title span, .contact-content h2 span {
   color: #dfe2ff !important;
 }
+
+
+/* Editorial collage direction based on the supplied moodboard.
+   Duga palette only: white + the logo's cobalt blue. Flat color, no gradients. */
+:root {
+  --background: #ffffff;
+  --foreground: #10165f;
+  --primary: #1016a8;
+  --primary-foreground: #ffffff;
+  --secondary: #eef0ff;
+  --secondary-foreground: #1016a8;
+  --muted: #f6f7ff;
+  --muted-foreground: #4f5686;
+  --border: #dfe2ff;
+  --ring: #1016a8;
+}
+html, body, .site-shell, main, .section-block, .contact-section {
+  background: #ffffff !important;
+  color: #10165f;
+}
+* { background-image: none !important; }
+.site-header {
+  background: #ffffff !important;
+  border-bottom: 1px solid #1016a8 !important;
+}
+.site-header > div { min-height: 68px; }
+.site-header .brand-link img { width: 86px !important; }
+.nav-link, .site-footer .nav-link { color: #10165f !important; }
+.nav-cta, .button-primary {
+  color: #ffffff !important;
+  background: #1016a8 !important;
+  border: 1px solid #1016a8 !important;
+  border-radius: 0 !important;
+}
+.button-text { color: #1016a8 !important; }
+
+/* Large editorial opening with a clean white canvas */
+.hero-section {
+  min-height: 0 !important;
+  overflow: hidden;
+  color: #10165f !important;
+  background: #ffffff !important;
+  border-bottom: 1px solid #1016a8;
+}
+.hero-section::before {
+  content: "DUGA LAB  /  IDEIAS EM MOVIMENTO";
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  right: 0;
+  bottom: .4rem;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #eef0ff !important;
+  font-size: clamp(3.2rem, 9vw, 9rem);
+  line-height: .85;
+  font-weight: 900;
+  letter-spacing: -.08em;
+}
+.hero-section::after {
+  width: 34rem !important;
+  right: -12rem !important;
+  top: 10% !important;
+  border: 1px solid #dfe2ff !important;
+  box-shadow: none !important;
+  animation: none !important;
+}
+.hero-orb { display: none !important; }
+.hero-section > div.relative {
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  padding-top: clamp(3.5rem, 8vw, 7rem) !important;
+  padding-bottom: clamp(4rem, 8vw, 7rem) !important;
+}
+.hero-copy { max-width: 42rem; }
+.eyebrow {
+  color: #1016a8 !important;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.eyebrow > span { background: #1016a8 !important; }
+.hero-title {
+  color: #10165f !important;
+  max-width: 10ch !important;
+  font-size: clamp(3.7rem, 7.8vw, 7.8rem) !important;
+  line-height: .88 !important;
+  letter-spacing: -.085em !important;
+  font-weight: 900 !important;
+}
+.hero-title span { color: #1016a8 !important; text-shadow: none !important; }
+.hero-description { color: #4f5686 !important; max-width: 30rem; }
+.hero-proof { color: #10165f !important; }
+.hero-proof i { background: #1016a8 !important; box-shadow: none !important; }
+.hero-image-frame {
+  position: relative;
+  border: 2px solid #1016a8 !important;
+  border-radius: 0 0 4rem 0 !important;
+  box-shadow: 12px 12px 0 #eef0ff !important;
+  transform: rotate(1.2deg) !important;
+  overflow: hidden;
+}
+.hero-image { filter: grayscale(1) contrast(1.08) !important; animation: none !important; }
+.hero-image-shade { background: rgba(16,22,168,.12) !important; }
+.hero-image-caption { color: #ffffff !important; }
+.floating-note {
+  background: #1016a8 !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 0 !important;
+  box-shadow: 5px 5px 0 #dfe2ff !important;
+  backdrop-filter: none !important;
+  animation: none !important;
+}
+.floating-note strong, .floating-note small { color: #ffffff !important; }
+.note-icon { background: #ffffff !important; color: #1016a8 !important; }
+.note-index { border-color: #ffffff !important; color: #ffffff !important; }
+.visual-ring { border: 1px solid #1016a8 !important; animation: none !important; }
+
+/* A single blue band for services, with a quiet white ticker-free layout */
+.capability-strip {
+  background: #1016a8 !important;
+  border: 0 !important;
+}
+.capability-strip::after { display: none !important; }
+.strip-label, .capability-item { color: #ffffff !important; }
+.capability-item i { background: #ffffff !important; }
+.section-block { background: #ffffff !important; }
+.section-title { color: #10165f !important; font-weight: 900 !important; letter-spacing: -.07em !important; }
+.section-intro { color: #4f5686 !important; }
+.service-card {
+  background: #ffffff !important;
+  border: 1px solid #1016a8 !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 #eef0ff !important;
+}
+.service-image-wrap { background: #1016a8 !important; border-radius: 0 !important; }
+.service-image { filter: grayscale(1) contrast(1.06) !important; }
+.service-card:hover .service-image { filter: grayscale(.35) contrast(1.08) !important; }
+.service-number, .service-image-link {
+  background: #1016a8 !important;
+  color: #ffffff !important;
+  border-radius: 0 !important;
+}
+.service-kicker, .service-list li::before { color: #1016a8 !important; }
+.service-content h3 { color: #10165f !important; }
+.service-list { color: #4f5686 !important; }
+
+/* Manifesto as a bold cobalt poster, not a gradient panel */
+.manifesto-section {
+  background: #1016a8 !important;
+  border: 0 !important;
+}
+.manifesto-title, .manifesto-aside, .manifesto-section .eyebrow { color: #ffffff !important; }
+.manifesto-title span { color: #dfe2ff !important; }
+.manifesto-stamp { color: rgba(255,255,255,.12) !important; }
+.manifesto-aside .button-text { color: #ffffff !important; }
+.process-card {
+  background: #ffffff !important;
+  border: 1px solid #1016a8 !important;
+  border-radius: 0 !important;
+  box-shadow: 5px 5px 0 #eef0ff !important;
+}
+.process-number { color: #1016a8 !important; }
+.process-line { background: #1016a8 !important; }
+.process-card h3 { color: #10165f !important; }
+.process-card p { color: #4f5686 !important; }
+.studio-section { background: #eef0ff !important; }
+.contact-panel {
+  background: #1016a8 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.contact-content h2, .contact-content p, .contact-panel .eyebrow { color: #ffffff !important; }
+.contact-content h2 span { color: #dfe2ff !important; }
+.contact-panel .button-primary { background: #ffffff !important; color: #1016a8 !important; border-color: #ffffff !important; }
+.contact-mark { color: rgba(255,255,255,.12) !important; }
+.site-footer { background: #ffffff !important; border-top: 1px solid #1016a8 !important; }
+.site-footer p { color: #4f5686 !important; }
+
+/* Mobile: keep the collage editorial, but never let floating labels cover the photo */
+@media (max-width: 767px) {
+  .hero-section > div.relative { padding: 3rem 1.25rem 3.5rem !important; gap: 2rem !important; }
+  .hero-title { font-size: clamp(3.1rem, 13vw, 4.4rem) !important; max-width: 9ch !important; }
+  .hero-image-frame { transform: none !important; border-radius: 0 0 2.5rem 0 !important; }
+  .floating-note { position: relative !important; inset: auto !important; margin: .7rem 0 0 auto !important; max-width: 94%; }
+  .floating-note-top { margin-left: 0 !important; margin-right: auto !important; }
+  .visual-ring { display: none !important; }
+  .capability-strip > div { padding: 1.2rem 1.25rem !important; }
+  .service-grid { grid-template-columns: 1fr !important; }
+  .service-card { box-shadow: 4px 4px 0 #eef0ff !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy, .hero-visual, .hero-image, .visual-ring, .floating-note { animation: none !important; }
+}
