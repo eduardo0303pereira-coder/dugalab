@@ -144,11 +144,14 @@ function Index() {
             <div className="portfolio-showcase">
               <article className="portfolio-project">
                 <div className="project-preview project-preview-naval">
-                  <div className="project-static naval-static" aria-label="Prévia visual do projeto Naval Racing">
-                    <div className="static-browser"><span></span><span></span><span></span><b>NR / NAVAL RACING</b></div>
-                    <div className="static-nav">SERVIÇOS　 SOBRE NÓS　 MARCAS　 GALERIA</div>
-                    <div className="naval-static-copy"><small>OFICINA ESPECIALIZADA EM MOTOCICLETAS</small><strong>EXPERIÊNCIA QUE MOVE.</strong><em>CONFIANÇA QUE ACELERA.</em></div>
-                  </div>
+                  <iframe
+                    src="https://navalracing.lovable.app/"
+                    title="Prévia do site Naval Racing"
+                    loading="lazy"
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    scrolling="no"
+                  />
                 </div>
                 <div className="project-caption">
                   <span>01 / WEB DESIGN</span>
@@ -160,10 +163,14 @@ function Index() {
 
               <article className="portfolio-project">
                 <div className="project-preview project-preview-mach">
-                  <div className="project-static mach-static" aria-label="Prévia visual do projeto Mach Tech Industrial">
-                    <div className="static-browser"><span></span><span></span><span></span><b>MACH TECH INDUSTRIAL</b></div>
-                    <div className="mach-static-copy"><small>TECNOLOGIA PARA O SETOR VIDREIRO</small><strong>MÁQUINAS DESENVOLVIDAS PARA VOCÊ PRODUZIR MAIS.</strong><span>FABRICAÇÃO PRÓPRIA · SUPORTE TÉCNICO · TODO O BRASIL</span></div>
-                  </div>
+                  <iframe
+                    src="https://machtechindustrial.com.br/"
+                    title="Prévia do site Mach Tech Industrial"
+                    loading="lazy"
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    scrolling="no"
+                  />
                 </div>
                 <div className="project-caption">
                   <span>02 / SITE INSTITUCIONAL & COMERCIAL</span>
@@ -175,12 +182,14 @@ function Index() {
 
               <article className="portfolio-project">
                 <div className="project-preview project-preview-art">
-                  <div className="project-static art-static" aria-label="Prévia visual da arte do Simpósio de Fisioterapia Esportiva">
-                    <div className="art-static-top">LAFESP <span>EVENTO ACADÊMICO</span></div>
-                    <div className="art-static-ball">◉</div>
-                    <div className="art-static-title">1º SIMPÓSIO DE<br /><strong>FISIOTERAPIA</strong><br />ESPORTIVA</div>
-                    <div className="art-static-foot">CIÊNCIA, PRÁTICA E MOVIMENTO <b>03/09</b></div>
-                  </div>
+                  <iframe
+                    src="https://www.instagram.com/p/Da0V5djDqaP/embed/"
+                    title="Prévia da arte do Simpósio de Fisioterapia Esportiva"
+                    loading="lazy"
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    scrolling="no"
+                  />
                 </div>
                 <div className="project-caption">
                   <span>03 / DESIGN GRÁFICO</span>
