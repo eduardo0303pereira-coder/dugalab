@@ -166,8 +166,9 @@ function Index() {
               <h2 className="portfolio-title">Imagem, ideia <span>e expressão.</span></h2>
               <p className="portfolio-intro">Audiovisual e design para marcas que querem ser vistas.</p>
             </div>
-            <div className="portfolio-showcase mt-12">
-              <article className="portfolio-project portfolio-project-featured">
+            <div className="portfolio-rail-head mt-12"><span>PROJETOS SELECIONADOS</span><span className="portfolio-rail-hint">DESLIZE PARA VER MAIS <b>⟶</b></span></div>
+            <div className="portfolio-showcase">
+              <article className="portfolio-project">
                 <div className="project-preview project-preview-naval">
                   <iframe
                     src="https://navalracing.lovable.app/"
@@ -185,7 +186,7 @@ function Index() {
                 </div>
               </article>
 
-              <article className="portfolio-project portfolio-project-reverse">
+              <article className="portfolio-project">
                 <div className="project-preview project-preview-mach">
                   <iframe
                     src="https://machtechindustrial.com.br/"
@@ -203,7 +204,7 @@ function Index() {
                 </div>
               </article>
 
-              <article className="portfolio-project portfolio-project-art">
+              <article className="portfolio-project">
                 <div className="project-preview project-preview-art">
                   <iframe
                     src="https://www.instagram.com/p/Da0V5djDqaP/embed"
