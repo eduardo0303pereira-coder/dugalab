@@ -125,12 +125,7 @@ function Index() {
                 Audiovisual e design para transformar ideias em conteúdo que chama atenção e marcas que ficam na memória.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-4">
-                <a href="#servicos" className="button-primary">
-                  Conheça nossos serviços <ArrowIcon />
-                </a>
-                <a href="#processo" className="button-text">
-                  Conheça a Duga <span aria-hidden="true">↗</span>
-                </a>
+                <a href="#portfolio" className="button-primary">Ver projetos <ArrowIcon /></a>
               </div>
               <div className="hero-proof mt-12 flex flex-wrap items-center gap-x-7 gap-y-3">
                 <span><i /> Estratégia</span>
@@ -174,9 +169,9 @@ function Index() {
         <section id="portfolio" className="portfolio-section scroll-mt-24">
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="portfolio-heading">
-              <Eyebrow>O que fazemos acontecer</Eyebrow>
-              <h2 className="portfolio-title">Ideias que ganham <span>forma, cor e movimento.</span></h2>
-              <p className="portfolio-intro">Do primeiro conceito à entrega final: conteúdo visual pensado para colocar marcas em evidência.</p>
+              <Eyebrow>Portfólio</Eyebrow>
+              <h2 className="portfolio-title">Imagem, ideia <span>e expressão.</span></h2>
+              <p className="portfolio-intro">Audiovisual e design para marcas que querem ser vistas.</p>
             </div>
             <div className="portfolio-grid mt-10">
               <a href="#servicos" className="portfolio-tile portfolio-tile-large">
@@ -197,18 +192,6 @@ function Index() {
                 </span>
                 <span className="portfolio-arrow"><ArrowIcon /></span>
               </a>
-            </div>
-            <p className="portfolio-note">Uma amostra das frentes criativas do Duga Lab. Projetos e cases próprios podem ganhar este espaço.</p>
-          </div>
-        </section>
-
-        <section className="capability-strip" aria-label="Áreas de atuação">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-7 gap-y-4 px-5 py-6 md:px-8">
-            <span className="strip-label">Soluções para sua marca</span>
-            <div className="flex flex-1 flex-wrap justify-start gap-x-7 gap-y-3 md:justify-end">
-              {capabilities.map((item) => (
-                <span key={item} className="capability-item"><i />{item}</span>
-              ))}
             </div>
           </div>
         </section>
@@ -258,9 +241,7 @@ function Index() {
               <h2 className="manifesto-title mt-6">Sua marca não precisa <span>parecer igual a todas.</span><br />Ela precisa ter presença.</h2>
             </div>
             <div className="manifesto-aside">
-              <p>Mais presença. Mais reconhecimento. Mais conexão com seus clientes.</p>
-              <p>Vídeos, design e presença digital em um só lugar.</p>
-              <a href="#processo" className="button-text">Conheça nosso processo <span aria-hidden="true">↗</span></a>
+              <p>Conceito, imagem e movimento para comunicar com personalidade.</p>
             </div>
             <div className="manifesto-stamp" aria-hidden="true">DUGA<br />LAB<span>®</span></div>
           </div>
@@ -288,19 +269,18 @@ function Index() {
         <section id="estudio" className="studio-section scroll-mt-24">
           <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 md:grid-cols-[1fr_0.8fr] md:items-end md:px-8 md:py-24">
             <div>
-              <Eyebrow>Quem vai cuidar da sua comunicação</Eyebrow>
-              <h2 className="section-title mt-5">Sua marca, com mais presença.</h2>
+              <Eyebrow>O estúdio</Eyebrow>
+              <h2 className="section-title mt-5">Criatividade em cada detalhe.</h2>
             </div>
-            <p className="section-intro">Soluções criativas para empresas, empreendedores e pequenos negócios.</p>
+            <p className="section-intro">Somos um estúdio de design e audiovisual. Criamos imagens, identidades e experiências digitais para marcas.</p>
           </div>
         </section>
 
         <section id="contato" className="contact-section scroll-mt-24">
           <div className="contact-panel mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="contact-content">
-              <Eyebrow>Vamos divulgar seu negócio?</Eyebrow>
-              <h2>Vamos colocar<br /><span>sua marca em destaque?</span></h2>
-              <p>Vamos dar mais visibilidade ao seu negócio?</p>
+              <Eyebrow>Contato</Eyebrow>
+              <h2>Tem uma ideia?<br /><span>Vamos criar.</span></h2>
               <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer" className="button-primary">Fale conosco <ArrowIcon /></a>
             </div>
             <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
