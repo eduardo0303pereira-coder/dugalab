@@ -204,11 +204,14 @@ function Index() {
               </article>
 
               <article className="portfolio-project portfolio-project-art">
-                <div className="project-art-preview">
-                  <div className="art-topline"><span>LAFESP</span><span>DESIGN / EVENTO</span></div>
-                  <div className="art-mainword">ESPORTE<span>EM MOVIMENTO</span></div>
-                  <div className="art-event-title">1º SIMPÓSIO DE<br /><strong>FISIOTERAPIA ESPORTIVA</strong></div>
-                  <div className="art-event-foot">CIÊNCIA, PRÁTICA E MOVIMENTO <span>03/09</span></div>
+                <div className="project-preview project-preview-art">
+                  <iframe
+                    src="https://www.instagram.com/p/Da0V5djDqaP/embed"
+                    title="Arte do 1º Simpósio de Fisioterapia Esportiva"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                  <a className="project-preview-link" href="https://www.instagram.com/p/Da0V5djDqaP/" target="_blank" rel="noopener noreferrer">Ver publicação <ArrowIcon /></a>
                 </div>
                 <div className="project-caption">
                   <span>03 / DESIGN GRÁFICO</span>
