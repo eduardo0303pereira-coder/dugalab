@@ -50,7 +50,7 @@ const services = [
     name: "Design gráfico",
     summary: "Uma identidade visual consistente para sua marca se comunicar com personalidade.",
     items: ["Identidade visual", "Artes para redes sociais", "Peças de campanha", "Materiais digitais"],
-    image: design.url,
+    image: "/IMG_1097.jpeg",
     alt: "Composição visual de design gráfico",
     anchor: "#portfolio",
   },
