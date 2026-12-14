@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f7fc"/>
+  <image x="90" y="70" width="350" height="490" preserveAspectRatio="xMidYMid meet" xlink:href="https://dugalab.lovable.app/og-share.png?v=5" style="mix-blend-mode:multiply"/>
+  <text x="530" y="270" fill="#080963" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">Duga Lab</text>
+  <text x="535" y="365" fill="#4d536f" font-family="Inter, Arial, sans-serif" font-size="32">Estúdio criativo de audiovisual e design.</text>
+  <text x="535" y="420" fill="#4d536f" font-family="Inter, Arial, sans-serif" font-size="32">Transformamos ideias em filmes, conteúdo</text>
+  <text x="535" y="475" fill="#4d536f" font-family="Inter, Arial, sans-serif" font-size="32">e identidades visuais.</text>
+</svg>
