@@ -287,26 +287,62 @@ function Index() {
         </section>
       </main>
 
-      <footer className="site-footer">
-        <div className="footer-inner mx-auto max-w-7xl px-5 py-8 md:px-8">
-          <div className="footer-main">
-            <div className="footer-brand">
-              <a href="#inicio" aria-label="Duga Lab — início"><BrandMark className="text-foreground" /></a>
-              <p>Design e audiovisual para marcas que querem ser vistas.</p>
-            </div>
-            <div className="footer-column">
+      <footer className="site-footer duga-footer">
+        <div className="duga-footer-inner mx-auto max-w-7xl px-5 md:px-8">
+          <div className="duga-footer-top">
+            <div className="duga-footer-links duga-footer-links-left">
               <span>EXPLORE</span>
               <a href="#portfolio">Portfólio</a>
               <a href="#servicos">Serviços</a>
               <a href="#estudio">O estúdio</a>
             </div>
-            <div className="footer-column footer-contact">
+            <div className="duga-footer-center">
+              <a className="duga-footer-logo" href="#inicio" aria-label="Duga Lab — início">
+                <BrandMark className="text-white" />
+              </a>
+              <div className="duga-mascot" role="img" aria-label="Mascote azul do Duga Lab">
+                <svg viewBox="0 0 220 190" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="dugaFur" cx="34%" cy="24%" r="78%">
+                      <stop offset="0%" stopColor="#ffffff"/>
+                      <stop offset="22%" stopColor="#8c91ff"/>
+                      <stop offset="58%" stopColor="#2530b9"/>
+                      <stop offset="100%" stopColor="#02063f"/>
+                    </radialGradient>
+                    <radialGradient id="dugaShine" cx="30%" cy="18%" r="65%">
+                      <stop offset="0%" stopColor="#ffffff" stopOpacity=".9"/>
+                      <stop offset="100%" stopColor="#ffffff" stopOpacity="0"/>
+                    </radialGradient>
+                    <filter id="dugaShadow" x="-40%" y="-40%" width="180%" height="190%">
+                      <feGaussianBlur stdDeviation="7"/>
+                    </filter>
+                  </defs>
+                  <ellipse cx="110" cy="174" rx="66" ry="10" fill="#000020" opacity=".55" filter="url(#dugaShadow)"/>
+                  <path d="M110 12 C124 1 134 10 143 17 C157 8 169 18 171 31 C188 30 195 43 188 57 C204 68 199 83 190 92 C202 107 193 121 181 126 C184 144 170 154 155 150 C145 169 130 169 117 159 C102 174 87 165 82 153 C63 159 51 147 56 132 C38 123 40 107 50 96 C36 82 43 67 56 60 C52 42 65 31 81 34 C88 17 100 13 110 12Z" fill="url(#dugaFur)" stroke="#aeb3ff" strokeWidth="2"/>
+                  <path d="M70 45 C88 24 117 23 141 39" fill="none" stroke="url(#dugaShine)" strokeWidth="13" strokeLinecap="round"/>
+                  <ellipse cx="86" cy="83" rx="21" ry="26" fill="#ffffff"/>
+                  <ellipse cx="139" cy="83" rx="21" ry="26" fill="#ffffff"/>
+                  <g className="duga-pupils">
+                    <ellipse cx="91" cy="88" rx="9" ry="14" fill="#020963"/>
+                    <ellipse cx="134" cy="88" rx="9" ry="14" fill="#020963"/>
+                    <circle cx="94" cy="82" r="3.5" fill="#ffffff"/>
+                    <circle cx="137" cy="82" r="3.5" fill="#ffffff"/>
+                  </g>
+                  <path d="M96 119 Q111 132 126 118" fill="none" stroke="#02063f" strokeWidth="5" strokeLinecap="round"/>
+                  <circle cx="66" cy="111" r="8" fill="#c5c8ff" opacity=".75"/>
+                  <circle cx="157" cy="111" r="8" fill="#c5c8ff" opacity=".75"/>
+                </svg>
+                <span className="duga-mascot-glow"/>
+              </div>
+              <p>Ideias com identidade.<br/>Conteúdo com intenção.</p>
+            </div>
+            <div className="duga-footer-links duga-footer-links-right">
               <span>VAMOS CONVERSAR?</span>
               <a href="#contato">Conte sua ideia <ArrowIcon /></a>
-              <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer">Instagram @duga.lab ↗</a>
+              <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
             </div>
           </div>
-          <div className="footer-bottom">
+          <div className="duga-footer-bottom">
             <p>© {new Date().getFullYear()} Duga Lab. Todos os direitos reservados.</p>
             <a href="#inicio">Voltar ao topo ↑</a>
           </div>
