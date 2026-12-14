@@ -1923,3 +1923,299 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
 }
 
 
+
+
+/* DUGA EDITORIAL SYSTEM — unify the homepage around the selected references */
+:root {
+  --duga-blue: #020963;
+  --duga-ink: #020963;
+  --duga-paper: #ffffff;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--duga-paper); color: var(--duga-ink); }
+.site-shell { background: var(--duga-paper) !important; color: var(--duga-ink) !important; }
+.site-header {
+  background: rgb(255 255 255 / 96%) !important;
+  border-bottom: 1px solid var(--duga-blue) !important;
+  backdrop-filter: blur(12px);
+}
+.brand-link { min-width: 6.5rem; }
+.nav-link { color: var(--duga-blue) !important; font-weight: 650; }
+.nav-cta {
+  border-radius: 0 !important;
+  background: var(--duga-blue) !important;
+  color: #ffffff !important;
+  border-color: var(--duga-blue) !important;
+}
+.nav-cta:hover { background: #ffffff !important; color: var(--duga-blue) !important; }
+
+/* Hero: editorial typography, generous but controlled whitespace */
+.hero-section {
+  background: #ffffff !important;
+  border-bottom: 1px solid var(--duga-blue);
+}
+.hero-orb { display: none !important; }
+.hero-section > div.relative {
+  padding-top: clamp(3.5rem, 8vw, 7.5rem) !important;
+  padding-bottom: clamp(3.5rem, 7vw, 6.5rem) !important;
+}
+.hero-copy { max-width: 76rem; }
+.hero-title {
+  max-width: 12ch !important;
+  color: var(--duga-blue) !important;
+  font-size: clamp(3.6rem, 9.3vw, 8.8rem) !important;
+  font-weight: 900 !important;
+  line-height: .84 !important;
+  letter-spacing: -.085em !important;
+  text-wrap: balance;
+}
+.hero-title span { color: var(--duga-blue) !important; }
+.hero-description {
+  max-width: 39rem !important;
+  color: var(--duga-blue) !important;
+  font-size: clamp(1rem, 1.55vw, 1.22rem) !important;
+  line-height: 1.55 !important;
+}
+.eyebrow {
+  color: var(--duga-blue) !important;
+  font-size: .68rem !important;
+  letter-spacing: .19em !important;
+}
+.eyebrow > span { background: var(--duga-blue) !important; }
+.button-primary {
+  border-radius: 0 !important;
+  background: var(--duga-blue) !important;
+  border-color: var(--duga-blue) !important;
+  color: #ffffff !important;
+  padding: 1rem 1.4rem !important;
+}
+.button-primary:hover { background: #ffffff !important; color: var(--duga-blue) !important; box-shadow: none !important; }
+
+/* Portfolio: real work leads, horizontal browsing, clean editorial captions */
+.portfolio-section {
+  background: #ffffff !important;
+  border: 0 !important;
+}
+.portfolio-section > div {
+  padding-top: clamp(3rem, 6vw, 5rem) !important;
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem) !important;
+}
+.portfolio-heading {
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, .7fr) !important;
+  gap: 1rem 2rem !important;
+}
+.portfolio-title {
+  color: var(--duga-blue) !important;
+  font-size: clamp(3rem, 7vw, 6.8rem) !important;
+  line-height: .86 !important;
+  letter-spacing: -.085em !important;
+}
+.portfolio-title span { color: var(--duga-blue) !important; }
+.portfolio-intro { color: var(--duga-blue) !important; font-size: .98rem !important; }
+.portfolio-rail-head {
+  border-top: 1px solid var(--duga-blue);
+  padding-top: 1rem !important;
+  margin-top: 3rem !important;
+  color: var(--duga-blue) !important;
+}
+.portfolio-showcase {
+  display: grid !important;
+  grid-auto-flow: column !important;
+  grid-auto-columns: minmax(300px, 76%) !important;
+  grid-template-columns: none !important;
+  gap: 1.15rem !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  padding: 0 0 1.1rem !important;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--duga-blue) #e8e9f3;
+}
+.portfolio-project,
+.portfolio-project-reverse {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  min-width: 0;
+  border: 1px solid var(--duga-blue);
+  background: #ffffff;
+  scroll-snap-align: start;
+}
+.portfolio-project-reverse .project-preview { order: 0 !important; }
+.portfolio-project .project-preview {
+  width: 100%;
+  height: clamp(15rem, 34vw, 25rem) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--duga-blue) !important;
+  background: #f4f4f4 !important;
+}
+.portfolio-project .project-preview iframe { pointer-events: none !important; }
+.project-caption {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: none !important;
+  min-height: 16rem;
+  padding: clamp(1.1rem, 2.5vw, 1.7rem) !important;
+}
+.project-caption > span {
+  color: var(--duga-blue) !important;
+  font-size: .62rem !important;
+  letter-spacing: .15em !important;
+}
+.project-caption h3 {
+  color: var(--duga-blue) !important;
+  font-size: clamp(1.9rem, 3.5vw, 3rem) !important;
+  line-height: .92 !important;
+  letter-spacing: -.075em !important;
+}
+.project-caption p {
+  max-width: 38ch !important;
+  color: var(--duga-blue) !important;
+  font-size: .92rem !important;
+  line-height: 1.55 !important;
+}
+.project-caption a {
+  margin-top: auto !important;
+  padding-top: 1.2rem;
+  color: var(--duga-blue) !important;
+  font-weight: 800;
+}
+
+/* Service and process sections: sharper geometry, natural photography */
+.section-block { background: #ffffff !important; }
+.section-block > div { padding-top: clamp(3.5rem, 7vw, 6rem) !important; padding-bottom: clamp(3.5rem, 7vw, 6rem) !important; }
+.section-title {
+  color: var(--duga-blue) !important;
+  font-size: clamp(2.8rem, 6vw, 5.5rem) !important;
+  line-height: .9 !important;
+  letter-spacing: -.075em !important;
+  font-weight: 900 !important;
+}
+.section-intro { color: var(--duga-blue) !important; line-height: 1.55 !important; }
+.service-grid { gap: 1rem !important; }
+.service-card {
+  border: 1px solid var(--duga-blue) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.service-image-wrap { aspect-ratio: 1.65 !important; }
+.service-image { filter: none !important; }
+.service-number {
+  border-radius: 0 !important;
+  background: var(--duga-blue) !important;
+}
+.service-image-link { border-radius: 0 !important; color: var(--duga-blue) !important; }
+.service-content { padding: 1.35rem !important; }
+.service-kicker, .service-content h3 { color: var(--duga-blue) !important; }
+.service-content h3 {
+  font-size: clamp(1.6rem, 2.7vw, 2.5rem) !important;
+  line-height: .95 !important;
+  letter-spacing: -.06em;
+}
+.service-summary, .service-list { color: var(--duga-blue) !important; }
+.service-list li { border-color: rgb(2 9 99 / 24%) !important; }
+
+/* Manifesto becomes a bold editorial pause, without gradients */
+.manifesto-section {
+  background: var(--duga-blue) !important;
+  border: 0 !important;
+  color: #ffffff !important;
+}
+.manifesto-grid {
+  grid-template-columns: 1.2fr .8fr !important;
+  align-items: end;
+  gap: 2rem !important;
+}
+.manifesto-section .eyebrow,
+.manifesto-section .manifesto-title,
+.manifesto-section .manifesto-aside { color: #ffffff !important; }
+.manifesto-section .eyebrow > span { background: #ffffff !important; }
+.manifesto-title {
+  max-width: 12ch !important;
+  font-size: clamp(3rem, 7vw, 6.5rem) !important;
+  line-height: .86 !important;
+  letter-spacing: -.08em !important;
+  font-weight: 900 !important;
+}
+.manifesto-title span { color: #ffffff !important; }
+.manifesto-aside { max-width: 22rem; font-size: 1.05rem !important; line-height: 1.5 !important; }
+.manifesto-stamp { color: rgb(255 255 255 / 8%) !important; }
+.manifesto-stamp span { color: #ffffff !important; }
+
+/* Process: numbered editorial columns instead of rounded UI cards */
+.process-grid { gap: 0 !important; }
+.process-card {
+  min-height: 13rem !important;
+  padding: 1.25rem !important;
+  border: 0 !important;
+  border-top: 1px solid var(--duga-blue) !important;
+  border-radius: 0 !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+}
+.process-number { color: var(--duga-blue) !important; font-size: .8rem !important; }
+.process-line { background: var(--duga-blue) !important; margin: 1rem 0 !important; }
+.process-card h3 { color: var(--duga-blue) !important; font-size: 1.6rem !important; letter-spacing: -.05em; }
+.process-card p { color: var(--duga-blue) !important; }
+
+/* Studio and contact: simple, bold, brand-led */
+.studio-section {
+  background: #ffffff !important;
+  border-top: 1px solid var(--duga-blue) !important;
+}
+.studio-section > div { padding-top: 4rem !important; padding-bottom: 4rem !important; }
+.contact-section { background: #ffffff !important; padding: 0 !important; }
+.contact-panel {
+  min-height: 22rem !important;
+  border: 0 !important;
+  border-top: 1px solid var(--duga-blue) !important;
+  border-bottom: 1px solid var(--duga-blue) !important;
+  border-radius: 0 !important;
+  background: #ffffff !important;
+}
+.contact-content h2 { color: var(--duga-blue) !important; font-size: clamp(3rem, 7vw, 6rem) !important; line-height: .88 !important; letter-spacing: -.08em !important; font-weight: 900 !important; }
+.contact-content h2 span { color: var(--duga-blue) !important; }
+.contact-eyebrow { color: var(--duga-blue) !important; letter-spacing: .18em; font-weight: 800; }
+.contact-mark { color: rgb(2 9 99 / 5%) !important; }
+.contact-mark span { color: var(--duga-blue) !important; }
+
+/* Footer retains the compact white version */
+.site-footer {
+  background: #ffffff !important;
+  border-top: 0 !important;
+  color: var(--duga-blue) !important;
+}
+
+/* Mobile: preserve rhythm and avoid oversized editorial overflow */
+@media (max-width: 767px) {
+  .hero-section > div.relative {
+    padding-top: 3.25rem !important;
+    padding-bottom: 3.25rem !important;
+  }
+  .hero-title { max-width: 11ch !important; font-size: clamp(3.3rem, 15vw, 5.2rem) !important; }
+  .portfolio-heading { display: block !important; }
+  .portfolio-title { margin-top: 1rem !important; font-size: clamp(3rem, 13vw, 4.8rem) !important; }
+  .portfolio-intro { margin-top: 1rem !important; }
+  .portfolio-rail-head { margin-top: 2rem !important; }
+  .portfolio-showcase { grid-auto-columns: 88% !important; gap: .85rem !important; }
+  .portfolio-project .project-preview { height: 17rem !important; }
+  .project-caption { min-height: 14rem !important; }
+  .service-grid { grid-template-columns: 1fr !important; }
+  .service-content { grid-template-columns: 1fr !important; }
+  .manifesto-grid { grid-template-columns: 1fr !important; }
+  .manifesto-title { font-size: clamp(3rem, 13vw, 4.7rem) !important; }
+  .manifesto-aside { max-width: 20rem; }
+  .process-grid { grid-template-columns: 1fr 1fr !important; }
+  .process-card { min-height: 11rem !important; }
+  .studio-section > div { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+  .contact-panel { min-height: 20rem !important; padding-top: 3rem !important; padding-bottom: 3rem !important; }
+  .contact-content h2 { font-size: clamp(3rem, 13vw, 4.8rem) !important; }
+}
+@media (max-width: 420px) {
+  .process-grid { grid-template-columns: 1fr !important; }
+  .portfolio-rail-head > span { font-size: .56rem !important; }
+}
