@@ -108,7 +108,7 @@ function Index() {
         <section className="hero-section">
           <div className="hero-orb hero-orb-one" />
           <div className="hero-orb hero-orb-two" />
-          <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-14 md:grid-cols-[1.02fr_0.98fr] md:items-center md:px-8 md:pb-24 md:pt-20">
+          <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-14 md:grid-cols-1 md:px-8 md:pb-24 md:pt-20">
             <div className="hero-copy relative z-10">
               <Eyebrow>Marketing · Audiovisual · Design</Eyebrow>
               <h1 className="hero-title mt-7">
@@ -128,32 +128,6 @@ function Index() {
               </div>
             </div>
 
-            <div className="hero-visual relative">
-              <div className="hero-image-frame">
-                <img
-                  src={hero.url}
-                  alt="Equipe criativa trabalhando com câmera em uma produção audiovisual"
-                  width={1152}
-                  height={1440}
-                  fetchPriority="high"
-                  className="hero-image"
-                />
-                <div className="hero-image-shade" />
-                <div className="hero-image-caption">
-                  <span className="caption-dot" />
-                  <span>SUA MARCA EM MOVIMENTO</span>
-                </div>
-              </div>
-              <div className="floating-note floating-note-top">
-                <span className="note-icon">✳</span>
-                <span><strong>Seu negócio.</strong><small>Novas possibilidades.</small></span>
-              </div>
-              <div className="floating-note floating-note-bottom">
-                <span className="note-index">D / L</span>
-                <span><strong>Comunicação com propósito.</strong><small>Da ideia à divulgação.</small></span>
-                <ArrowIcon />
-              </div>
-              <div className="visual-ring" aria-hidden="true" />
             </div>
           </div>
         </section>
