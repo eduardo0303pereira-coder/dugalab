@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Duga Lab" },
-      { property: "og:image", content: "https://dugalab.lovable.app/og-dugalab-horizontal.svg?v=1" },
+      { property: "og:image", content: "https://dugalab.lovable.app/og-share.png?v=6" },
       { property: "og:image:alt", content: "Logo vertical Duga Lab" },
       { property: "og:image:type", content: "image/svg+xml" },
       { name: "twitter:card", content: "summary" },
