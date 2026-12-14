@@ -5,9 +5,9 @@ import edit from "@/assets/edit.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
 import { BrandMark } from "@/components/BrandMark";
 
-const title = "Duga Lab — Estúdio de audiovisual e design";
+const title = "Duga Lab — Audiovisual, design e ideias em movimento";
 const description =
-  "A Duga Lab cria filmes, conteúdo e identidades visuais para marcas que querem ser lembradas.";
+  "Um estúdio criativo que transforma ideias em filmes, conteúdo e identidades visuais.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -23,199 +23,260 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const sections = [
-  { href: "#audiovisual", label: "Audiovisual" },
-  { href: "#design", label: "Design" },
-  { href: "#processo", label: "Processo" },
-  { href: "#estudio", label: "Estúdio" },
+const navigation = [
+  { href: "#servicos", label: "O que fazemos" },
+  { href: "#processo", label: "Nosso processo" },
+  { href: "#estudio", label: "O estúdio" },
 ];
 
-const disciplines = [
+const capabilities = [
   "Filmes de marca",
   "Identidade visual",
-  "Conteúdo para redes",
-  "Motion design",
+  "Conteúdo digital",
   "Fotografia",
-  "Direção de arte",
+  "Motion design",
+  "Direção criativa",
 ];
 
-const audiovisual = [
-  { name: "Filmes institucionais", text: "A história da sua marca contada com ritmo e intenção." },
-  { name: "Conteúdo para redes", text: "Vídeos curtos pensados para cada formato e plataforma." },
-  { name: "Cobertura de eventos", text: "Registro em vídeo e foto, do bastidor ao palco." },
-  { name: "Edição e finalização", text: "Montagem, cor, som e motion em um só lugar." },
-];
-
-const designServices = [
-  { name: "Identidade visual", text: "Logo, cores e tipografia que formam um sistema coerente." },
-  { name: "Design para redes", text: "Peças e modelos para manter a marca reconhecível todo dia." },
-  { name: "Materiais impressos", text: "Cartões, embalagens e papelaria com acabamento cuidadoso." },
-  { name: "Motion design", text: "Animações de logo, vinhetas e gráficos em movimento." },
+const services = [
+  {
+    number: "01",
+    name: "Audiovisual",
+    summary: "Histórias que prendem o olhar e fazem sua marca ser lembrada.",
+    items: ["Filmes institucionais e comerciais", "Conteúdo para redes sociais", "Fotografia e cobertura", "Edição, cor e finalização"],
+    image: edit.url,
+    alt: "Estação de edição audiovisual com monitores e linha do tempo de vídeo",
+    anchor: "#audiovisual",
+  },
+  {
+    number: "02",
+    name: "Design",
+    summary: "Uma presença visual consistente, do primeiro contato ao último detalhe.",
+    items: ["Identidade visual e branding", "Design para redes sociais", "Materiais impressos", "Motion e peças digitais"],
+    image: design.url,
+    alt: "Composição de materiais gráficos e identidade visual",
+    anchor: "#design",
+  },
 ];
 
 const steps = [
-  { n: "01", name: "Escuta", text: "Entendemos a marca, o público e o que precisa ser dito." },
-  { n: "02", name: "Conceito", text: "Roteiro, referências e direção de arte antes de ligar a câmera." },
-  { n: "03", name: "Produção", text: "Captação, design e edição feitos pela mesma equipe." },
-  { n: "04", name: "Entrega", text: "Arquivos prontos para cada tela, formato e uso." },
+  { number: "01", title: "Imersão", text: "A gente entende seu momento, seus objetivos e a mensagem que precisa chegar." },
+  { number: "02", title: "Direção", text: "Organizamos as ideias em um conceito, uma linguagem e um plano claro." },
+  { number: "03", title: "Criação", text: "Produzimos com cuidado em cada etapa, do primeiro rascunho à finalização." },
+  { number: "04", title: "Entrega", text: "Tudo pronto para ganhar vida nos canais e formatos certos." },
 ];
 
-function SectionLabel({ children }: { children: string }) {
+function Eyebrow({ children }: { children: string }) {
   return (
-    <p className="flex items-center gap-3 text-xs font-medium uppercase tracking-[0.22em] text-primary">
-      <span className="h-px w-8 bg-primary" />
+    <p className="eyebrow">
+      <span aria-hidden="true" />
       {children}
     </p>
   );
 }
 
-function ServiceList({ items }: { items: { name: string; text: string }[] }) {
+function ArrowIcon() {
   return (
-    <ul className="mt-8 divide-y divide-border border-y border-border">
-      {items.map((item) => (
-        <li key={item.name} className="py-5">
-          <h3 className="font-display text-xl font-semibold">{item.name}</h3>
-          <p className="mt-1 text-muted-foreground">{item.text}</p>
-        </li>
-      ))}
-    </ul>
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" className="size-4">
+      <path d="M4.2 10h11.4M10 4.4l5.6 5.6-5.6 5.6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
   );
 }
 
 function Index() {
   return (
-    <div className="min-h-screen overflow-x-clip bg-background text-foreground">
-      <header className="sticky top-0 z-20 border-b border-border bg-background/80 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8">
-          <a href="#topo" aria-label="Duga Lab — início">
+    <div className="site-shell min-h-screen overflow-x-clip bg-background text-foreground">
+      <header className="site-header sticky top-0 z-30">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+          <a href="#inicio" aria-label="Duga Lab — início" className="brand-link">
             <BrandMark />
           </a>
-          <nav aria-label="Seções" className="hidden gap-8 text-sm text-muted-foreground md:flex">
-            {sections.map((s) => (
-              <a key={s.href} href={s.href} className="transition-colors hover:text-foreground">
-                {s.label}
+          <nav aria-label="Navegação principal" className="hidden items-center gap-8 md:flex">
+            {navigation.map((item) => (
+              <a key={item.href} href={item.href} className="nav-link">
+                {item.label}
               </a>
             ))}
+            <a href="#contato" className="nav-cta">
+              Vamos conversar <ArrowIcon />
+            </a>
           </nav>
+          <a href="#contato" className="nav-cta nav-cta-mobile md:hidden" aria-label="Vamos conversar">
+            <ArrowIcon />
+          </a>
         </div>
       </header>
 
-      <main id="topo">
-        <section className="relative">
-          <div className="pointer-events-none absolute inset-0 bg-glow-primary" />
-          <div className="relative mx-auto grid max-w-6xl gap-10 px-5 pb-16 pt-12 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:items-end md:gap-14 md:px-8 md:pb-24 md:pt-20">
-            <div>
-              <SectionLabel>Estúdio de audiovisual e design</SectionLabel>
-              <h1 className="mt-6 font-display text-[clamp(2.75rem,9vw,5.75rem)] font-bold leading-[0.95] tracking-tight">
-                Imagem que <span className="text-primary">fica</span> na memória.
+      <main id="inicio">
+        <section className="hero-section">
+          <div className="hero-orb hero-orb-one" />
+          <div className="hero-orb hero-orb-two" />
+          <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-14 md:grid-cols-[1.02fr_0.98fr] md:items-center md:px-8 md:pb-24 md:pt-20">
+            <div className="hero-copy relative z-10">
+              <Eyebrow>Estúdio criativo · Audiovisual + Design</Eyebrow>
+              <h1 className="hero-title mt-7">
+                Ideias ganham forma. <span>Histórias ganham movimento.</span>
               </h1>
-              <p className="mt-6 max-w-md text-lg text-muted-foreground">
-                A Duga Lab cria filmes, conteúdo e identidades visuais para marcas que querem ser
-                lembradas.
+              <p className="hero-description mt-7 max-w-xl">
+                A Duga Lab conecta estratégia, audiovisual e design para transformar boas ideias em experiências visuais que ficam.
+              </p>
+              <div className="mt-9 flex flex-wrap items-center gap-4">
+                <a href="#servicos" className="button-primary">
+                  Explore nosso universo <ArrowIcon />
+                </a>
+                <a href="#processo" className="button-text">
+                  Como trabalhamos <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <div className="hero-proof mt-12 flex flex-wrap items-center gap-x-7 gap-y-3">
+                <span><i /> Ideia</span>
+                <span><i /> Conceito</span>
+                <span><i /> Criação</span>
+                <span><i /> Impacto</span>
+              </div>
+            </div>
+
+            <div className="hero-visual relative">
+              <div className="hero-image-frame">
+                <img
+                  src={hero.url}
+                  alt="Equipe criativa trabalhando com câmera em uma produção audiovisual"
+                  width={1152}
+                  height={1440}
+                  fetchPriority="high"
+                  className="hero-image"
+                />
+                <div className="hero-image-shade" />
+                <div className="hero-image-caption">
+                  <span className="caption-dot" />
+                  <span>CRIATIVIDADE EM MOVIMENTO</span>
+                </div>
+              </div>
+              <div className="floating-note floating-note-top">
+                <span className="note-icon">✳</span>
+                <span><strong>Uma ideia.</strong><small>Mil possibilidades.</small></span>
+              </div>
+              <div className="floating-note floating-note-bottom">
+                <span className="note-index">D / L</span>
+                <span><strong>Feito para conectar.</strong><small>Do conceito à entrega.</small></span>
+                <ArrowIcon />
+              </div>
+              <div className="visual-ring" aria-hidden="true" />
+            </div>
+          </div>
+        </section>
+
+        <section className="capability-strip" aria-label="Áreas de atuação">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-7 gap-y-4 px-5 py-6 md:px-8">
+            <span className="strip-label">O que move a gente</span>
+            <div className="flex flex-1 flex-wrap justify-start gap-x-7 gap-y-3 md:justify-end">
+              {capabilities.map((item) => (
+                <span key={item} className="capability-item"><i />{item}</span>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="servicos" className="section-block scroll-mt-24">
+          <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
+            <div className="section-heading grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
+              <div>
+                <Eyebrow>O que fazemos</Eyebrow>
+                <h2 className="section-title mt-5">Criatividade com intenção.</h2>
+              </div>
+              <p className="section-intro max-w-2xl md:justify-self-end">
+                Cada projeto pede um olhar. Reunimos diferentes habilidades em um só fluxo criativo para construir uma comunicação que tenha personalidade e propósito.
               </p>
             </div>
-            <div className="relative">
-              <img
-                src={hero.url}
-                alt="Equipe da Duga Lab operando uma câmera de cinema em estúdio"
-                width={1152}
-                height={1440}
-                fetchPriority="high"
-                className="aspect-[4/5] w-full rounded-lg object-cover"
-              />
-              <div className="pointer-events-none absolute inset-0 rounded-lg bg-shade-image" />
+
+            <div className="service-grid mt-14">
+              {services.map((service) => (
+                <article key={service.number} className="service-card">
+                  <div className="service-image-wrap">
+                    <img src={service.image} alt={service.alt} loading="lazy" className="service-image" />
+                    <span className="service-number">{service.number}</span>
+                    <a href={service.anchor} className="service-image-link" aria-label={`Conheça ${service.name}`}>
+                      <ArrowIcon />
+                    </a>
+                  </div>
+                  <div className="service-content">
+                    <div>
+                      <p className="service-kicker">DUGA LAB / {service.number}</p>
+                      <h3>{service.name}</h3>
+                      <p className="service-summary">{service.summary}</p>
+                    </div>
+                    <ul className="service-list">
+                      {service.items.map((item) => <li key={item}>{item}</li>)}
+                    </ul>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>
 
-        <section aria-label="O que fazemos" className="border-y border-border bg-card">
-          <ul className="mx-auto flex max-w-6xl flex-wrap gap-x-8 gap-y-3 px-5 py-6 font-display text-base font-medium text-muted-foreground md:justify-between md:px-8">
-            {disciplines.map((d) => (
-              <li key={d} className="flex items-center gap-3">
-                <span className="size-1.5 rounded-full bg-primary" />
-                {d}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section id="audiovisual" className="scroll-mt-20">
-          <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2 md:items-center md:gap-16 md:px-8 md:py-28">
-            <img
-              src={edit.url}
-              alt="Ilha de edição com monitores mostrando a linha do tempo de um filme"
-              width={1472}
-              height={1104}
-              loading="lazy"
-              className="aspect-[4/3] w-full rounded-lg object-cover"
-            />
+        <section className="manifesto-section">
+          <div className="manifesto-grid mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
             <div>
-              <SectionLabel>Audiovisual</SectionLabel>
-              <h2 className="mt-5 font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-                Do roteiro à última cor.
-              </h2>
-              <ServiceList items={audiovisual} />
+              <Eyebrow>Nosso jeito de criar</Eyebrow>
+              <h2 className="manifesto-title mt-6">Não é só sobre <span>como parece.</span><br />É sobre o que faz sentir.</h2>
             </div>
+            <div className="manifesto-aside">
+              <p>Uma imagem pode apresentar. Uma história pode aproximar. Um bom design pode fazer tudo isso funcionar junto.</p>
+              <p>É por isso que pensamos cada projeto por inteiro — com intenção, consistência e atenção ao que realmente importa.</p>
+              <a href="#processo" className="button-text">Conheça nosso processo <span aria-hidden="true">↗</span></a>
+            </div>
+            <div className="manifesto-stamp" aria-hidden="true">DUGA<br />LAB<span>®</span></div>
           </div>
         </section>
 
-        <section id="design" className="scroll-mt-20 bg-card">
-          <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2 md:items-center md:gap-16 md:px-8 md:py-28">
-            <div className="md:order-2">
-              <img
-                src={design.url}
-                alt="Materiais de identidade visual sobre uma mesa: cartões, pôster e paleta de cores"
-                width={1472}
-                height={1104}
-                loading="lazy"
-                className="aspect-[4/3] w-full rounded-lg object-cover"
-              />
+        <section id="processo" className="section-block scroll-mt-24">
+          <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
+            <div className="process-heading">
+              <Eyebrow>Nosso processo</Eyebrow>
+              <h2 className="section-title mt-5 max-w-2xl">Clareza para criar. Liberdade para surpreender.</h2>
             </div>
-            <div>
-              <SectionLabel>Design</SectionLabel>
-              <h2 className="mt-5 font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-                Marcas com cara própria.
-              </h2>
-              <ServiceList items={designServices} />
-            </div>
-          </div>
-        </section>
-
-        <section id="processo" className="scroll-mt-20">
-          <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-28">
-            <SectionLabel>Processo</SectionLabel>
-            <h2 className="mt-5 max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-              Um caminho claro, do primeiro papo ao arquivo final.
-            </h2>
-            <ol className="mt-12 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
-              {steps.map((s) => (
-                <li key={s.n} className="bg-background p-6 md:p-8">
-                  <span className="font-display text-sm font-semibold text-primary">{s.n}</span>
-                  <h3 className="mt-6 font-display text-2xl font-semibold">{s.name}</h3>
-                  <p className="mt-2 text-muted-foreground">{s.text}</p>
+            <ol className="process-grid mt-14">
+              {steps.map((step) => (
+                <li key={step.number} className="process-card">
+                  <span className="process-number">{step.number}</span>
+                  <div className="process-line" />
+                  <h3>{step.title}</h3>
+                  <p>{step.text}</p>
                 </li>
               ))}
             </ol>
           </div>
         </section>
 
-        <section id="estudio" className="scroll-mt-20 border-t border-border">
-          <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-28">
-            <SectionLabel>Estúdio</SectionLabel>
-            <p className="mt-8 max-w-4xl font-display text-3xl font-medium leading-snug tracking-tight md:text-5xl md:leading-[1.15]">
-              Somos um laboratório criativo onde{" "}
-              <span className="text-primary">vídeo e design nascem juntos</span>. Uma equipe
-              pequena, próxima de cada projeto, cuidando de cada quadro e de cada detalhe.
-            </p>
+        <section id="estudio" className="studio-section scroll-mt-24">
+          <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 md:grid-cols-[1fr_0.8fr] md:items-end md:px-8 md:py-24">
+            <div>
+              <Eyebrow>O estúdio</Eyebrow>
+              <h2 className="section-title mt-5">Pequeno no formato. Gigante nas possibilidades.</h2>
+            </div>
+            <p className="section-intro">Somos um laboratório criativo próximo de cada projeto. Aqui, vídeo e design conversam desde o começo para que cada detalhe tenha o mesmo propósito: dar vida a ideias relevantes.</p>
+          </div>
+        </section>
+
+        <section id="contato" className="contact-section scroll-mt-24">
+          <div className="contact-panel mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
+            <div className="contact-content">
+              <Eyebrow>O próximo projeto começa aqui</Eyebrow>
+              <h2>Tem uma ideia?<br /><span>Vamos dar forma a ela.</span></h2>
+              <p>Conte o que você está imaginando. A gente gosta de transformar possibilidades em projetos reais.</p>
+              <a href="mailto:oi@dugalab.com.br" className="button-primary">Vamos criar juntos <ArrowIcon /></a>
+            </div>
+            <div className="contact-mark" aria-hidden="true">D<span>·</span>L</div>
           </div>
         </section>
       </main>
 
-      <footer className="border-t border-border bg-card">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-10 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between md:px-8">
+      <footer className="site-footer">
+        <div className="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-8 md:flex-row md:items-center md:justify-between md:px-8">
           <BrandMark className="text-foreground" />
-          <p>Audiovisual e design.</p>
-          <p>© 2026 Duga Lab</p>
+          <p>Audiovisual, design e ideias em movimento.</p>
+          <p>© {new Date().getFullYear()} Duga Lab. Todos os direitos reservados.</p>
         </div>
       </footer>
     </div>
