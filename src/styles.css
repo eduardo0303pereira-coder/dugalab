@@ -2799,3 +2799,77 @@ main > section:not(.hero-section) .mx-auto.max-w-7xl {
     padding: 1.5rem 1.25rem 1rem !important;
   }
 }
+
+
+/* Static LAFESP artwork preview — no dependency on Instagram embeds */
+.project-preview-art { overflow: hidden !important; background: #fff !important; }
+.lafesp-art-preview {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  min-height: 14rem;
+  overflow: hidden;
+  padding: clamp(1rem, 3vw, 2rem);
+  color: #fff;
+  background: #fff;
+  isolation: isolate;
+}
+.lafesp-art-preview::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 25% -12% 8% -10%;
+  background: #2053bd;
+  transform: skewY(-12deg);
+}
+.lafesp-art-preview::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 8rem;
+  height: 8rem;
+  top: -3rem;
+  right: 8%;
+  border: .8rem solid #f5d400;
+  border-radius: 50%;
+  box-shadow: 0 0 0 .45rem #2053bd;
+}
+.lafesp-art-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  color: #020963;
+  font-size: .7rem;
+  font-weight: 900;
+  letter-spacing: .16em;
+}
+.lafesp-art-mark { border: 2px solid #020963; padding: .35rem .55rem; }
+.lafesp-art-ball { color: #f5d400; font-size: 3.2rem; line-height: 1; text-shadow: 2px 2px 0 #020963; }
+.lafesp-art-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 85%;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 950;
+  line-height: .9;
+  letter-spacing: -.055em;
+}
+.lafesp-art-copy strong { color: #f5d400; font-size: 1.08em; }
+.lafesp-art-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  color: #020963;
+  font-size: clamp(.55rem, 1.2vw, .8rem);
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+.lafesp-art-bottom b { color: #fff; font-size: 1.15rem; }
+@media (max-width: 767px) {
+  .lafesp-art-preview { min-height: 13rem; }
+}
