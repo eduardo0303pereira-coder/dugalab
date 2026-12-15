@@ -184,15 +184,22 @@ function Index() {
               </article>
 
               <article className="portfolio-project">
-                <div className="project-preview project-preview-art">
-                  <iframe
-                    src="https://www.instagram.com/p/Da0V5djDqaP/embed/"
-                    title="Prévia da arte do Simpósio de Fisioterapia Esportiva"
-                    loading="lazy"
-                    tabIndex={-1}
-                    aria-hidden="true"
-                    scrolling="no"
-                  />
+                <div className="project-preview project-preview-art" aria-label="Arte do 1º Simpósio de Fisioterapia Esportiva da LAFESP">
+                  <div className="lafesp-art-preview">
+                    <div className="lafesp-art-top">
+                      <span className="lafesp-art-mark">LAFESP</span>
+                      <span className="lafesp-art-ball" aria-hidden="true">●</span>
+                    </div>
+                    <div className="lafesp-art-copy">
+                      <span>1º SIMPÓSIO DE</span>
+                      <strong>FISIOTERAPIA</strong>
+                      <span>ESPORTIVA</span>
+                    </div>
+                    <div className="lafesp-art-bottom">
+                      <span>CIÊNCIA, PRÁTICA E MOVIMENTO</span>
+                      <b>03/09</b>
+                    </div>
+                  </div>
                 </div>
                 <div className="project-caption">
                   <span>03 / DESIGN GRÁFICO</span>
