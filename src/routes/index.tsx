@@ -5,6 +5,7 @@ import edit from "@/assets/edit.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
 import audioVisualPhoto from "../../IMG_1096.jpeg";
 import designPhoto from "../../IMG_1097.jpeg";
+import webDesignPhoto from "../../IMG_1110.jpeg";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
@@ -61,7 +62,8 @@ const services = [
     name: "Web design",
     summary: "Sites e páginas pensados para apresentar seu negócio e transformar visitas em oportunidades.",
     items: ["Sites institucionais", "Landing pages", "Páginas comerciais", "Experiência responsiva"],
-    visual: true,
+    image: webDesignPhoto,
+    alt: "Composição editorial de web design",
     anchor: "#portfolio",
   },
 ];
