@@ -186,7 +186,7 @@ function Index() {
               <article className="portfolio-project">
                 <div className="project-preview project-preview-art">
                   <img
-                    src="/lafesp-simposio.jpg"
+                    src="/IMG_1071.jpeg"
                     alt="Arte original do 1º Simpósio de Fisioterapia Esportiva da LAFESP"
                     loading="lazy"
                   />
