@@ -2873,3 +2873,25 @@ main > section:not(.hero-section) .mx-auto.max-w-7xl {
 @media (max-width: 767px) {
   .lafesp-art-preview { min-height: 13rem; }
 }
+
+
+/* Show the real LAFESP artwork in full, without cropping or mock graphics */
+.project-preview-art {
+  height: clamp(260px, 38vw, 430px) !important;
+  min-height: 0 !important;
+  background: #fff !important;
+  overflow: hidden !important;
+}
+.project-preview-art > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+}
+@media (max-width: 767px) {
+  .project-preview-art {
+    height: 300px !important;
+  }
+}
