@@ -192,10 +192,16 @@ function Index() {
             <div className="portfolio-rail-head mt-12"><span>PROJETOS SELECIONADOS</span><span className="portfolio-rail-hint">DESLIZE PARA VER MAIS <b>⟶</b></span></div>
             <div className="portfolio-showcase">
               <article className="portfolio-project">
-                <div className="project-preview project-preview-naval" aria-label="Identidade visual do projeto Naval Racing">
-                  <div className="preview-browser-bar"><span></span><span></span><span></span><small>navalracing.lovable.app</small></div>
-                  <div className="preview-naval-brand"><strong>NR <i>/</i> NAVAL<br/>RACING</strong><span>OFICINA ESPECIALIZADA EM MOTOCICLETAS</span></div>
-                  <div className="preview-naval-bottom">WEB DESIGN <b>01 / 03</b></div>
+                <div className="project-preview project-preview-naval">
+                  <iframe
+                    src="https://navalracing.lovable.app/"
+                    title="Prévia do site Naval Racing"
+                    loading="lazy"
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    scrolling="no"
+                    style={{ pointerEvents: "none" }}
+                  />
                 </div>
                 <div className="project-caption">
                   <span>01 / WEB DESIGN</span>
@@ -206,10 +212,16 @@ function Index() {
               </article>
 
               <article className="portfolio-project">
-                <div className="project-preview project-preview-mach" aria-label="Identidade visual do projeto Mach Tech Industrial">
-                  <div className="preview-browser-bar"><span></span><span></span><span></span><small>machtechindustrial.com.br</small></div>
-                  <div className="preview-mach-brand"><strong>MACH TECH</strong><span>INDUSTRIAL</span><b>TECNOLOGIA QUE<br/>MOVE A INDÚSTRIA.</b></div>
-                  <div className="preview-mach-bottom">SITE INSTITUCIONAL <b>02 / 03</b></div>
+                <div className="project-preview project-preview-mach">
+                  <iframe
+                    src="https://machtechindustrial.com.br/"
+                    title="Prévia do site Mach Tech Industrial"
+                    loading="lazy"
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    scrolling="no"
+                    style={{ pointerEvents: "none" }}
+                  />
                 </div>
                 <div className="project-caption">
                   <span>02 / SITE INSTITUCIONAL & COMERCIAL</span>
