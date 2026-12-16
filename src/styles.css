@@ -2892,3 +2892,13 @@ main > section:not(.hero-section) .mx-auto.max-w-7xl {
   object-position: center !important;
   background: #fff;
 }
+
+
+/* Footer logo alignment */
+.site-footer .footer-brand > a {
+  display: inline-flex;
+  margin-left: -1.25rem;
+}
+@media (min-width: 768px) {
+  .site-footer .footer-brand > a { margin-left: -2rem; }
+}
