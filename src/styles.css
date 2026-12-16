@@ -3765,3 +3765,56 @@ p, li, .hero-description, .portfolio-intro {
     margin-top: 0 !important;
   }
 }
+
+
+/* One consistent card rhythm and CTA baseline across every portfolio item */
+.portfolio-showcase {
+  align-items: stretch !important;
+  grid-auto-rows: 1fr !important;
+}
+.portfolio-showcase > .portfolio-project,
+.portfolio-showcase > .portfolio-project-reverse {
+  display: flex !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  align-self: stretch !important;
+}
+.portfolio-showcase .project-caption {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  min-height: 16rem !important;
+  height: auto !important;
+}
+.portfolio-showcase .project-caption > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  align-self: flex-start !important;
+  gap: .7rem !important;
+  width: fit-content !important;
+  margin-top: auto !important;
+  padding: 0 0 .45rem !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+}
+@media (max-width: 767px) {
+  .portfolio-showcase {
+    grid-auto-columns: 86% !important;
+    grid-auto-rows: 1fr !important;
+    align-items: stretch !important;
+  }
+  .portfolio-showcase > .portfolio-project,
+  .portfolio-showcase > .portfolio-project-reverse {
+    height: 100% !important;
+  }
+  .portfolio-showcase .project-caption {
+    min-height: 17rem !important;
+    padding: 1.1rem !important;
+  }
+  .portfolio-showcase .project-caption > a {
+    margin-top: auto !important;
+    font-size: .78rem !important;
+  }
+}
