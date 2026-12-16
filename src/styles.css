@@ -3649,3 +3649,37 @@ p, li, .hero-description, .portfolio-intro {
   .project-caption h3 { font-size: 1.65rem; }
   .project-caption p { font-size: .82rem; }
 }
+
+/* Mobile portfolio preview stability: prevent embedded sites from blocking scroll */
+.project-preview { isolation: isolate; contain: layout paint; }
+.project-preview iframe {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  transform: none !important;
+  pointer-events: none !important;
+  border: 0 !important;
+}
+.project-preview-naval iframe,
+.project-preview-mach iframe {
+  width: 100% !important;
+  height: 100% !important;
+  transform: none !important;
+}
+@media (max-width: 767px) {
+  .portfolio-section { overflow: clip !important; }
+  .portfolio-showcase {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+  }
+  .portfolio-project { flex: 0 0 84vw !important; }
+  .project-preview { aspect-ratio: 4 / 3 !important; }
+}
