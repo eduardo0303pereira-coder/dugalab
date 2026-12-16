@@ -24,17 +24,32 @@ function ArchiveTelevision() {
   useEffect(() => {
     let cancelled = false;
     const imageSources = archiveSlides.filter((slide): slide is string => Boolean(slide));
-    Promise.all(
-      imageSources.map((src) => new Promise<void>((resolve) => {
-        const image = new Image();
-        image.onload = () => resolve();
-        image.onerror = () => resolve();
+
+    const preloadAndDecode = async () => {
+      await Promise.all(imageSources.map(async (src) => {
+        const image = new window.Image();
+        image.fetchPriority = "high";
+        image.decoding = "sync";
         image.src = src;
-        if (image.complete) resolve();
-      }))
-    ).then(() => {
+
+        try {
+          if (typeof image.decode === "function") {
+            await image.decode();
+          } else if (!image.complete) {
+            await new Promise<void>((resolve) => {
+              image.onload = () => resolve();
+              image.onerror = () => resolve();
+            });
+          }
+        } catch {
+          // Uma arte com falha não deve impedir as demais de serem exibidas.
+        }
+      }));
+
       if (!cancelled) setSlidesReady(true);
-    });
+    };
+
+    void preloadAndDecode();
     return () => { cancelled = true; };
   }, []);
 
