@@ -3410,3 +3410,61 @@ p, li, .hero-description, .portfolio-intro {
   }
 }
 
+
+
+/* Archive Visual — tighter editorial rhythm, especially on mobile */
+.archive-inner {
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+.archive-layout {
+  gap: clamp(1.5rem, 3vw, 3rem);
+  padding: clamp(1.75rem, 3.5vw, 3rem) 0;
+}
+.archive-copy h2 { margin-top: .85rem; }
+.archive-copy > p:not(.archive-label) { margin-top: 1rem; }
+.archive-coordinate { margin-top: 1.5rem; }
+.archive-tv-wrap { padding: 1.5rem 1rem; }
+.archive-footerline { margin-top: .25rem; }
+
+@media (max-width: 767px) {
+  .archive-inner {
+    padding: 2rem 1.25rem !important;
+  }
+  .archive-kicker {
+    padding-bottom: .75rem;
+    font-size: .56rem;
+    line-height: 1.45;
+  }
+  .archive-layout {
+    gap: 1rem;
+    padding: 1.5rem 0;
+  }
+  .archive-copy { max-width: 100%; }
+  .archive-label { font-size: .6rem; }
+  .archive-copy h2 {
+    margin-top: .7rem;
+    max-width: 100%;
+    font-size: clamp(2.45rem, 10.5vw, 3.5rem);
+    line-height: .94 !important;
+  }
+  .archive-copy > p:not(.archive-label) {
+    margin-top: .85rem;
+    max-width: 34rem;
+    font-size: .96rem;
+    line-height: 1.45;
+  }
+  .archive-coordinate {
+    margin-top: 1rem;
+    font-size: .54rem;
+  }
+  .archive-tv-wrap {
+    padding: 1.1rem .25rem;
+    margin: 0;
+  }
+  .archive-footerline {
+    gap: .45rem;
+    padding-top: .7rem;
+    font-size: .52rem;
+  }
+}
