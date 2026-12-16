@@ -142,7 +142,7 @@ function Index() {
                 <span className="hero-art-cross hero-art-cross-one">+</span>
                 <span className="hero-art-cross hero-art-cross-two">+</span>
                 <p className="hero-art-overline">IDEIAS QUE GANHAM FORMA</p>
-                <strong><span>CRIAR</span><em>É</em><span>MOVER.</span></strong>
+                <strong className="hero-art-words"><span className="hero-art-word">CRIAR</span><em className="hero-art-word hero-art-word-outline">É</em><span className="hero-art-word">MOVER.</span></strong>
                 <span className="hero-art-bottom">DUGA LAB <b>®</b> — DESIGN & MOTION</span>
               </div>
               <div className="hero-toolbox">
