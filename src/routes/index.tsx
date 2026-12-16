@@ -33,12 +33,19 @@ function ArchiveTelevision() {
       <div className="archive-tv">
         <div className="archive-tv-screen">
           {archiveSlides[activeSlide] ? (
-            <img
-              key={archiveSlides[activeSlide]}
-              className="archive-tv-slide"
-              src={archiveSlides[activeSlide] ?? ""}
-              alt={`Imagem ${activeSlide + 1} do arquivo visual Duga`}
-            />
+            <>
+              <img
+                key={archiveSlides[activeSlide]}
+                className="archive-tv-slide"
+                src={archiveSlides[activeSlide] ?? ""}
+                alt={`Imagem ${activeSlide + 1} do arquivo visual Duga`}
+              />
+              <div className="archive-slide-copy">
+                <span>PROJETO 001&nbsp; / &nbsp;DESIGN DE MARCA</span>
+                <strong>Produtos e identidade visual para sua marca.</strong>
+                <small>DA IDEIA À EXPERIÊNCIA. CADA DETALHE COM PERSONALIDADE.</small>
+              </div>
+            </>
           ) : (
             <>
               <span className="archive-screen-code">DU / 026&nbsp;&nbsp; • &nbsp;&nbsp;CH 005</span>
