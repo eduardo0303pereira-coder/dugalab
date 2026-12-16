@@ -14,7 +14,7 @@ const title = "Duga Lab";
 const description = "Vídeos, design, identidade visual e sites para empresas e pequenos negócios. Sua marca mais profissional e presente no digital.";
 
 // Imagens do arquivo visual exibidas na televisão. Novas peças podem ser adicionadas a esta sequência.
-const archiveSlides: string[] = [sacolasDuga];
+const archiveSlides: (string | null)[] = [null, sacolasDuga];
 
 function ArchiveTelevision() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -32,11 +32,11 @@ function ArchiveTelevision() {
       <span className="archive-floating archive-floating-top">PLAY / REWIND</span>
       <div className="archive-tv">
         <div className="archive-tv-screen">
-          {archiveSlides.length > 0 ? (
+          {archiveSlides[activeSlide] ? (
             <img
               key={archiveSlides[activeSlide]}
               className="archive-tv-slide"
-              src={archiveSlides[activeSlide]}
+              src={archiveSlides[activeSlide] ?? ""}
               alt={`Imagem ${activeSlide + 1} do arquivo visual Duga`}
             />
           ) : (
