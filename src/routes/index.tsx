@@ -120,18 +120,36 @@ function Index() {
         <section className="hero-section">
           <div className="hero-orb hero-orb-one" />
           <div className="hero-orb hero-orb-two" />
-          <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-14 md:grid-cols-1 md:px-8 md:pb-24 md:pt-20">
+          <div className="hero-layout relative mx-auto grid max-w-7xl gap-10 px-5 pb-16 pt-14 md:grid-cols-[1.05fr_.95fr] md:items-center md:px-8 md:pb-20 md:pt-16">
             <div className="hero-copy relative z-10">
-              <Eyebrow>Marketing · Audiovisual · Design</Eyebrow>
+              <Eyebrow>Estúdio criativo · Design · Audiovisual</Eyebrow>
               <h1 className="hero-title mt-7">
                 Sua marca fora do automático. <span>Ideias em movimento.</span>
               </h1>
               <p className="hero-description mt-7 max-w-xl">
-                Audiovisual e design para transformar ideias em conteúdo que chama atenção e marcas que ficam na memória.
+                Criamos experiências visuais, vídeos e sites que fazem sua marca ser lembrada.
               </p>
-              <div className="mt-9 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a href="#portfolio" className="button-primary">Ver projetos <ArrowIcon /></a>
+                <a href="#servicos" className="hero-secondary-link">Conheça a Duga <span>↗</span></a>
               </div>
+              <div className="hero-proofline"><span>IDEIA</span><i /> <span>CRIAÇÃO</span><i /> <span>IMPACTO</span></div>
+            </div>
+            <div className="hero-art" aria-label="Composição gráfica Duga Lab">
+              <div className="hero-art-grid" />
+              <span className="hero-art-index">D / 026</span>
+              <div className="hero-art-frame">
+                <span className="hero-art-cross hero-art-cross-one">+</span>
+                <span className="hero-art-cross hero-art-cross-two">+</span>
+                <p className="hero-art-overline">IDEIAS QUE GANHAM FORMA</p>
+                <strong>CRIAR<br /><em>É</em><br />MOVER.</strong>
+                <span className="hero-art-bottom">DUGA LAB <b>®</b> — DESIGN & MOTION</span>
+              </div>
+              <div className="hero-toolbox">
+                <span className="hero-tool-dot" /><span className="hero-tool-dot" /><span className="hero-tool-dot" />
+                <b>DESIGN MODE</b><span className="hero-tool-cursor">↖</span>
+              </div>
+              <span className="hero-art-tag">CONCEITO / 01</span>
             </div>
           </div>
         </section>
