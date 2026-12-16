@@ -3539,3 +3539,50 @@ p, li, .hero-description, .portfolio-intro {
   .archive-slide-copy strong { font-size: clamp(.72rem, 3.5vw, 1.05rem); }
   .archive-slide-copy small { font-size: .3rem; }
 }
+
+
+/* Mobile viewport safety: prevent the archive/TV decoration from shifting the whole page sideways */
+@media (max-width: 767px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+  }
+  .site-shell, main {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+  }
+  .site-header,
+  .site-header > div {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .archive-section,
+  .archive-inner,
+  .archive-layout {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  .archive-tv-wrap {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding-left: .75rem !important;
+    padding-right: .75rem !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .archive-tv {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    transform: none !important;
+  }
+  .archive-floating-top { right: .1rem; }
+  .archive-floating-bottom { left: .1rem; }
+}
