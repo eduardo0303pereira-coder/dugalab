@@ -7,13 +7,14 @@ import hero from "@/assets/hero.jpg.asset.json";
 import audioVisualPhoto from "../../IMG_1096.jpeg";
 import designPhoto from "../../IMG_1097.jpeg";
 import webDesignPhoto from "../../IMG_1110.jpeg";
+import sacolasDuga from "../../Untitled design - 1.png";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
 const description = "Vídeos, design, identidade visual e sites para empresas e pequenos negócios. Sua marca mais profissional e presente no digital.";
 
-// As imagens da sequência serão ativadas assim que os arquivos forem adicionados ao projeto.
-const archiveSlides: string[] = [];
+// Imagens do arquivo visual exibidas na televisão. Novas peças podem ser adicionadas a esta sequência.
+const archiveSlides: string[] = [sacolasDuga];
 
 function ArchiveTelevision() {
   const [activeSlide, setActiveSlide] = useState(0);
