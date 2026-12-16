@@ -3818,3 +3818,16 @@ p, li, .hero-description, .portfolio-intro {
     font-size: .78rem !important;
   }
 }
+
+
+/* Keep the O Estúdio navigation target without displaying the removed copy or divider lines. */
+.studio-anchor {
+  display: block !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  overflow: hidden !important;
+}
