@@ -155,6 +155,33 @@ function Index() {
         </section>
 
 
+        <section id="arquivo" className="archive-section" aria-labelledby="archive-title">
+          <div className="archive-inner mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-20">
+            <div className="archive-kicker"><span>DUga LAB / ARQUIVO VISUAL</span><span>EDIÇÃO 001 · 2026</span></div>
+            <div className="archive-layout">
+              <div className="archive-copy">
+                <p className="archive-label">SINAL CRIATIVO // 001</p>
+                <h2 id="archive-title">O futuro também tem <span>memória.</span></h2>
+                <p>Referências, imagens e ideias que atravessam o tempo — e viram novas formas de criar.</p>
+                <span className="archive-coordinate">DESIGN · IMAGEM · CULTURA DIGITAL</span>
+              </div>
+              <div className="archive-tv-wrap" aria-label="Televisão retrô com uma tela azul exibindo Arquivo de Nostalgia">
+                <span className="archive-floating archive-floating-top">PLAY / REWIND</span>
+                <div className="archive-tv">
+                  <div className="archive-tv-screen">
+                    <span className="archive-screen-code">DU / 026&nbsp;&nbsp; • &nbsp;&nbsp;CH 005</span>
+                    <div className="archive-screen-title"><small>REPORT:</small><strong>THE<br/>NOSTALGIA<br/><em>ARCHIVE</em></strong></div>
+                    <span className="archive-screen-footer">TRANSMITINDO IDEIAS DESDE AGORA</span>
+                  </div>
+                  <div className="archive-tv-controls"><i/><i/><i/><b>DUga</b><span>POWER ⏻</span></div>
+                </div>
+                <span className="archive-floating archive-floating-bottom">● REC&nbsp;&nbsp; 00:26:01</span>
+              </div>
+            </div>
+            <div className="archive-footerline"><span>UMA COLEÇÃO DE REFERÊNCIAS EM MOVIMENTO</span><span>FIM DA TRANSMISSÃO? NUNCA. ↗</span></div>
+          </div>
+        </section>
+
         <section id="portfolio" className="portfolio-section scroll-mt-24">
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="portfolio-heading">
