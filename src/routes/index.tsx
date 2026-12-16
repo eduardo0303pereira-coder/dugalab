@@ -19,14 +19,32 @@ const archiveSlides: (string | null)[] = [null, sacolasDuga, brocheDuga];
 
 function ArchiveTelevision() {
   const [activeSlide, setActiveSlide] = useState(0);
+  const [slidesReady, setSlidesReady] = useState(false);
 
   useEffect(() => {
-    if (archiveSlides.length < 2) return;
+    let cancelled = false;
+    const imageSources = archiveSlides.filter((slide): slide is string => Boolean(slide));
+    Promise.all(
+      imageSources.map((src) => new Promise<void>((resolve) => {
+        const image = new Image();
+        image.onload = () => resolve();
+        image.onerror = () => resolve();
+        image.src = src;
+        if (image.complete) resolve();
+      }))
+    ).then(() => {
+      if (!cancelled) setSlidesReady(true);
+    });
+    return () => { cancelled = true; };
+  }, []);
+
+  useEffect(() => {
+    if (!slidesReady || archiveSlides.length < 2) return;
     const playback = window.setInterval(() => {
       setActiveSlide((current) => (current + 1) % archiveSlides.length);
-    }, 3500);
+    }, 4500);
     return () => window.clearInterval(playback);
-  }, []);
+  }, [slidesReady]);
 
   return (
     <div className="archive-tv-wrap" aria-label="Televisão retrô exibindo uma sequência de imagens do arquivo visual">
