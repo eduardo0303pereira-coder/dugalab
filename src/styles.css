@@ -3601,3 +3601,137 @@ p, li, .hero-description, .portfolio-intro {
   .archive-floating-top { right: .1rem; }
   .archive-floating-bottom { left: .1rem; }
 }
+
+
+/* Portfolio aligned with the Duga visual archive */
+.portfolio-section {
+  background: #e9e8e6 !important;
+  color: #020963 !important;
+  border-top: 1px solid rgb(2 9 99 / 22%) !important;
+  border-bottom: 1px solid rgb(2 9 99 / 22%) !important;
+}
+.portfolio-section > .mx-auto {
+  padding-top: clamp(3rem, 6vw, 5rem) !important;
+  padding-bottom: clamp(3.5rem, 7vw, 6rem) !important;
+}
+.portfolio-heading {
+  position: relative;
+  border-top: 1px solid #020963;
+  padding-top: 1.1rem;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, .65fr) !important;
+  gap: 1rem 2rem !important;
+}
+.portfolio-heading .eyebrow {
+  grid-column: 1 / -1;
+  margin: 0 0 .5rem !important;
+  color: #020963 !important;
+  font-size: .7rem !important;
+  font-weight: 800 !important;
+  letter-spacing: .18em !important;
+  text-transform: uppercase;
+}
+.portfolio-title {
+  max-width: 10ch !important;
+  color: #020963 !important;
+  font-size: clamp(2.7rem, 5.2vw, 5rem) !important;
+  line-height: .91 !important;
+  letter-spacing: -.075em !important;
+}
+.portfolio-intro {
+  max-width: 22rem !important;
+  margin: 0 0 .25rem auto !important;
+  color: #020963 !important;
+  font-size: 1rem !important;
+  line-height: 1.55 !important;
+}
+.portfolio-rail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-top: 1px solid rgb(2 9 99 / 55%) !important;
+  padding-top: .85rem !important;
+  color: #020963 !important;
+  font-size: .66rem !important;
+  font-weight: 800 !important;
+  letter-spacing: .14em !important;
+}
+.portfolio-showcase { gap: clamp(2.5rem, 5vw, 4rem) !important; }
+.portfolio-project {
+  align-items: stretch !important;
+  gap: clamp(1.2rem, 3vw, 2.2rem) !important;
+}
+.project-preview {
+  border: 1px solid #020963 !important;
+  box-shadow: 8px 8px 0 rgb(2 9 99 / 13%) !important;
+  background: #f5f4f1 !important;
+}
+.project-caption {
+  align-self: stretch;
+  max-width: none !important;
+  border-left: 1px solid rgb(2 9 99 / 50%);
+  padding: .35rem 0 .5rem 1.2rem;
+}
+.project-caption > span {
+  margin-bottom: 1.15rem !important;
+  font-size: .65rem !important;
+  letter-spacing: .17em !important;
+}
+.project-caption h3 {
+  font-size: clamp(2rem, 3.5vw, 3.2rem) !important;
+  line-height: .98 !important;
+  letter-spacing: -.07em !important;
+}
+.project-caption p {
+  max-width: 26rem;
+  margin: 1rem 0 1.35rem !important;
+  font-size: .94rem !important;
+  line-height: 1.6 !important;
+}
+.project-caption > a {
+  font-size: .75rem !important;
+  letter-spacing: .04em !important;
+}
+@media (max-width: 767px) {
+  .portfolio-section > .mx-auto {
+    padding-top: 2.8rem !important;
+    padding-bottom: 3.2rem !important;
+  }
+  .portfolio-heading {
+    grid-template-columns: 1fr !important;
+    gap: .75rem !important;
+    padding-top: .85rem;
+  }
+  .portfolio-heading .eyebrow { margin-bottom: .25rem !important; }
+  .portfolio-title {
+    max-width: 9ch !important;
+    font-size: clamp(2.7rem, 10.5vw, 4rem) !important;
+  }
+  .portfolio-intro {
+    margin: .25rem 0 0 !important;
+    max-width: 23rem !important;
+    font-size: 1rem !important;
+  }
+  .portfolio-rail-head {
+    margin-top: 1.7rem !important;
+    font-size: .58rem !important;
+    letter-spacing: .1em !important;
+  }
+  .portfolio-showcase { gap: 2.8rem !important; }
+  .portfolio-project,
+  .portfolio-project-reverse {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+  .portfolio-project-reverse .project-preview { order: 0 !important; }
+  .project-preview {
+    height: clamp(19rem, 83vw, 27rem) !important;
+    box-shadow: 6px 6px 0 rgb(2 9 99 / 13%) !important;
+  }
+  .project-caption {
+    margin-left: .3rem;
+    padding-left: .9rem;
+  }
+  .project-caption h3 { font-size: clamp(2rem, 9vw, 2.8rem) !important; }
+  .project-caption p { font-size: .9rem !important; }
+}
