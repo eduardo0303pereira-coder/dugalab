@@ -3238,3 +3238,40 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
     line-height: .78 !important;
   }
 }
+
+
+/* HERO TYPE FIX — show the complete phrase on every screen */
+.hero-art-frame strong.hero-art-words {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  gap: .015em !important;
+  overflow: visible !important;
+  font-size: clamp(2.7rem, 6.4vw, 6.2rem) !important;
+  line-height: .78 !important;
+  letter-spacing: -.075em !important;
+  white-space: nowrap !important;
+}
+.hero-art-frame strong.hero-art-words .hero-art-word {
+  display: block !important;
+  width: auto !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.hero-art-frame strong.hero-art-words .hero-art-word-outline {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  -webkit-text-stroke: 1.5px #fff !important;
+  font-style: normal !important;
+}
+@media (max-width: 767px) {
+  .hero-art-frame strong.hero-art-words {
+    font-size: clamp(2.8rem, 13vw, 4.5rem) !important;
+    line-height: .8 !important;
+  }
+}
