@@ -400,15 +400,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="estudio" className="studio-section scroll-mt-24">
-          <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 md:grid-cols-[1fr_0.8fr] md:items-end md:px-8 md:py-24">
-            <div>
-              <Eyebrow>O estúdio</Eyebrow>
-              <h2 className="section-title mt-5">Criatividade em cada detalhe.</h2>
-            </div>
-            <p className="section-intro">Somos um estúdio de design e audiovisual. Criamos imagens, identidades e experiências digitais para marcas.</p>
-          </div>
-        </section>
+        <section id="estudio" className="studio-section studio-anchor" aria-label="O Estúdio" />
 
         <section id="arquivo" className="archive-section" aria-labelledby="archive-title">
           <div className="archive-inner mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-20">
