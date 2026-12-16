@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
 
 import design from "@/assets/design.jpg.asset.json";
 import edit from "@/assets/edit.jpg.asset.json";
@@ -10,6 +11,51 @@ import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
 const description = "Vídeos, design, identidade visual e sites para empresas e pequenos negócios. Sua marca mais profissional e presente no digital.";
+
+// Add the uploaded artwork paths here when the archive images are ready.
+const archiveSlides: string[] = [];
+
+function ArchiveTelevision() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    if (archiveSlides.length < 2) return;
+    const playback = window.setInterval(() => {
+      setActiveSlide((current) => (current + 1) % archiveSlides.length);
+    }, 3500);
+    return () => window.clearInterval(playback);
+  }, []);
+
+  return (
+    <div className="archive-tv-wrap" aria-label="Televisão retrô exibindo uma sequência de imagens do arquivo visual">
+      <span className="archive-floating archive-floating-top">PLAY / REWIND</span>
+      <div className="archive-tv">
+        <div className="archive-tv-screen">
+          {archiveSlides.length > 0 ? (
+            <img
+              key={archiveSlides[activeSlide]}
+              className="archive-tv-slide"
+              src={archiveSlides[activeSlide]}
+              alt={`Imagem ${activeSlide + 1} do arquivo visual Duga`}
+            />
+          ) : (
+            <>
+              <span className="archive-screen-code">DU / 026&nbsp;&nbsp; • &nbsp;&nbsp;CH 005</span>
+              <div className="archive-screen-title"><small>REPORT:</small><strong>THE<br/>NOSTALGIA<br/><em>ARCHIVE</em></strong></div>
+              <span className="archive-screen-footer">TRANSMITINDO IDEIAS DESDE AGORA</span>
+            </>
+          )}
+          {archiveSlides.length > 1 && (
+            <span className="archive-screen-counter">{String(activeSlide + 1).padStart(2, "0")} / {String(archiveSlides.length).padStart(2, "0")}</span>
+          )}
+        </div>
+        <div className="archive-tv-controls"><i/><i/><i/><b>DUga</b><span>POWER ⏻</span></div>
+      </div>
+      <span className="archive-floating archive-floating-bottom">● REC&nbsp;&nbsp; 00:26:01</span>
+    </div>
+  );
+}
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -165,18 +211,7 @@ function Index() {
                 <p>Referências, imagens e ideias que atravessam o tempo — e viram novas formas de criar.</p>
                 <span className="archive-coordinate">DESIGN · IMAGEM · CULTURA DIGITAL</span>
               </div>
-              <div className="archive-tv-wrap" aria-label="Televisão retrô com uma tela azul exibindo Arquivo de Nostalgia">
-                <span className="archive-floating archive-floating-top">PLAY / REWIND</span>
-                <div className="archive-tv">
-                  <div className="archive-tv-screen">
-                    <span className="archive-screen-code">DU / 026&nbsp;&nbsp; • &nbsp;&nbsp;CH 005</span>
-                    <div className="archive-screen-title"><small>REPORT:</small><strong>THE<br/>NOSTALGIA<br/><em>ARCHIVE</em></strong></div>
-                    <span className="archive-screen-footer">TRANSMITINDO IDEIAS DESDE AGORA</span>
-                  </div>
-                  <div className="archive-tv-controls"><i/><i/><i/><b>DUga</b><span>POWER ⏻</span></div>
-                </div>
-                <span className="archive-floating archive-floating-bottom">● REC&nbsp;&nbsp; 00:26:01</span>
-              </div>
+              <ArchiveTelevision />
             </div>
             <div className="archive-footerline"><span>UMA COLEÇÃO DE REFERÊNCIAS EM MOVIMENTO</span><span>FIM DA TRANSMISSÃO? NUNCA. ↗</span></div>
           </div>
