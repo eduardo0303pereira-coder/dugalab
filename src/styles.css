@@ -3275,3 +3275,17 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
     line-height: .8 !important;
   }
 }
+
+
+/* Fine tune the acute accent in the outlined É line */
+.hero-art-frame strong.hero-art-words .hero-art-word-outline {
+  display: block !important;
+  position: relative !important;
+  line-height: 1.08 !important;
+  margin-top: .10em !important;
+  margin-bottom: .02em !important;
+  padding-top: .04em !important;
+  overflow: visible !important;
+  font-style: normal !important;
+  font-kerning: none !important;
+}
