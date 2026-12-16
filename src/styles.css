@@ -3735,3 +3735,33 @@ p, li, .hero-description, .portfolio-intro {
   .project-caption h3 { font-size: clamp(2rem, 9vw, 2.8rem) !important; }
   .project-caption p { font-size: .9rem !important; }
 }
+
+
+/* Tighten the mobile project caption: no empty stretch below the description */
+@media (max-width: 767px) {
+  .portfolio-project,
+  .portfolio-project-reverse {
+    align-items: start !important;
+    align-content: start !important;
+    grid-auto-rows: max-content !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .portfolio-project .project-caption,
+  .portfolio-project-reverse .project-caption {
+    display: block !important;
+    align-self: start !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: .15rem !important;
+    padding-bottom: .2rem !important;
+  }
+  .project-caption p {
+    margin-bottom: 1rem !important;
+  }
+  .project-caption > a {
+    margin-top: 0 !important;
+  }
+}
