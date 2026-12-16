@@ -8,13 +8,14 @@ import audioVisualPhoto from "../../IMG_1096.jpeg";
 import designPhoto from "../../IMG_1097.jpeg";
 import webDesignPhoto from "../../IMG_1110.jpeg";
 import sacolasDuga from "../../Untitled design - 1.png";
+import brocheDuga from "../../3035C6B9-F3EA-4FAC-AD52-5582D25DD70A.jpeg";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
 const description = "Vídeos, design, identidade visual e sites para empresas e pequenos negócios. Sua marca mais profissional e presente no digital.";
 
 // Imagens do arquivo visual exibidas na televisão. Novas peças podem ser adicionadas a esta sequência.
-const archiveSlides: (string | null)[] = [null, sacolasDuga];
+const archiveSlides: (string | null)[] = [null, sacolasDuga, brocheDuga];
 
 function ArchiveTelevision() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -41,9 +42,9 @@ function ArchiveTelevision() {
                 alt={`Imagem ${activeSlide + 1} do arquivo visual Duga`}
               />
               <div className="archive-slide-copy">
-                <span>PROJETO 001&nbsp; / &nbsp;DESIGN DE MARCA</span>
-                <strong>Produtos e identidade visual para sua marca.</strong>
-                <small>DA IDEIA À EXPERIÊNCIA. CADA DETALHE COM PERSONALIDADE.</small>
+                <span>{activeSlide === 1 ? "PROJETO 001 / DESIGN DE MARCA" : "PROJETO 002 / MATERIAL DE IDENTIDADE"}</span>
+                <strong>{activeSlide === 1 ? "Produtos e identidade visual para sua marca." : "Sua marca presente em cada detalhe."}</strong>
+                <small>{activeSlide === 1 ? "DA IDEIA À EXPERIÊNCIA. CADA DETALHE COM PERSONALIDADE." : "BROCHES PERSONALIZADOS · IDENTIDADE QUE SE VÊ E SE USA."}</small>
               </div>
             </>
           ) : (
