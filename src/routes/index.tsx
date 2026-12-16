@@ -228,7 +228,14 @@ function Index() {
                         <span className="service-visual-frame" aria-hidden="true" />
                       </div>
                     ) : (
-                      <img src={service.image} alt={service.alt} loading="lazy" className="service-image" />
+                      <img
+                        src={service.image}
+                        alt={service.alt}
+                        loading="eager"
+                        decoding="async"
+                        fetchPriority="high"
+                        className="service-image"
+                      />
                     )}
                     <span className="service-number">{service.number}</span>
                     <a href={service.anchor} className="service-image-link" aria-label={`Ver projetos de ${service.name}`}>
