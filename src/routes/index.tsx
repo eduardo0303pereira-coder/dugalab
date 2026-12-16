@@ -12,13 +12,8 @@ import { BrandMark } from "@/components/BrandMark";
 const title = "Duga Lab";
 const description = "Vídeos, design, identidade visual e sites para empresas e pequenos negócios. Sua marca mais profissional e presente no digital.";
 
-// Sequência visual enviada para a TV do arquivo. As imagens ficam em /archive.
-const archiveSlides: string[] = [
-  "/archive/archive-brew-bagel.webp",
-  "/archive/archive-pins.webp",
-  "/archive/archive-bleu.webp",
-  "/archive/archive-woofers.webp",
-];
+// As imagens da sequência serão ativadas assim que os arquivos forem adicionados ao projeto.
+const archiveSlides: string[] = [];
 
 function ArchiveTelevision() {
   const [activeSlide, setActiveSlide] = useState(0);
