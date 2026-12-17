@@ -4002,22 +4002,3 @@ p, li, .hero-description, .portfolio-intro {
   }
 }
 
-
-/* Small editorial label at the upper-left of the portfolio artwork */
-.portfolio-corner-label {
-  display: block;
-  width: fit-content;
-  margin: 0 0 .15rem .25rem;
-  color: #020963;
-  font-size: .68rem;
-  font-weight: 800;
-  letter-spacing: .2em;
-  line-height: 1;
-  text-transform: uppercase;
-}
-@media (max-width: 767px) {
-  .portfolio-corner-label {
-    margin-left: .15rem;
-    font-size: .62rem;
-  }
-}
