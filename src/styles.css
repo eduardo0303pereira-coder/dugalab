@@ -4593,3 +4593,9 @@ p, li, .hero-description, .portfolio-intro {
     padding-top: .75rem !important;
   }
 }
+
+
+/* Remove the horizontal rule that runs behind the portfolio artwork. */
+#portfolio .portfolio-heading {
+  border-top: 0 !important;
+}
