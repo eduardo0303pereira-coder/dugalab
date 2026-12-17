@@ -3916,3 +3916,39 @@ p, li, .hero-description, .portfolio-intro {
     margin-top: .75rem !important;
   }
 }
+
+
+/* Portfolio signpost — the cut-out photo stands on the divider line as part of the layout */
+.portfolio-heading { position: relative !important; }
+.portfolio-art-crop {
+  position: relative !important;
+  align-items: flex-end !important;
+  isolation: isolate;
+}
+.portfolio-art-crop::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -.3rem;
+  z-index: -1;
+  width: min(34%, 22rem);
+  height: .6rem;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(2 9 99 / 22%), transparent);
+}
+.portfolio-title-art {
+  width: min(100%, 940px) !important;
+  aspect-ratio: 1216 / 750;
+  filter: drop-shadow(0 22px 26px rgb(2 9 99 / 20%)) drop-shadow(0 3px 4px rgb(2 9 99 / 16%)) !important;
+}
+.portfolio-section .portfolio-rail-head { margin-top: 0 !important; }
+@media (max-width: 767px) {
+  .portfolio-title-art {
+    width: calc(100% + 1.5rem) !important;
+    max-width: none !important;
+    margin-inline: -.75rem !important;
+    filter: drop-shadow(0 12px 14px rgb(2 9 99 / 18%)) !important;
+  }
+  .portfolio-section .portfolio-rail-head { margin-top: 0 !important; }
+}

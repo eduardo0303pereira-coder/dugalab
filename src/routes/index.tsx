@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import design from "@/assets/design.jpg.asset.json";
 import edit from "@/assets/edit.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
+import placasPortfolio from "@/assets/placas-portfolio.webp.asset.json";
 import audioVisualPhoto from "../../IMG_1096.jpeg";
 import designPhoto from "../../IMG_1097.jpeg";
 import webDesignPhoto from "../../IMG_1110.jpeg";
@@ -250,7 +251,14 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="portfolio-heading">
               <div className="portfolio-art-crop">
-                <img className="portfolio-title-art" src="/portfolio-signs.svg" alt="Placas metálicas com os nomes Portfólio e Duga Lab" />
+                <img
+                  className="portfolio-title-art"
+                  src={placasPortfolio.url}
+                  alt="Placas de rua com os nomes Portfólio e Duga Lab"
+                  width={1216}
+                  height={750}
+                  loading="lazy"
+                />
               </div>
             </div>
             <div className="portfolio-rail-head mt-12"><span>PROJETOS SELECIONADOS</span><span className="portfolio-rail-hint">DESLIZE PARA VER MAIS <b>⟶</b></span></div>
@@ -329,24 +337,15 @@ function Index() {
             <div className="service-grid mt-14">
               {services.map((service) => (
                 <article key={service.number} className="service-card">
-                  <div className={`service-image-wrap ${service.visual ? "service-visual-wrap" : ""}`}>
-                    {service.visual ? (
-                      <div className="service-visual" aria-label="Composição gráfica representando projetos de web design">
-                        <span className="service-visual-kicker">DUGA LAB / DIGITAL</span>
-                        <strong>WEB<br /><span>DESIGN</span></strong>
-                        <span className="service-visual-caption">Sites com ideia,<br />forma e função.</span>
-                        <span className="service-visual-frame" aria-hidden="true" />
-                      </div>
-                    ) : (
-                      <img
-                        src={service.image}
-                        alt={service.alt}
-                        loading="eager"
-                        decoding="async"
-                        fetchPriority="high"
-                        className="service-image"
-                      />
-                    )}
+                  <div className="service-image-wrap">
+                    <img
+                      src={service.image}
+                      alt={service.alt}
+                      loading="eager"
+                      decoding="async"
+                      fetchPriority="high"
+                      className="service-image"
+                    />
                     <span className="service-number">{service.number}</span>
                     <a href={service.anchor} className="service-image-link" aria-label={`Ver projetos de ${service.name}`}>
                       <ArrowIcon />
