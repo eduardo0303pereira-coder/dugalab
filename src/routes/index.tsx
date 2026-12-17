@@ -202,18 +202,17 @@ function Index() {
               Vamos conversar <ArrowIcon />
             </a>
           </nav>
+          <nav aria-label="Navegação mobile" className="mobile-nav md:hidden">
+            {navigation.map((item) => (
+              <a key={item.href} href={item.href} className="mobile-nav-link">
+                {item.label}
+              </a>
+            ))}
+          </nav>
           <a href="#contato" className="nav-cta nav-cta-mobile md:hidden" aria-label="Vamos conversar">
             <ArrowIcon />
           </a>
         </div>
-        <nav aria-label="Navegação mobile" className="mobile-nav md:hidden">
-          {navigation.map((item) => (
-            <a key={item.href} href={item.href} className="mobile-nav-link">
-              {item.label}
-            </a>
-          ))}
-          <a href="#contato" className="mobile-nav-cta">Vamos conversar <ArrowIcon /></a>
-        </nav>
       </header>
 
       <main id="inicio">
