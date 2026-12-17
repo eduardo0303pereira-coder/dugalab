@@ -4496,3 +4496,77 @@ p, li, .hero-description, .portfolio-intro {
     line-height: 1.5 !important;
   }
 }
+
+
+/* Mobile-only editorial composition for the upper portfolio heading.
+   Project cards and carousel are intentionally not modified. */
+@media (max-width: 767px) {
+  #portfolio > .mx-auto {
+    padding-top: .15rem !important;
+    padding-bottom: 1.2rem !important;
+  }
+  #portfolio .portfolio-art-crop {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: -.2rem 0 -.15rem !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  #portfolio .portfolio-title-art {
+    display: block !important;
+    width: 84% !important;
+    max-width: 34rem !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
+  }
+  #portfolio .portfolio-rail-head {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-items: start !important;
+    justify-items: start !important;
+    row-gap: .55rem !important;
+    margin-top: .2rem !important;
+    padding-top: .8rem !important;
+    border-top: 1px solid rgb(2 9 99 / 16%) !important;
+  }
+  #portfolio .portfolio-signature {
+    grid-column: 1 !important;
+    margin: 0 0 .25rem !important;
+    padding: 0 !important;
+    color: #777b91 !important;
+    font-size: .7rem !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
+    letter-spacing: .005em !important;
+  }
+  #portfolio .portfolio-projects-label {
+    display: block !important;
+    grid-column: 1 !important;
+    margin: 0 !important;
+    color: #020963 !important;
+    font-size: .75rem !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    letter-spacing: .105em !important;
+  }
+  #portfolio .portfolio-rail-hint {
+    display: inline-flex !important;
+    grid-column: 1 !important;
+    align-items: center !important;
+    justify-self: start !important;
+    gap: .35rem !important;
+    margin: 0 !important;
+    color: #85899d !important;
+    font-size: .55rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: .09em !important;
+    white-space: nowrap !important;
+  }
+  #portfolio .portfolio-rail-hint b {
+    font-size: .9rem !important;
+    line-height: 1 !important;
+  }
+}
