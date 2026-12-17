@@ -4009,10 +4009,10 @@ p, li, .hero-description, .portfolio-intro {
 @media (max-width: 767px) { .portfolio-signature { transform: translateY(-6px); margin: -.15rem 0 0 3%; font-size: .62rem; } }
 
 
-/* Harmonize the portfolio section with the site's light editorial palette.
-   The original sign artwork is intentionally left completely untouched. */
+/* Match the portfolio background to the surrounding white sections.
+   Keep the original sign artwork completely untouched. */
 .portfolio-section {
-  background: #f4f5fc !important;
+  background: #ffffff !important;
   border-top-color: rgb(23 23 79 / 10%) !important;
   border-bottom-color: rgb(23 23 79 / 10%) !important;
 }
