@@ -4824,3 +4824,43 @@ p, li, .hero-description, .portfolio-intro {
   }
   .mobile-nav-cta svg { width: .85rem !important; height: .85rem !important; }
 }
+
+
+/* Mobile: keep logo, navigation and contact arrow on one single header row. */
+@media (max-width: 767px) {
+  .site-header > div {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: .65rem !important;
+    min-width: 0 !important;
+  }
+  .site-header .brand-link { flex: 0 0 auto !important; }
+  .site-header .brand-link img { width: 4.7rem !important; }
+  .site-header .mobile-nav {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    gap: .9rem !important;
+    overflow-x: auto !important;
+    padding: .45rem 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    scrollbar-width: none !important;
+  }
+  .site-header .mobile-nav-link {
+    flex: 0 0 auto !important;
+    font-size: .66rem !important;
+    font-weight: 650 !important;
+  }
+  .site-header .nav-cta-mobile {
+    display: inline-flex !important;
+    flex: 0 0 2.8rem !important;
+    width: 2.8rem !important;
+    height: 2.8rem !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+  }
+}
