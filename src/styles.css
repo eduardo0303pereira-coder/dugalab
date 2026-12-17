@@ -3877,3 +3877,42 @@ p, li, .hero-description, .portfolio-intro {
     aspect-ratio: 1.58 / 1;
   }
 }
+
+
+/* Portfolio sign artwork — clean, transparent and integrated with the page */
+.portfolio-heading {
+  display: block !important;
+  border-top: 0 !important;
+  padding-top: 0 !important;
+  margin: 0 auto !important;
+}
+.portfolio-art-crop {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  aspect-ratio: auto !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+.portfolio-title-art {
+  display: block !important;
+  width: min(100%, 1080px) !important;
+  height: auto !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 16px 18px rgb(2 9 99 / 14%));
+}
+.portfolio-rail-head {
+  margin-top: 1.25rem !important;
+}
+@media (max-width: 767px) {
+  .portfolio-title-art {
+    width: 100% !important;
+    filter: drop-shadow(0 9px 12px rgb(2 9 99 / 12%));
+  }
+  .portfolio-rail-head {
+    margin-top: .75rem !important;
+  }
+}
