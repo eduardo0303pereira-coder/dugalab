@@ -4695,3 +4695,90 @@ p, li, .hero-description, .portfolio-intro {
     margin-top: 0 !important;
   }
 }
+
+
+/* Contact + footer refinement: tighter, more intentional mobile composition. */
+@media (max-width: 767px) {
+  .contact-section {
+    padding: 1.25rem 1rem 1.5rem !important;
+  }
+  .contact-panel {
+    min-height: 0 !important;
+    padding: 2rem 1.4rem 2.1rem !important;
+    display: block !important;
+    background: #020963 !important;
+  }
+  .contact-eyebrow {
+    margin-bottom: .85rem !important;
+    font-size: .62rem !important;
+    letter-spacing: .17em !important;
+  }
+  .contact-content h2 {
+    max-width: 13ch !important;
+    margin: 0 !important;
+    font-size: clamp(2.25rem, 9vw, 3.1rem) !important;
+    line-height: .98 !important;
+    letter-spacing: -.065em !important;
+  }
+  .contact-content .button-primary {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 1.5rem !important;
+    min-width: 11.5rem !important;
+    min-height: 3.4rem !important;
+    margin-top: 1.35rem !important;
+    padding: .85rem 1.1rem !important;
+    font-size: .95rem !important;
+  }
+  .site-footer {
+    border-top: 1px solid rgb(2 9 99 / 16%) !important;
+  }
+  .site-footer .footer-inner {
+    padding: 1.6rem 1.25rem 1rem !important;
+  }
+  .footer-main {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 1.8rem 1rem !important;
+  }
+  .footer-brand {
+    grid-column: 1 / -1 !important;
+    padding-bottom: 1.1rem !important;
+    border-bottom: 1px solid rgb(2 9 99 / 12%) !important;
+  }
+  .site-footer .footer-brand > a {
+    margin-left: 0 !important;
+  }
+  .site-footer .footer-brand img {
+    width: 6.5rem !important;
+  }
+  .footer-brand p {
+    max-width: 19rem !important;
+    margin-top: .6rem !important;
+    font-size: .82rem !important;
+    line-height: 1.5 !important;
+  }
+  .footer-column {
+    gap: .75rem !important;
+  }
+  .footer-column > span {
+    margin-bottom: .15rem !important;
+    font-size: .62rem !important;
+    letter-spacing: .14em !important;
+  }
+  .footer-column > a {
+    font-size: .86rem !important;
+    line-height: 1.35 !important;
+  }
+  .footer-bottom {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: .55rem !important;
+    margin-top: 1.5rem !important;
+    padding-top: .9rem !important;
+  }
+  .footer-bottom p,
+  .footer-bottom a {
+    font-size: .66rem !important;
+  }
+}
