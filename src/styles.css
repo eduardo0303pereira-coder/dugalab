@@ -3990,3 +3990,14 @@ p, li, .hero-description, .portfolio-intro {
     width: 94% !important;
   }
 }
+
+
+/* Lift the portfolio artwork slightly to create more breathing room below */
+.portfolio-art-crop {
+  transform: translateY(-12px) !important;
+}
+@media (max-width: 767px) {
+  .portfolio-art-crop {
+    transform: translateY(-8px) !important;
+  }
+}
