@@ -4477,3 +4477,22 @@ p, li, .hero-description, .portfolio-intro {
     justify-content: center !important;
   }
 }
+
+
+/* Mobile portfolio rhythm: keep the artwork at its current size and
+   fine-tune only the breathing room around the divider and tagline. */
+@media (max-width: 767px) {
+  #portfolio .portfolio-art-crop {
+    margin-bottom: 0 !important;
+  }
+  #portfolio .portfolio-rail-head {
+    margin-top: .45rem !important;
+    padding-top: .65rem !important;
+    row-gap: .7rem !important;
+  }
+  #portfolio .portfolio-signature {
+    margin: 0 !important;
+    padding-top: .05rem !important;
+    line-height: 1.5 !important;
+  }
+}
