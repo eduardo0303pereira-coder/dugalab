@@ -253,7 +253,7 @@ function Index() {
               <div className="portfolio-art-crop">
                 <img
                   className="portfolio-title-art"
-                  src={placasPortfolio.url}
+                  src="/portfolio-signs.svg"
                   alt="Placas de rua com os nomes Portfólio e Duga Lab"
                   width={1216}
                   height={750}
