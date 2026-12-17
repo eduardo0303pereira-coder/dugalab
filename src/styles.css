@@ -3953,3 +3953,14 @@ p, li, .hero-description, .portfolio-intro {
   .portfolio-section .portfolio-rail-head { margin-top: 0 !important; }
 }
 
+
+
+/* Reduce only the empty space above the portfolio sign artwork */
+.portfolio-section > .mx-auto {
+  padding-top: 1.25rem !important;
+}
+@media (max-width: 767px) {
+  .portfolio-section > .mx-auto {
+    padding-top: .5rem !important;
+  }
+}
