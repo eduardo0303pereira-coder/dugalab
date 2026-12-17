@@ -250,6 +250,7 @@ function Index() {
         <section id="portfolio" className="portfolio-section scroll-mt-24">
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="portfolio-heading">
+              <span className="portfolio-corner-label">PORTFÓLIO</span>
               <div className="portfolio-art-crop">
                 <img
                   className="portfolio-title-art"
