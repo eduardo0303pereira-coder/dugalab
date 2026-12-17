@@ -4639,3 +4639,21 @@ p, li, .hero-description, .portfolio-intro {
     border-bottom: 0 !important;
   }
 }
+
+
+/* Fine, translucent divider with breathing room between hero and portfolio. */
+#portfolio::before {
+  content: "";
+  display: block;
+  width: calc(100% - 2.5rem);
+  max-width: 80rem;
+  height: 1px;
+  margin: 2.5rem auto 2.5rem;
+  background: rgb(2 9 99 / 14%);
+}
+@media (max-width: 767px) {
+  #portfolio::before {
+    width: calc(100% - 2rem);
+    margin: 1.75rem auto 2.5rem;
+  }
+}
