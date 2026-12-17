@@ -4193,3 +4193,82 @@ p, li, .hero-description, .portfolio-intro {
     font-size: .68rem !important;
   }
 }
+
+
+/* Process section refresh: replace repeated horizontal rules with compact
+   editorial step cards and clear numbered hierarchy. */
+#processo .process-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 1rem !important;
+  border: 0 !important;
+}
+#processo .process-card {
+  display: grid !important;
+  grid-template-columns: 2.6rem minmax(0, 1fr) !important;
+  grid-template-rows: auto auto !important;
+  column-gap: 1rem !important;
+  align-content: start !important;
+  align-items: start !important;
+  min-height: 0 !important;
+  padding: 1.4rem !important;
+  border: 1px solid rgb(2 9 99 / 12%) !important;
+  border-left: 3px solid #020963 !important;
+  background: #f7f8fc !important;
+}
+#processo .process-number {
+  grid-column: 1 !important;
+  grid-row: 1 / span 2 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 2.45rem !important;
+  height: 2.45rem !important;
+  padding: 0 !important;
+  background: #020963 !important;
+  color: #ffffff !important;
+  font-size: .78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: .02em !important;
+}
+#processo .process-line {
+  display: none !important;
+}
+#processo .process-card h3 {
+  grid-column: 2 !important;
+  margin: .05rem 0 .45rem !important;
+  color: #020963 !important;
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -.045em !important;
+}
+#processo .process-card p {
+  grid-column: 2 !important;
+  margin: 0 !important;
+  color: #555b78 !important;
+  font-size: .92rem !important;
+  line-height: 1.5 !important;
+}
+@media (max-width: 767px) {
+  #processo .process-grid {
+    grid-template-columns: 1fr !important;
+    gap: .75rem !important;
+    margin-top: 1.75rem !important;
+  }
+  #processo .process-card {
+    grid-template-columns: 2.25rem minmax(0, 1fr) !important;
+    column-gap: .9rem !important;
+    padding: 1.1rem !important;
+  }
+  #processo .process-number {
+    width: 2.15rem !important;
+    height: 2.15rem !important;
+    font-size: .72rem !important;
+  }
+  #processo .process-card h3 {
+    font-size: 1.35rem !important;
+  }
+  #processo .process-card p {
+    font-size: .86rem !important;
+  }
+}
