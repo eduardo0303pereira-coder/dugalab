@@ -4272,3 +4272,46 @@ p, li, .hero-description, .portfolio-intro {
     font-size: .86rem !important;
   }
 }
+
+
+/* Portfolio artwork: slightly smaller, with less surrounding whitespace
+   and a tighter handoff into the selected projects. Original image untouched. */
+.portfolio-section > .mx-auto {
+  padding-top: 0 !important;
+  padding-bottom: 1.6rem !important;
+}
+.portfolio-title-art {
+  width: min(80%, 760px) !important;
+}
+.portfolio-art-crop {
+  margin-bottom: -.85rem !important;
+}
+.portfolio-section .portfolio-signature {
+  margin-top: -.2rem !important;
+}
+.portfolio-section .portfolio-rail-head {
+  margin-top: .85rem !important;
+  padding-top: .8rem !important;
+}
+.portfolio-section .portfolio-showcase {
+  margin-top: 1rem !important;
+}
+@media (max-width: 767px) {
+  .portfolio-section > .mx-auto {
+    padding-top: 0 !important;
+    padding-bottom: 1.1rem !important;
+  }
+  .portfolio-title-art {
+    width: 82% !important;
+  }
+  .portfolio-art-crop {
+    margin-bottom: -.6rem !important;
+  }
+  .portfolio-section .portfolio-rail-head {
+    margin-top: .7rem !important;
+    padding-top: .65rem !important;
+  }
+  .portfolio-section .portfolio-showcase {
+    margin-top: .8rem !important;
+  }
+}
