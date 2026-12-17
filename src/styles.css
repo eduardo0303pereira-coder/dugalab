@@ -4602,3 +4602,9 @@ p, li, .hero-description, .portfolio-intro {
 
 
 
+
+
+/* Prevent the portfolio section border from showing at the sides of its artwork. */
+#portfolio {
+  border-top: 0 !important;
+}
