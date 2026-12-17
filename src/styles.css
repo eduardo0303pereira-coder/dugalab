@@ -3994,11 +3994,11 @@ p, li, .hero-description, .portfolio-intro {
 
 /* Lift the portfolio artwork slightly to create more breathing room below */
 .portfolio-art-crop {
-  transform: translateY(-20px) !important;
+  transform: translateY(-28px) !important;
 }
 @media (max-width: 767px) {
   .portfolio-art-crop {
-    transform: translateY(-14px) !important;
+    transform: translateY(-20px) !important;
   }
 }
 
