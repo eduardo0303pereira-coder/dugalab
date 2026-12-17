@@ -3994,16 +3994,16 @@ p, li, .hero-description, .portfolio-intro {
 
 /* Lift the portfolio artwork slightly to create more breathing room below */
 .portfolio-art-crop {
-  transform: translateY(-12px) !important;
+  transform: translateY(-20px) !important;
 }
 @media (max-width: 767px) {
   .portfolio-art-crop {
-    transform: translateY(-8px) !important;
+    transform: translateY(-14px) !important;
   }
 }
 
 
 
 /* Quiet signature aligned to the lower-left beneath the portfolio sign */
-.portfolio-signature { margin: -.35rem 0 0 4%; color: rgb(2 9 99 / 68%); font-size: .72rem; font-weight: 400; letter-spacing: .035em; line-height: 1.4; }
-@media (max-width: 767px) { .portfolio-signature { margin: -.15rem 0 0 3%; font-size: .62rem; } }
+.portfolio-signature { transform: translateY(-8px); margin: -.35rem 0 0 4%; color: rgb(2 9 99 / 68%); font-size: .72rem; font-weight: 400; letter-spacing: .035em; line-height: 1.4; }
+@media (max-width: 767px) { .portfolio-signature { transform: translateY(-6px); margin: -.15rem 0 0 3%; font-size: .62rem; } }
