@@ -4089,3 +4089,74 @@ p, li, .hero-description, .portfolio-intro {
     min-width: 0 !important;
   }
 }
+
+
+/* Refine the portfolio transition and editorial rhythm without changing
+   the original sign image, its scale, crop, colors or proportions. */
+.portfolio-section {
+  padding-top: 0 !important;
+}
+.portfolio-section > .mx-auto {
+  padding-top: .35rem !important;
+  padding-bottom: 3.25rem !important;
+}
+.portfolio-heading {
+  margin-top: 0 !important;
+}
+.portfolio-art-crop {
+  margin-top: 0 !important;
+}
+.portfolio-signature {
+  margin-top: -.15rem !important;
+  margin-bottom: 0 !important;
+  padding-left: .25rem !important;
+  color: #777b91 !important;
+  font-size: .72rem !important;
+  letter-spacing: .01em !important;
+}
+.portfolio-section .portfolio-rail-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 1rem !important;
+  margin-top: 1.35rem !important;
+  padding-top: 1rem !important;
+  border-top: 1px solid rgb(23 23 79 / 18%) !important;
+}
+.portfolio-showcase {
+  margin-top: 1.5rem !important;
+}
+@media (min-width: 768px) {
+  .portfolio-section > .mx-auto {
+    padding-top: .5rem !important;
+    padding-bottom: 4rem !important;
+  }
+  .portfolio-signature {
+    font-size: .76rem !important;
+  }
+  .portfolio-section .portfolio-rail-head {
+    margin-top: 1.75rem !important;
+    padding-top: 1.2rem !important;
+  }
+  .portfolio-showcase {
+    margin-top: 1.8rem !important;
+  }
+}
+@media (max-width: 767px) {
+  .portfolio-section > .mx-auto {
+    padding-top: .2rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+  .portfolio-signature {
+    padding-left: .15rem !important;
+    font-size: .68rem !important;
+  }
+  .portfolio-section .portfolio-rail-head {
+    margin-top: 1.1rem !important;
+    padding-top: .85rem !important;
+    gap: .5rem !important;
+  }
+  .portfolio-showcase {
+    margin-top: 1.15rem !important;
+  }
+}
