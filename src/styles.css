@@ -4029,3 +4029,63 @@ p, li, .hero-description, .portfolio-intro {
 .portfolio-section .portfolio-rail-hint {
   color: #666985 !important;
 }
+
+
+/* Desktop service cards: tighter proportions and content grouped naturally */
+@media (min-width: 901px) {
+  .service-grid {
+    gap: 1.5rem !important;
+  }
+  .service-card {
+    min-height: 0 !important;
+    height: clamp(22rem, 27vw, 26rem) !important;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr) !important;
+    align-items: stretch !important;
+  }
+  .service-card:nth-child(even) {
+    grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr) !important;
+  }
+  .service-image-wrap {
+    min-height: 0 !important;
+    height: 100% !important;
+    aspect-ratio: auto !important;
+  }
+  .service-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  .service-content {
+    min-width: 0 !important;
+    padding: clamp(1.5rem, 2.2vw, 2.25rem) !important;
+    justify-content: center !important;
+    align-content: center !important;
+    gap: 1.4rem !important;
+  }
+  .service-content > div {
+    flex: 0 0 auto !important;
+  }
+  .service-content h3 {
+    margin-top: .35rem !important;
+    font-size: clamp(1.8rem, 2.5vw, 2.5rem) !important;
+    line-height: 1 !important;
+  }
+  .service-summary {
+    max-width: 32rem !important;
+    margin-top: .65rem !important;
+    font-size: .92rem !important;
+    line-height: 1.5 !important;
+  }
+  .service-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-content: start !important;
+    gap: .7rem 1rem !important;
+    margin-top: .25rem !important;
+    font-size: .78rem !important;
+    line-height: 1.35 !important;
+  }
+  .service-list li {
+    min-width: 0 !important;
+  }
+}
