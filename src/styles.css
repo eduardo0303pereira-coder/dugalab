@@ -4608,3 +4608,25 @@ p, li, .hero-description, .portfolio-intro {
 #portfolio {
   border-top: 0 !important;
 }
+
+
+/* Definitively clear any decorative rule crossing behind the portfolio sign.
+   Keep the thin separator below the hero section untouched. */
+@media (max-width: 767px) {
+  #portfolio,
+  #portfolio .portfolio-heading,
+  #portfolio .portfolio-art-crop {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+  }
+  #portfolio::before,
+  #portfolio::after,
+  #portfolio .portfolio-heading::before,
+  #portfolio .portfolio-heading::after,
+  #portfolio .portfolio-art-crop::before,
+  #portfolio .portfolio-art-crop::after {
+    content: none !important;
+    display: none !important;
+  }
+}
