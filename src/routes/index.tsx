@@ -449,7 +449,7 @@ function Index() {
             <div className="footer-column footer-contact">
               <span>VAMOS CONVERSAR?</span>
               <a href="#contato">Conte sua ideia <ArrowIcon /></a>
-              <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer">Instagram @duga.lab ↗</a>
+              <a href="https://www.instagram.com/duga.lab/" target="_blank" rel="noopener noreferrer">Instagram @duga.lab</a>
             </div>
           </div>
           <div className="footer-bottom">
