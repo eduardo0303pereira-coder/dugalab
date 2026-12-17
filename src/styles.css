@@ -4657,3 +4657,24 @@ p, li, .hero-description, .portfolio-intro {
     margin: 1.75rem auto 2.5rem;
   }
 }
+
+
+/* Re-enable the intended divider: an earlier mobile cleanup rule hid all
+   portfolio pseudo-elements, including this separator. */
+#portfolio::before {
+  content: "" !important;
+  display: block !important;
+  position: relative !important;
+  z-index: 5 !important;
+  width: calc(100% - 2.5rem) !important;
+  max-width: 80rem !important;
+  height: 1px !important;
+  margin: 2.25rem auto 2.25rem !important;
+  background: rgb(2 9 99 / 16%) !important;
+}
+@media (max-width: 767px) {
+  #portfolio::before {
+    width: calc(100% - 2rem) !important;
+    margin: 1.5rem auto 2rem !important;
+  }
+}
