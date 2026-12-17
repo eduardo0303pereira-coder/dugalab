@@ -250,7 +250,7 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="portfolio-heading">
               <Eyebrow>Portfólio</Eyebrow>
-              <h2 className="portfolio-title">Imagem, ideia <span>e expressão.</span></h2>
+              <img className="portfolio-title-art" src="/portfolio-duga-sign.svg" alt="Portfólio Duga Lab — Audiovisual, design e projetos selecionados" />
               <p className="portfolio-intro">Audiovisual e design para marcas que querem ser vistas.</p>
             </div>
             <div className="portfolio-rail-head mt-12"><span>PROJETOS SELECIONADOS</span><span className="portfolio-rail-hint">DESLIZE PARA VER MAIS <b>⟶</b></span></div>
