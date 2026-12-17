@@ -4782,3 +4782,45 @@ p, li, .hero-description, .portfolio-intro {
     font-size: .66rem !important;
   }
 }
+
+
+/* Mobile navigation: compact horizontal menu matching the desktop destinations. */
+@media (max-width: 767px) {
+  .mobile-nav {
+    display: flex !important;
+    align-items: center !important;
+    gap: 1.25rem !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    overscroll-behavior-x: contain;
+    padding: .7rem 1.25rem .8rem !important;
+    border-top: 1px solid rgb(2 9 99 / 10%);
+    border-bottom: 1px solid rgb(2 9 99 / 14%);
+    background: #ffffff !important;
+    white-space: nowrap !important;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mobile-nav::-webkit-scrollbar { display: none; }
+  .mobile-nav-link {
+    flex: 0 0 auto !important;
+    color: #020963 !important;
+    font-size: .76rem !important;
+    font-weight: 650 !important;
+    line-height: 1.2 !important;
+    text-decoration: none !important;
+  }
+  .mobile-nav-cta {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    gap: .45rem !important;
+    padding: .55rem .75rem !important;
+    background: #020963 !important;
+    color: #ffffff !important;
+    font-size: .72rem !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+  }
+  .mobile-nav-cta svg { width: .85rem !important; height: .85rem !important; }
+}
