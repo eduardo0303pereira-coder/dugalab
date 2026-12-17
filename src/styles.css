@@ -2918,7 +2918,7 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
 }
 .hero-section {
   background: #fff !important;
-  border-bottom: 1px solid #020963 !important;
+  border-bottom: 0 !important;
 }
 .hero-orb { display: none !important; }
 .hero-layout {
@@ -4628,5 +4628,14 @@ p, li, .hero-description, .portfolio-intro {
   #portfolio .portfolio-art-crop::after {
     content: none !important;
     display: none !important;
+  }
+}
+
+
+/* The hero's bottom border was appearing through the transparent area of
+   the overlapping portfolio artwork on mobile. */
+@media (max-width: 767px) {
+  .hero-section {
+    border-bottom: 0 !important;
   }
 }
