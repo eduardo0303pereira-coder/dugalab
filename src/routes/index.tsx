@@ -260,9 +260,12 @@ function Index() {
                   loading="lazy"
                 />
               </div>
-              <p className="portfolio-signature">Audiovisual e design para marcas que querem ser vistas.</p>
             </div>
-            <div className="portfolio-rail-head mt-12"><span>PROJETOS SELECIONADOS</span><span className="portfolio-rail-hint">DESLIZE PARA VER MAIS <b>⟶</b></span></div>
+            <div className="portfolio-rail-head mt-12">
+              <p className="portfolio-signature">Audiovisual e design para marcas que querem ser vistas.</p>
+              <span className="portfolio-projects-label">PROJETOS SELECIONADOS</span>
+              <span className="portfolio-rail-hint">DESLIZE PARA VER MAIS <b>⟶</b></span>
+            </div>
             <div className="portfolio-showcase">
               <article className="portfolio-project">
                 <div className="project-preview project-preview-naval">
