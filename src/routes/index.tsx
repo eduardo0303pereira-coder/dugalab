@@ -206,6 +206,14 @@ function Index() {
             <ArrowIcon />
           </a>
         </div>
+        <nav aria-label="Navegação mobile" className="mobile-nav md:hidden">
+          {navigation.map((item) => (
+            <a key={item.href} href={item.href} className="mobile-nav-link">
+              {item.label}
+            </a>
+          ))}
+          <a href="#contato" className="mobile-nav-cta">Vamos conversar <ArrowIcon /></a>
+        </nav>
       </header>
 
       <main id="inicio">
