@@ -9,6 +9,7 @@ import designPhoto from "../../IMG_1097.jpeg";
 import webDesignPhoto from "../../IMG_1110.jpeg";
 import sacolasDuga from "../../Untitled design - 1.png";
 import brocheDuga from "../../3035C6B9-F3EA-4FAC-AD52-5582D25DD70A.jpeg";
+import portfolioTitleArt from "../../D27DAB01-A840-4808-B119-3B45FCFA6F41.png";
 import { BrandMark } from "@/components/BrandMark";
 
 const title = "Duga Lab";
@@ -250,7 +251,7 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <div className="portfolio-heading">
               <div className="portfolio-art-crop">
-                <img className="portfolio-title-art" src="/D27DAB01-A840-4808-B119-3B45FCFA6F41.png" alt="Placas de sinalização com as palavras Portfólio e Duga Lab" />
+                <img className="portfolio-title-art" src={portfolioTitleArt} alt="Placas de sinalização com as palavras Portfólio e Duga Lab" />
               </div>
               <p className="portfolio-intro">Audiovisual e design para marcas que querem ser vistas.</p>
             </div>
