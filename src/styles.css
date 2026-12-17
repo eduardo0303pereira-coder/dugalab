@@ -3983,11 +3983,11 @@ p, li, .hero-description, .portfolio-intro {
 
 /* Slightly reduce the portfolio sign artwork while keeping it centered */
 .portfolio-title-art {
-  width: min(92%, 880px) !important;
+  width: min(86%, 820px) !important;
 }
 @media (max-width: 767px) {
   .portfolio-title-art {
-    width: 94% !important;
+    width: 88% !important;
   }
 }
 
