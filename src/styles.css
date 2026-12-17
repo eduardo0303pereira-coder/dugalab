@@ -4002,3 +4002,8 @@ p, li, .hero-description, .portfolio-intro {
   }
 }
 
+
+
+/* Quiet signature aligned to the lower-left beneath the portfolio sign */
+.portfolio-signature { margin: -.35rem 0 0 4%; color: rgb(2 9 99 / 68%); font-size: .72rem; font-weight: 400; letter-spacing: .035em; line-height: 1.4; }
+@media (max-width: 767px) { .portfolio-signature { margin: -.15rem 0 0 3%; font-size: .62rem; } }
