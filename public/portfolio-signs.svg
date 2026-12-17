@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+<title id="title">Placas Duga Lab</title><desc id="desc">Duas placas metálicas sobrepostas: Portfólio e Duga Lab.</desc>
+<defs>
+ <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#e2ff38"/><stop offset=".45" stop-color="#c6ef16"/><stop offset="1" stop-color="#8eaf08"/></linearGradient>
+ <linearGradient id="navy" x2="0" y2="1"><stop stop-color="#24458b"/><stop offset=".48" stop-color="#10266b"/><stop offset="1" stop-color="#071447"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="0"><stop stop-color="#68717b"/><stop offset=".22" stop-color="#f7f8f8"/><stop offset=".5" stop-color="#aab2b9"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#737b84"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="150%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<!-- central post and hardware -->
+<g filter="url(#shadow)">
+ <rect x="665" y="28" width="70" height="665" rx="20" fill="url(#metal)" stroke="#747d86" stroke-width="4"/>
+ <ellipse cx="700" cy="34" rx="35" ry="13" fill="#f5f6f6" stroke="#737b84" stroke-width="3"/>
+ <!-- upper plate -->
+ <g transform="rotate(-4 700 265)">
+  <rect x="170" y="120" width="1060" height="270" rx="48" fill="#647d05" opacity=".35" filter="url(#soft)"/>
+  <rect x="150" y="95" width="1100" height="270" rx="48" fill="url(#lime)" stroke="#758d0b" stroke-width="9"/>
+  <rect x="162" y="107" width="1076" height="246" rx="39" fill="none" stroke="#f0ff82" stroke-width="4" opacity=".65"/>
+  <path d="M200 130H1200" stroke="#fff" stroke-width="3" opacity=".22"/>
+  <text x="700" y="285" fill="#071447" font-family="Arial, Helvetica, sans-serif" font-size="128" font-style="italic" font-weight="900" text-anchor="middle" letter-spacing="-5">PORTFÓLIO</text>
+  <g fill="#071447"><path d="M245 165h16v42h-16zm31 0h16v42h-16zm31 0h16v42h-16zm31 0h16v42h-16z"/><path d="M1080 315h9v30h-9zm18 0h9v30h-9zm18 0h9v30h-9zm18 0h9v30h-9zm18 0h9v30h-9zm18 0h9v30h-9z"/></g>
+ </g>
+ <!-- lower plate -->
+ <g transform="rotate(3 700 520)">
+  <rect x="130" y="405" width="1140" height="245" rx="48" fill="#06113b" opacity=".3" filter="url(#soft)"/>
+  <rect x="125" y="390" width="1150" height="245" rx="48" fill="url(#navy)" stroke="#071447" stroke-width="10"/>
+  <rect x="139" y="404" width="1122" height="217" rx="37" fill="none" stroke="#91a9e3" stroke-width="4" opacity=".45"/>
+  <path d="M170 425H1230" stroke="#fff" stroke-width="3" opacity=".12"/>
+  <g transform="translate(230 512)" fill="none" stroke="#f5f6fa" stroke-width="7">
+   <ellipse rx="67" ry="49"/><ellipse rx="30" ry="49"/><path d="M-62 -19H62M-67 0H67M-62 19H62M0 -49V49"/>
+  </g>
+  <text x="625" y="566" fill="#f6f5ee" font-family="Arial, Helvetica, sans-serif" font-size="124" font-style="italic" font-weight="900" text-anchor="middle" letter-spacing="-5">DUGA</text>
+  <rect x="820" y="452" width="300" height="132" rx="34" fill="none" stroke="#c6ef16" stroke-width="10"/>
+  <text x="970" y="560" fill="#f6f5ee" font-family="Arial, Helvetica, sans-serif" font-size="105" font-style="italic" font-weight="900" text-anchor="middle" letter-spacing="-4">LAB</text>
+  <path d="M1170 485l12 28 29 11-29 12-12 28-12-28-29-12 29-11z" fill="#c6ef16"/>
+ </g>
+</g>
+<!-- visible metal clamps -->
+<g fill="url(#metal)" stroke="#737b84" stroke-width="4">
+ <rect x="610" y="135" width="180" height="36" rx="7"/><rect x="610" y="353" width="180" height="36" rx="7"/>
+ <rect x="610" y="612" width="180" height="36" rx="7"/>
+</g>
+<g fill="#66717c" stroke="#e8ecef" stroke-width="2"><circle cx="630" cy="153" r="7"/><circle cx="770" cy="153" r="7"/><circle cx="630" cy="371" r="7"/><circle cx="770" cy="371" r="7"/><circle cx="630" cy="630" r="7"/><circle cx="770" cy="630" r="7"/></g>
+</svg>
