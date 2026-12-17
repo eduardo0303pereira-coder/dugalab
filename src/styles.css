@@ -4160,3 +4160,36 @@ p, li, .hero-description, .portfolio-intro {
     margin-top: 1.15rem !important;
   }
 }
+
+
+/* Keep the portfolio tagline on the same horizontal line as the project heading */
+.portfolio-section .portfolio-rail-head {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.15fr) auto auto !important;
+  align-items: center !important;
+  column-gap: clamp(.8rem, 2vw, 1.75rem) !important;
+}
+.portfolio-section .portfolio-signature {
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  justify-self: start !important;
+  color: #777b91 !important;
+  font-size: clamp(.62rem, .85vw, .78rem) !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+}
+.portfolio-section .portfolio-projects-label {
+  white-space: nowrap !important;
+}
+@media (max-width: 767px) {
+  .portfolio-section .portfolio-rail-head {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    row-gap: .65rem !important;
+  }
+  .portfolio-section .portfolio-signature {
+    grid-column: 1 / -1 !important;
+    white-space: normal !important;
+    font-size: .68rem !important;
+  }
+}
