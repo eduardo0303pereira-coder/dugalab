@@ -4315,3 +4315,165 @@ p, li, .hero-description, .portfolio-intro {
     margin-top: .8rem !important;
   }
 }
+
+
+/* DUGA LAB — mobile-only portfolio refinement.
+   Desktop layout and all sections outside #portfolio remain unchanged. */
+@media (max-width: 767px) {
+  #portfolio > .mx-auto {
+    padding-top: 0 !important;
+    padding-bottom: 1.35rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  #portfolio .portfolio-art-crop {
+    margin: -.1rem 0 -.35rem !important;
+  }
+  #portfolio .portfolio-title-art {
+    width: 78% !important;
+    max-width: 34rem !important;
+    height: auto !important;
+    margin-inline: auto !important;
+    object-fit: contain !important;
+  }
+  #portfolio .portfolio-rail-head {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    column-gap: .65rem !important;
+    row-gap: .55rem !important;
+    margin-top: .25rem !important;
+    padding-top: .75rem !important;
+    border-top: 1px solid rgb(2 9 99 / 18%) !important;
+  }
+  #portfolio .portfolio-signature {
+    grid-column: 1 / -1 !important;
+    margin: 0 0 .1rem !important;
+    padding: 0 !important;
+    color: #777b91 !important;
+    font-size: .72rem !important;
+    line-height: 1.45 !important;
+    letter-spacing: 0 !important;
+  }
+  #portfolio .portfolio-projects-label {
+    justify-self: start !important;
+    color: #020963 !important;
+    font-size: .67rem !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    letter-spacing: .11em !important;
+  }
+  #portfolio .portfolio-rail-hint {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-self: end !important;
+    gap: .35rem !important;
+    color: #777b91 !important;
+    font-size: .58rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: .07em !important;
+    white-space: nowrap !important;
+  }
+  #portfolio .portfolio-rail-hint b {
+    font-size: .95rem !important;
+    line-height: 1 !important;
+  }
+  #portfolio .portfolio-showcase {
+    display: flex !important;
+    align-items: stretch !important;
+    gap: .85rem !important;
+    width: calc(100% + 1rem) !important;
+    margin: .85rem -.5rem 0 !important;
+    padding: 0 .5rem .9rem !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-snap-type: x mandatory !important;
+    scroll-padding-inline: .5rem !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+  }
+  #portfolio .portfolio-showcase::-webkit-scrollbar {
+    display: none !important;
+  }
+  #portfolio .portfolio-showcase > .portfolio-project,
+  #portfolio .portfolio-showcase > .portfolio-project-reverse {
+    display: flex !important;
+    flex: 0 0 86% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: .85rem !important;
+    width: 86% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    padding: .55rem !important;
+    border: 1px solid rgb(2 9 99 / 18%) !important;
+    background: #ffffff !important;
+    scroll-snap-align: start !important;
+  }
+  #portfolio .project-preview {
+    flex: none !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1.28 / 1 !important;
+    border: 1px solid rgb(2 9 99 / 12%) !important;
+    box-shadow: none !important;
+    background: #f7f8fc !important;
+  }
+  #portfolio .project-preview iframe,
+  #portfolio .project-preview img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  #portfolio .project-caption {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: .5rem .35rem .4rem !important;
+    border: 0 !important;
+  }
+  #portfolio .project-caption > span {
+    margin: 0 0 .55rem !important;
+    color: #737891 !important;
+    font-size: .58rem !important;
+    font-weight: 800 !important;
+    line-height: 1.35 !important;
+    letter-spacing: .12em !important;
+  }
+  #portfolio .project-caption h3 {
+    margin: 0 !important;
+    color: #020963 !important;
+    font-size: clamp(1.35rem, 5.5vw, 1.75rem) !important;
+    line-height: 1.05 !important;
+    letter-spacing: -.05em !important;
+  }
+  #portfolio .project-caption p {
+    margin: .55rem 0 .85rem !important;
+    color: #5f647d !important;
+    font-size: .78rem !important;
+    line-height: 1.5 !important;
+  }
+  #portfolio .project-caption > a {
+    margin-top: auto !important;
+    padding: .45rem 0 .25rem !important;
+    border-bottom: 1px solid rgb(2 9 99 / 35%) !important;
+    color: #020963 !important;
+    font-size: .7rem !important;
+  }
+  .site-header .mx-auto {
+    min-height: 4.25rem !important;
+    padding-top: .55rem !important;
+    padding-bottom: .55rem !important;
+  }
+  .nav-cta-mobile {
+    width: 2.85rem !important;
+    height: 2.85rem !important;
+    padding: .65rem !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+}
