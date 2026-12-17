@@ -4678,3 +4678,20 @@ p, li, .hero-description, .portfolio-intro {
     margin: 1.5rem auto 2rem !important;
   }
 }
+
+
+/* Desktop: tighten the hero-to-portfolio transition without changing artwork scale. */
+@media (min-width: 768px) {
+  .hero-section > div.relative {
+    padding-bottom: .5rem !important;
+  }
+  #portfolio::before {
+    margin: 1rem auto .75rem !important;
+  }
+  #portfolio > .mx-auto {
+    padding-top: 0 !important;
+  }
+  #portfolio .portfolio-art-crop {
+    margin-top: 0 !important;
+  }
+}
