@@ -1902,7 +1902,7 @@ a, p, h1, h2, h3, li, small, em, strong, .nav-link, .section-intro,
   gap: 1rem;
   margin-top: 2rem;
   padding-top: 1rem;
-  border-top: 1px solid rgb(2 9 99 / 20%));
+  border-top: 1px solid rgb(2 9 99 / 20%);
 }
 .footer-bottom p, .footer-bottom a {
   margin: 0 !important;
@@ -2118,7 +2118,7 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
   letter-spacing: -.06em;
 }
 .service-summary, .service-list { color: var(--duga-blue) !important; }
-.service-list li { border-color: rgb(2 9 99 / 24%)) !important; }
+.service-list li { border-color: rgb(2 9 99 / 24%) !important; }
 
 /* Manifesto becomes a bold editorial pause, without gradients */
 .manifesto-section {
@@ -2181,7 +2181,7 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
 .contact-content h2 { color: var(--duga-blue) !important; font-size: clamp(3rem, 7vw, 6rem) !important; line-height: .88 !important; letter-spacing: -.08em !important; font-weight: 900 !important; }
 .contact-content h2 span { color: var(--duga-blue) !important; }
 .contact-eyebrow { color: var(--duga-blue) !important; letter-spacing: .18em; font-weight: 800; }
-.contact-mark { color: rgb(2 9 99 / 5%)) !important; }
+.contact-mark { color: rgb(2 9 99 / 5%) !important; }
 .contact-mark span { color: var(--duga-blue) !important; }
 
 /* Footer retains the compact white version */
@@ -2275,7 +2275,7 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
 }
 .service-list li {
   padding-top: .55rem;
-  border-top: 1px solid rgb(2 9 99 / 25%));
+  border-top: 1px solid rgb(2 9 99 / 25%);
   font-size: .76rem;
   line-height: 1.4;
 }
@@ -2308,7 +2308,7 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
 }
 .process-card {
   border-top: 1px solid var(--duga-blue) !important;
-  border-right: 1px solid rgb(2 9 99 / 20%)) !important;
+  border-right: 1px solid rgb(2 9 99 / 20%) !important;
 }
 .process-card:last-child { border-right: 0 !important; }
 .studio-section > div {
@@ -2324,7 +2324,7 @@ body { background: var(--duga-paper); color: var(--duga-ink); }
 
 /* Keep the page graphic and lively without importing the reference's colors */
 .portfolio-project,
-.service-card { box-shadow: 8px 8px 0 rgb(2 9 99 / 5%)); }
+.service-card { box-shadow: 8px 8px 0 rgb(2 9 99 / 5%); }
 .project-preview { background: #ffffff !important; }
 .project-preview iframe { pointer-events: none !important; }
 @media (max-width: 767px) {
@@ -2914,7 +2914,7 @@ main > section:not(.hero-section) .mx-auto.max-w-7xl {
 body, .site-shell { background: #fff !important; color: #020963 !important; }
 .site-header {
   background: rgb(255 255 255 / 96%) !important;
-  border-bottom: 1px solid rgb(2 9 99 / 18%)) !important;
+  border-bottom: 1px solid rgb(2 9 99 / 18%) !important;
 }
 .hero-section {
   background: #fff !important;
@@ -3078,7 +3078,7 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
 .portfolio-project {
   border: 1px solid #020963 !important;
   background: #fff !important;
-  box-shadow: 7px 7px 0 rgb(2 9 99 / 7%)) !important;
+  box-shadow: 7px 7px 0 rgb(2 9 99 / 7%) !important;
 }
 .project-preview { background: #020963 !important; }
 .project-preview iframe { background: #fff; }
@@ -3092,7 +3092,7 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
 .service-card {
   border: 1px solid #020963 !important;
   background: #fff !important;
-  box-shadow: 6px 6px 0 rgb(2 9 99 / 6%)) !important;
+  box-shadow: 6px 6px 0 rgb(2 9 99 / 6%) !important;
 }
 .service-image-wrap { background: #020963 !important; }
 .service-content { background: #fff !important; }
@@ -3295,8 +3295,8 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
 .archive-section {
   background: #e9e9e7;
   color: #020963;
-  border-top: 1px solid rgb(2 9 99 / 16%));
-  border-bottom: 1px solid rgb(2 9 99 / 16%));
+  border-top: 1px solid rgb(2 9 99 / 16%);
+  border-bottom: 1px solid rgb(2 9 99 / 16%);
   overflow: hidden;
 }
 .archive-inner { position: relative; }
@@ -3304,7 +3304,7 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
   display: flex; justify-content: space-between; gap: 1rem;
   font-size: .64rem; font-weight: 800; letter-spacing: .16em;
 }
-.archive-kicker { padding-bottom: 1rem; border-bottom: 1px solid rgb(2 9 99 / 35%)); }
+.archive-kicker { padding-bottom: 1rem; border-bottom: 1px solid rgb(2 9 99 / 35%); }
 .archive-layout {
   display: grid; grid-template-columns: .8fr 1.2fr; align-items: center;
   gap: clamp(2rem, 6vw, 6rem); padding: clamp(2.5rem, 6vw, 5.5rem) 0;
@@ -3346,10 +3346,10 @@ body, .site-shell { background: #fff !important; color: #020963 !important; }
 .archive-tv-controls i { width:.32rem; height:.32rem; border-radius:50%; background:#09090c; border:1px solid #555; }
 .archive-tv-controls b { margin-left:auto; font-size:.7rem; font-style:italic; }
 .archive-tv-controls span { margin-left:auto; font-size:.45rem; }
-.archive-floating { position:absolute; z-index:2; padding:.65rem .85rem; background:#fff; color:#020963; font-size:.58rem; font-weight:900; letter-spacing:.12em; box-shadow:4px 5px 0 rgb(2 9 99 / 15%)); }
+.archive-floating { position:absolute; z-index:2; padding:.65rem .85rem; background:#fff; color:#020963; font-size:.58rem; font-weight:900; letter-spacing:.12em; box-shadow:4px 5px 0 rgb(2 9 99 / 15%); }
 .archive-floating-top { top:1rem; right:0; transform:rotate(4deg); }
 .archive-floating-bottom { bottom:1rem; left:0; transform:rotate(-4deg); }
-.archive-footerline { padding-top:1rem; border-top:1px solid rgb(2 9 99 / 35%)); }
+.archive-footerline { padding-top:1rem; border-top:1px solid rgb(2 9 99 / 35%); }
 @media(max-width:767px) {
  .archive-layout { grid-template-columns:1fr; gap:1.5rem; padding:2.5rem 0; }
  .archive-copy { max-width:22rem; }
@@ -3607,8 +3607,8 @@ p, li, .hero-description, .portfolio-intro {
 .portfolio-section {
   background: #e9e8e6 !important;
   color: #020963 !important;
-  border-top: 1px solid rgb(2 9 99 / 22%)) !important;
-  border-bottom: 1px solid rgb(2 9 99 / 22%)) !important;
+  border-top: 1px solid rgb(2 9 99 / 22%) !important;
+  border-bottom: 1px solid rgb(2 9 99 / 22%) !important;
 }
 .portfolio-section > .mx-auto {
   padding-top: clamp(3rem, 6vw, 5rem) !important;
@@ -3649,7 +3649,7 @@ p, li, .hero-description, .portfolio-intro {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  border-top: 1px solid rgb(2 9 99 / 55%)) !important;
+  border-top: 1px solid rgb(2 9 99 / 55%) !important;
   padding-top: .85rem !important;
   color: #020963 !important;
   font-size: .66rem !important;
@@ -3663,13 +3663,13 @@ p, li, .hero-description, .portfolio-intro {
 }
 .project-preview {
   border: 1px solid #020963 !important;
-  box-shadow: 8px 8px 0 rgb(2 9 99 / 13%)) !important;
+  box-shadow: 8px 8px 0 rgb(2 9 99 / 13%) !important;
   background: #f5f4f1 !important;
 }
 .project-caption {
   align-self: stretch;
   max-width: none !important;
-  border-left: 1px solid rgb(2 9 99 / 50%));
+  border-left: 1px solid rgb(2 9 99 / 50%);
   padding: .35rem 0 .5rem 1.2rem;
 }
 .project-caption > span {
@@ -3726,7 +3726,7 @@ p, li, .hero-description, .portfolio-intro {
   .portfolio-project-reverse .project-preview { order: 0 !important; }
   .project-preview {
     height: clamp(19rem, 83vw, 27rem) !important;
-    box-shadow: 6px 6px 0 rgb(2 9 99 / 13%)) !important;
+    box-shadow: 6px 6px 0 rgb(2 9 99 / 13%) !important;
   }
   .project-caption {
     margin-left: .3rem;
@@ -3902,7 +3902,7 @@ p, li, .hero-description, .portfolio-intro {
   max-width: 100% !important;
   margin: 0 auto !important;
   object-fit: contain !important;
-  filter: drop-shadow(0 16px 18px rgb(2 9 99 / 14%)));
+  filter: drop-shadow(0 16px 18px rgb(2 9 99 / 14%));
 }
 .portfolio-rail-head {
   margin-top: 1.25rem !important;
@@ -3910,7 +3910,7 @@ p, li, .hero-description, .portfolio-intro {
 @media (max-width: 767px) {
   .portfolio-title-art {
     width: 100% !important;
-    filter: drop-shadow(0 9px 12px rgb(2 9 99 / 12%)));
+    filter: drop-shadow(0 9px 12px rgb(2 9 99 / 12%));
   }
   .portfolio-rail-head {
     margin-top: .75rem !important;
@@ -3935,12 +3935,12 @@ p, li, .hero-description, .portfolio-intro {
   height: .6rem;
   translate: -50% 0;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(2 9 99 / 22%)), transparent);
+  background: radial-gradient(closest-side, rgb(2 9 99 / 22%), transparent);
 }
 .portfolio-title-art {
   width: min(100%, 940px) !important;
   aspect-ratio: 1216 / 750;
-  filter: drop-shadow(0 22px 26px rgb(2 9 99 / 20%))) drop-shadow(0 3px 4px rgb(2 9 99 / 16%))) !important;
+  filter: drop-shadow(0 22px 26px rgb(2 9 99 / 20%)) drop-shadow(0 3px 4px rgb(2 9 99 / 16%)) !important;
 }
 .portfolio-section .portfolio-rail-head { margin-top: 0 !important; }
 @media (max-width: 767px) {
@@ -3948,7 +3948,7 @@ p, li, .hero-description, .portfolio-intro {
     width: calc(100% + 1.5rem) !important;
     max-width: none !important;
     margin-inline: -.75rem !important;
-    filter: drop-shadow(0 12px 14px rgb(2 9 99 / 18%))) !important;
+    filter: drop-shadow(0 12px 14px rgb(2 9 99 / 18%)) !important;
   }
   .portfolio-section .portfolio-rail-head { margin-top: 0 !important; }
 }
@@ -4005,7 +4005,7 @@ p, li, .hero-description, .portfolio-intro {
 
 
 /* Quiet signature aligned to the lower-left beneath the portfolio sign */
-.portfolio-signature { transform: translateY(-8px); margin: -.35rem 0 0 4%; color: rgb(2 9 99 / 68%)); font-size: .72rem; font-weight: 400; letter-spacing: .035em; line-height: 1.4; }
+.portfolio-signature { transform: translateY(-8px); margin: -.35rem 0 0 4%; color: rgb(2 9 99 / 68%); font-size: .72rem; font-weight: 400; letter-spacing: .035em; line-height: 1.4; }
 @media (max-width: 767px) { .portfolio-signature { transform: translateY(-6px); margin: -.15rem 0 0 3%; font-size: .62rem; } }
 
 
@@ -4212,7 +4212,7 @@ p, li, .hero-description, .portfolio-intro {
   align-items: start !important;
   min-height: 0 !important;
   padding: 1.4rem !important;
-  border: 1px solid rgb(2 9 99 / 12%)) !important;
+  border: 1px solid rgb(2 9 99 / 12%) !important;
   border-left: 3px solid #020963 !important;
   background: #f7f8fc !important;
 }
@@ -4344,7 +4344,7 @@ p, li, .hero-description, .portfolio-intro {
     row-gap: .55rem !important;
     margin-top: .25rem !important;
     padding-top: .75rem !important;
-    border-top: 1px solid rgb(2 9 99 / 18%)) !important;
+    border-top: 1px solid rgb(2 9 99 / 18%) !important;
   }
   #portfolio .portfolio-signature {
     grid-column: 1 / -1 !important;
@@ -4407,7 +4407,7 @@ p, li, .hero-description, .portfolio-intro {
     min-width: 0 !important;
     height: auto !important;
     padding: .55rem !important;
-    border: 1px solid rgb(2 9 99 / 18%)) !important;
+    border: 1px solid rgb(2 9 99 / 18%) !important;
     background: #ffffff !important;
     scroll-snap-align: start !important;
   }
@@ -4416,7 +4416,7 @@ p, li, .hero-description, .portfolio-intro {
     width: 100% !important;
     height: auto !important;
     aspect-ratio: 1.28 / 1 !important;
-    border: 1px solid rgb(2 9 99 / 12%)) !important;
+    border: 1px solid rgb(2 9 99 / 12%) !important;
     box-shadow: none !important;
     background: #f7f8fc !important;
   }
@@ -4460,7 +4460,7 @@ p, li, .hero-description, .portfolio-intro {
   #portfolio .project-caption > a {
     margin-top: auto !important;
     padding: .45rem 0 .25rem !important;
-    border-bottom: 1px solid rgb(2 9 99 / 35%)) !important;
+    border-bottom: 1px solid rgb(2 9 99 / 35%) !important;
     color: #020963 !important;
     font-size: .7rem !important;
   }
@@ -4529,7 +4529,7 @@ p, li, .hero-description, .portfolio-intro {
     row-gap: .55rem !important;
     margin-top: .2rem !important;
     padding-top: .8rem !important;
-    border-top: 1px solid rgb(2 9 99 / 16%)) !important;
+    border-top: 1px solid rgb(2 9 99 / 16%) !important;
   }
   #portfolio .portfolio-signature {
     grid-column: 1 !important;
@@ -4649,7 +4649,7 @@ p, li, .hero-description, .portfolio-intro {
   max-width: 80rem;
   height: 1px;
   margin: 2.5rem auto 2.5rem;
-  background: rgb(2 9 99 / 14%));
+  background: rgb(2 9 99 / 14%);
 }
 @media (max-width: 767px) {
   #portfolio::before {
@@ -4670,7 +4670,7 @@ p, li, .hero-description, .portfolio-intro {
   max-width: 80rem !important;
   height: 1px !important;
   margin: 2.25rem auto 2.25rem !important;
-  background: rgb(2 9 99 / 16%)) !important;
+  background: rgb(2 9 99 / 16%) !important;
 }
 @media (max-width: 767px) {
   #portfolio::before {
@@ -4732,7 +4732,7 @@ p, li, .hero-description, .portfolio-intro {
     font-size: .95rem !important;
   }
   .site-footer {
-    border-top: 1px solid rgb(2 9 99 / 16%)) !important;
+    border-top: 1px solid rgb(2 9 99 / 16%) !important;
   }
   .site-footer .footer-inner {
     padding: 1.6rem 1.25rem 1rem !important;
@@ -4744,7 +4744,7 @@ p, li, .hero-description, .portfolio-intro {
   .footer-brand {
     grid-column: 1 / -1 !important;
     padding-bottom: 1.1rem !important;
-    border-bottom: 1px solid rgb(2 9 99 / 12%)) !important;
+    border-bottom: 1px solid rgb(2 9 99 / 12%) !important;
   }
   .site-footer .footer-brand > a {
     margin-left: 0 !important;
@@ -4794,8 +4794,8 @@ p, li, .hero-description, .portfolio-intro {
     overflow-x: auto !important;
     overscroll-behavior-x: contain;
     padding: .7rem 1.25rem .8rem !important;
-    border-top: 1px solid rgb(2 9 99 / 10%));
-    border-bottom: 1px solid rgb(2 9 99 / 14%));
+    border-top: 1px solid rgb(2 9 99 / 10%);
+    border-bottom: 1px solid rgb(2 9 99 / 14%);
     background: #ffffff !important;
     white-space: nowrap !important;
     scrollbar-width: none;
@@ -4863,4 +4863,61 @@ p, li, .hero-description, .portfolio-intro {
     justify-content: center !important;
     padding: 0 !important;
   }
+}
+
+
+/* Mobile header reliability: reserve a stable slot for the logo and let only
+   the navigation strip scroll, without shrinking or clipping the brand mark. */
+@media (max-width: 767px) {
+  .site-header,
+  .site-header .mx-auto {
+    overflow: visible !important;
+  }
+  .site-header .mx-auto {
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: .55rem !important;
+  }
+  .site-header .brand-link {
+    display: inline-flex !important;
+    flex: 0 0 4.7rem !important;
+    width: 4.7rem !important;
+    min-width: 4.7rem !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+  .site-header .brand-mark-image {
+    display: block !important;
+    width: 4.7rem !important;
+    max-width: none !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+  .site-header .mobile-nav {
+    flex: 1 1 0% !important;
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    gap: .75rem !important;
+    padding-inline: .15rem !important;
+    white-space: nowrap !important;
+  }
+  .site-header .mobile-nav-link {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    font-size: .64rem !important;
+  }
+  .site-header .nav-cta-mobile {
+    flex: 0 0 2.8rem !important;
+    width: 2.8rem !important;
+    min-width: 2.8rem !important;
+    height: 2.8rem !important;
+  }
+}
+
+/* Keep live project previews intact while isolating their rendering area. */
+#portfolio .project-preview {
+  contain: layout paint style;
 }
